@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>HN Mindful Digest — December 29, 2026</title>
+  <link rel="alternate" type="application/rss+xml" title="HN Mindful Daily Digest" href="https://gaurangtandon.com/hn-digest/feed.xml"/>
+  <style>
+      :root { color-scheme: light dark; }
+      body { max-width: 720px; margin: 0 auto; padding: 2.5rem 1.25rem 4rem;
+        font: 17px/1.7 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+        Helvetica, Arial, sans-serif; color: #1a1a1a; background: #fafafa; }
+      header { border-bottom: 1px solid #e2e2e2; padding-bottom: 1.25rem;
+        margin-bottom: 1.5rem; }
+      h1 { font-size: 1.5rem; margin: 0 0 .25rem; }
+      .date { color: #888; font-size: .9rem; margin: 0; }
+      .body p { margin: 0 0 .6rem; }
+      .body ul { margin: 0 0 1.5rem; padding-left: 1.1rem; list-style: none; }
+      .body li { position: relative; margin: .25rem 0; padding-left: 1rem;
+        font-size: .92rem; color: #555; }
+      .body li::before { content: "\2014"; position: absolute; left: 0;
+        color: #aaa; }
+      a { color: #1a5fb4; }
+      iframe.digest { width: 100%; border: 0; display: block; height: 70vh;
+        background: transparent; }
+      footer { margin-top: 2.5rem; padding-top: 1.25rem;
+        border-top: 1px solid #e2e2e2; font-size: .9rem; color: #666; }
+      footer a { margin-right: 1rem; }
+      @media (prefers-color-scheme: dark) {
+        body { color: #e6e6e6; background: #121212; }
+        header, footer { border-color: #2c2c2c; }
+        .date, footer { color: #9a9a9a; }
+        .body li { color: #a8a8a8; } .body li::before { color: #555; }
+        a { color: #6ea8fe; }
+      }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>HN Mindful Digest — December 29, 2026</h1>
+    <p class="date">Tuesday, December 29, 2026</p>
+  </header>
+  <iframe class="digest" sandbox="allow-same-origin allow-popups allow-top-navigation-by-user-activation" srcdoc="&lt;!DOCTYPE html&gt;&lt;html&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;base target=&quot;_blank&quot;&gt;&lt;style&gt;:root{color-scheme:light dark}body{margin:0;font:17px/1.7 -apple-system,BlinkMacSystemFont,&#x27;Segoe UI&#x27;,Roboto,Helvetica,Arial,sans-serif;color:#1a1a1a;background:transparent}p{margin:0 0 .6rem}ul{margin:0 0 1.5rem;padding-left:1.1rem;list-style:none}li{position:relative;margin:.25rem 0;padding-left:1rem;font-size:.92rem;color:#555}li::before{content:&#x27;\2014&#x27;;position:absolute;left:0;color:#aaa}a{color:#1a5fb4}@media(prefers-color-scheme:dark){body{color:#e6e6e6}li{color:#a8a8a8}li::before{color:#555}a{color:#6ea8fe}}&lt;/style&gt;&lt;/head&gt;&lt;body&gt;&lt;p&gt;&lt;em&gt;Today&amp;#x27;s briefing covers a withdrawn device check in a desktop app, a funding gap in core Linux documentation, a recovered piece of internet history, and a few quieter items from research and hobbyist computing.&lt;/em&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Anthropic has removed a fraud prevention test from Claude Desktop.&lt;/strong&gt; In a &lt;a href=&quot;https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;support notice&lt;/a&gt;, the company says the test ran from December 15 to 27 on fewer than 10% of Free, Pro, Max and Ultra accounts, collecting hashed device identifiers along with hardware, system, network and region details, but not chats or documents. It says the code was broader than the test required and could have allowed access to data it did not collect, and that the collected data is being deleted &lt;a href=&quot;https://news.ycombinator.com/item?id=51097445&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;(HN discussion)&lt;/a&gt;.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Commenters note that the FAQ does not give people a way to find out whether their own account was included.&lt;/li&gt;
+&lt;li&gt;One asks whether the &amp;quot;similar test&amp;quot; in the iOS and Android apps behaved differently or collected different information, which the notice does not detail.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;An independent script checks for local traces of that Claude Desktop test.&lt;/strong&gt; The &lt;a href=&quot;https://github.com/LayoutXML/Umber-Finch-check&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;Python tool&lt;/a&gt; reads the app&amp;#x27;s saved records and logs to report whether the module, known as Umber Finch, started, was activated, or had a report accepted by the server. Its author says it only reads files and does not use the network, and cautions that finding nothing is not proof that nothing ran &lt;a href=&quot;https://news.ycombinator.com/item?id=51093851&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;(HN discussion)&lt;/a&gt;.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;One commenter cautions that running scripts downloaded from the internet carries its own malware risk, without suggesting a problem with this one.&lt;/li&gt;
+&lt;li&gt;Another questions how the module differs from other software telemetry that reports back to its vendor.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;The Linux man-pages project is reported to be without active maintenance because of a lack of funding.&lt;/strong&gt; The news comes from a &lt;a href=&quot;https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;mailing list message archived by LWN&lt;/a&gt;; its full text was not available for this briefing, so details of the decision are not summarized here &lt;a href=&quot;https://news.ycombinator.com/item?id=51093501&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;(HN discussion)&lt;/a&gt;.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Several commenters suggest AI tools could keep the pages in step with source code, while another points to layoffs among professional documentation writers as part of a wider problem.&lt;/li&gt;
+&lt;li&gt;One asks which pages the project covers, having assumed that most come from the maintainers of individual software packages.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;A researcher says he has recovered the original source code of the 1988 Morris Worm.&lt;/strong&gt; Sebastian Garcia of Stratosphere &lt;a href=&quot;https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;describes a search&lt;/a&gt; that included writing to more than 30 people connected with the original analysis, and notes that public knowledge of the worm had rested on an incomplete decompilation. He argues that the code contradicts the common explanation that a mistaken reinfection ratio took down the Internet &lt;a href=&quot;https://news.ycombinator.com/item?id=51095312&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;(HN discussion)&lt;/a&gt;.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;A commenter links to a copy of the source on the Internet Archive, while another says the release omits many files mentioned in the article and has had its file modification times wiped.&lt;/li&gt;
+&lt;li&gt;Commenters also ask who held the archives, a detail the author reportedly says he is not authorized to share.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;Meta researchers have released Stem Fission, an open model for separating music into its parts.&lt;/strong&gt; The &lt;a href=&quot;https://github.com/facebookresearch/stem-fission&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;MIT-licensed project&lt;/a&gt; splits a song into vocals, drums, bass and other instruments, and its authors describe it as state of the art, with listeners rating its output on average as highly as the true stems. The large model needs about 7 GB of video memory, while a smaller version needs about 4 GB and runs around 40 times faster &lt;a href=&quot;https://news.ycombinator.com/item?id=51094636&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;(HN discussion)&lt;/a&gt;.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;A producer with sound engineering training who tested it found the separation very strong, but noted a tendency to place sounds such as drum reverb in the &amp;quot;other&amp;quot; stem.&lt;/li&gt;
+&lt;li&gt;Others ask for online listening examples, support for more instruments such as guitar and piano, and clearer benchmark comparisons.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;A study at a Dutch music festival examined why mosquitoes prefer some people.&lt;/strong&gt; Researchers from Radboud University Medical Centre ran a pop-up laboratory at Lowlands, combining questionnaires on hygiene, diet and behaviour with a custom cage to measure attraction. The &lt;a href=&quot;https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;paper in PLOS Neglected Tropical Diseases&lt;/a&gt; reports that mosquitoes were drawn to participants who avoided sunscreen, drank beer and shared their bed &lt;a href=&quot;https://news.ycombinator.com/item?id=51092939&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;(HN discussion)&lt;/a&gt;.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Commenters question whether the preferences would hold for mosquitoes in other countries, and whether the beer association extends to other forms of alcohol.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;A developer has adapted 1990s computer role-playing games to a low-cost handheld.&lt;/strong&gt; Max Chernyak &lt;a href=&quot;https://max.engineer/miyoo-flip-crpgs&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;describes running Fallout and Baldur&amp;#x27;s Gate&lt;/a&gt; on a Miyoo Flip, a device he puts at about $65 on sale, using community reimplementations of the game engines. He used coding agents to add gamepad controls, such as walking with the D-pad and cycling between nearby characters, and to help test the changes &lt;a href=&quot;https://news.ycombinator.com/item?id=51093092&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;(HN discussion)&lt;/a&gt;.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Commenters raise practical limits, including reading text designed for desktop monitors on a small screen and slower combat when managing a six-person party.&lt;/li&gt;
+&lt;li&gt;One expresses concern about limited battery charge protection in inexpensive handhelds of this kind.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;A new group of works enters the public domain on January 1.&lt;/strong&gt; The &lt;a href=&quot;https://publicdomainreview.org/features/entering-the-public-domain/2027/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;Public Domain Review&amp;#x27;s overview&lt;/a&gt; highlights 1931 publications in the United States, including City Lights, Frankenstein and The Waves. Works by people who died in 1956, such as A. A. Milne and Jackson Pollock, open up in &amp;quot;life plus 70 years&amp;quot; countries, while those by people who died in 1976, such as Agatha Christie, do so only where the term is life plus 50 &lt;a href=&quot;https://news.ycombinator.com/item?id=51092981&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;(HN discussion)&lt;/a&gt;.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;"></iframe>
+  <footer>
+    <a href="https://news.ycombinator.com/front?day=2026-12-29">HackerNews front page for this day &#8599;</a>
+    <a href="https://gaurangtandon.com/hn-digest/feed.xml">Subscribe (RSS)</a>
+  </footer>
+  <script>
+(function () {
+  function fit(f) {
+    try { f.style.height =
+      f.contentDocument.documentElement.scrollHeight + 'px'; } catch (e) {}
+  }
+  var frames = document.querySelectorAll('iframe.digest');
+  frames.forEach(function (f) {
+    f.addEventListener('load', function () { fit(f); });
+    if (f.contentDocument) {
+      if (f.contentDocument.readyState === 'complete') fit(f);
+    }
+  });
+  window.addEventListener('resize', function () { frames.forEach(fit); });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>HN Mindful Digest — December 17, 2026</title>
+  <link rel="alternate" type="application/rss+xml" title="HN Mindful Daily Digest" href="https://gaurangtandon.com/hn-digest/feed.xml"/>
+  <style>
+      :root { color-scheme: light dark; }
+      body { max-width: 720px; margin: 0 auto; padding: 2.5rem 1.25rem 4rem;
+        font: 17px/1.7 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+        Helvetica, Arial, sans-serif; color: #1a1a1a; background: #fafafa; }
+      header { border-bottom: 1px solid #e2e2e2; padding-bottom: 1.25rem;
+        margin-bottom: 1.5rem; }
+      h1 { font-size: 1.5rem; margin: 0 0 .25rem; }
+      .date { color: #888; font-size: .9rem; margin: 0; }
+      .body p { margin: 0 0 .6rem; }
+      .body ul { margin: 0 0 1.5rem; padding-left: 1.1rem; list-style: none; }
+      .body li { position: relative; margin: .25rem 0; padding-left: 1rem;
+        font-size: .92rem; color: #555; }
+      .body li::before { content: "\2014"; position: absolute; left: 0;
+        color: #aaa; }
+      a { color: #1a5fb4; }
+      iframe.digest { width: 100%; border: 0; display: block; height: 70vh;
+        background: transparent; }
+      footer { margin-top: 2.5rem; padding-top: 1.25rem;
+        border-top: 1px solid #e2e2e2; font-size: .9rem; color: #666; }
+      footer a { margin-right: 1rem; }
+      @media (prefers-color-scheme: dark) {
+        body { color: #e6e6e6; background: #121212; }
+        header, footer { border-color: #2c2c2c; }
+        .date, footer { color: #9a9a9a; }
+        .body li { color: #a8a8a8; } .body li::before { color: #555; }
+        a { color: #6ea8fe; }
+      }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>HN Mindful Digest — December 17, 2026</h1>
+    <p class="date">Thursday, December 17, 2026</p>
+  </header>
+  <iframe class="digest" sandbox="allow-same-origin allow-popups allow-top-navigation-by-user-activation" srcdoc="&lt;!DOCTYPE html&gt;&lt;html&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;base target=&quot;_blank&quot;&gt;&lt;style&gt;:root{color-scheme:light dark}body{margin:0;font:17px/1.7 -apple-system,BlinkMacSystemFont,&#x27;Segoe UI&#x27;,Roboto,Helvetica,Arial,sans-serif;color:#1a1a1a;background:transparent}p{margin:0 0 .6rem}ul{margin:0 0 1.5rem;padding-left:1.1rem;list-style:none}li{position:relative;margin:.25rem 0;padding-left:1rem;font-size:.92rem;color:#555}li::before{content:&#x27;\2014&#x27;;position:absolute;left:0;color:#aaa}a{color:#1a5fb4}@media(prefers-color-scheme:dark){body{color:#e6e6e6}li{color:#a8a8a8}li::before{color:#555}a{color:#6ea8fe}}&lt;/style&gt;&lt;/head&gt;&lt;body&gt;&lt;p&gt;&lt;em&gt;Today&amp;#x27;s briefing is mostly security fixes across Linux, iOS, PgBouncer and PHP, along with two new AI models, an independent check of AI-generated Lean proofs, and the first major X server release in five years.&lt;/em&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;A Linux kernel flaw lets unprivileged users gain root on kernels from 2018 onward.&lt;/strong&gt; The bug, CVE-2026-145930 or &amp;quot;Dirty Wrap&amp;quot;, is in kTLS, the kernel&amp;#x27;s TLS module. A local user can overwrite the cached contents of any file they can read, and the exploit uses this to modify /bin/su and get root; the &lt;a href=&quot;https://seclists.org/oss-sec/2026/q4/1214&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;disclosure&lt;/a&gt; says it was confirmed on six major distributions in their default configuration. Fixes shipped in stable kernels 6.1.195, 6.6.165, 6.12.122, 6.18.68 and 7.3.9, and the interim mitigation is to stop the tls module from loading (&lt;a href=&quot;https://news.ycombinator.com/item?id=50928210&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Commenters note that Android does not typically enable kTLS, and that the status of BSD systems is not yet clear.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;An iOS bug let an app receive live camera frames after the user had denied camera access.&lt;/strong&gt; According to the &lt;a href=&quot;https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;write-up of CVE-2026-86990&lt;/a&gt;, Apple&amp;#x27;s camera daemon looked up capture sources only by a sequential token and never checked which app owned the source. A sandboxed proof-of-concept app could therefore reuse a source created for Apple&amp;#x27;s Measure app, inherit its permission, and avoid the camera indicator. Apple fixed the issue on 26 October 2026 in iOS and iPadOS 27.2, 26.7.2 and 18.7.11, as well as in macOS and visionOS (&lt;a href=&quot;https://news.ycombinator.com/item?id=50924548&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;A commenter who says they worked on Apple&amp;#x27;s FaceTime team recalls that the green camera indicator was controlled at the level of the process using the camera, so sufficiently privileged processes could bypass it, though they add this may have changed.&lt;/li&gt;&lt;li&gt;Several argue that a camera indicator wired in hardware would be more reliable than one driven by software.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;PgBouncer 1.26.2 fixes ten vulnerabilities, including one where &amp;quot;md5&amp;quot; worked as a password.&lt;/strong&gt; The &lt;a href=&quot;https://www.pgbouncer.org/changelog.html#pgbouncer-126x&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;changelog&lt;/a&gt; explains that when auth_query returned a NULL password, versions 1.6.0 through 1.26.1 stored the literal string &amp;quot;md5&amp;quot; and accepted it as the password. With the default query, this affected roles with expired passwords or no password. Other fixes cover authentication bypasses, memory-safety bugs, and a transaction-pooling flaw that could forward part of one client&amp;#x27;s packet to a connection authenticated as a different user (&lt;a href=&quot;https://news.ycombinator.com/item?id=50928992&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Commenters trace the &amp;quot;md5&amp;quot; value to code intended as an impossible placeholder password, which had been in place for about 13 years.&lt;/li&gt;&lt;li&gt;Some ask how exploitable the bugs are in practice, since connection poolers and databases are rarely exposed to the internet.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;PHP will ship critical security releases today.&lt;/strong&gt; The PHP project &lt;a href=&quot;https://www.php.net/archive/2026.php&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;announced&lt;/a&gt; releases for all supported versions on 17 December 2026, between 14:00 and 14:30 UTC, as part of its regular four-week cycle. It says the issues rated critical require non-default configuration or uncommon setups, and that details and version numbers will be published with the releases (&lt;a href=&quot;https://news.ycombinator.com/item?id=50925121&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Self-hosters describe the work of keeping PHP applications such as Nextcloud patched on a monthly cycle, particularly when distribution packages or official Docker images lag behind upstream fixes.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;Anna&amp;#x27;s Archive says it is probably shutting down after losing access to its servers.&lt;/strong&gt; The shadow library &lt;a href=&quot;https://annas-archive.gl/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;posted&lt;/a&gt; that it is locked out of its servers and most of its donations by what appears to be an enforcement action. It says volunteers and a small number of companies have backed up most of its data. It published a PGP key and a chain of domain attestations, and warned that anyone claiming to be Anna&amp;#x27;s Archive without a message signed by that key should be treated as a fraud (&lt;a href=&quot;https://news.ycombinator.com/item?id=50924202&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Some commenters think the project&amp;#x27;s handling of a Spotify music catalog drew more enforcement pressure than its book collection did.&lt;/li&gt;&lt;li&gt;Others ask why the catalog could not be rebuilt from the copies already seeded to partners, and argue the project should have been distributed enough that it could not be stopped at a single point.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;Google released two real-time voice and video models: Gemini Live 1 and Gemini Live Duplex 1.&lt;/strong&gt; Google&amp;#x27;s &lt;a href=&quot;https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;announcement&lt;/a&gt; describes Gemini Live 1 as its production dialogue model, supporting more than 70 languages and over 2,000 voices. Gemini Live Duplex 1 is its first full-duplex model, meaning it can see, listen and talk at the same time, and it is optimized mainly for English. Both are available in Google AI Studio and through the Live Interactions API, and Gemini Live 1 is also in the Gemini mobile app (&lt;a href=&quot;https://news.ycombinator.com/item?id=50925298&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Commenters suggest it may be considerably cheaper than OpenAI&amp;#x27;s GPT-Live, though no pricing figures were given in the thread.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;Meta released Muse Ember 1.1, a small, low-cost multimodal model for agent workloads.&lt;/strong&gt; Meta&amp;#x27;s &lt;a href=&quot;https://dev.meta.ai/models/muse-ember&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;model page&lt;/a&gt; positions it for high-volume tasks such as coding subtasks, tool calls and document extraction, with text, image, audio and video input. It lists a 1M-token context window at $0.07 per million input tokens and $0.35 per million output tokens. The vendor-reported benchmarks compare it with Claude Haiku 5.5 and GPT-6 Luna (&lt;a href=&quot;https://news.ycombinator.com/item?id=50925648&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;One commenter reports that on their own internal agentic benchmarks it performed slightly better than Haiku 5.5 at roughly a twentieth of the cost.&lt;/li&gt;&lt;li&gt;Others note that it has no batch-processing discount, and that a competing model available through a subscription inference provider can still work out cheaper.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;An MIT mathematician independently checked 60 more theorems in the Alpöge–Anonymous–Claude Lean proofs.&lt;/strong&gt; Andrew Sutherland&amp;#x27;s &lt;a href=&quot;https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;verification page&lt;/a&gt;, whose checks were run with Claude Code, covers theorems in the source beyond its 41 published statements. For each one, he restated it against Mathlib alone, connected it to the source&amp;#x27;s proof, and ran eight kernel and comparison checks, and all 480 checks passed. One checker, nanoda, overflowed its stack on a few exports when run with multiple threads and passed when run on a single thread (&lt;a href=&quot;https://news.ycombinator.com/item?id=50924467&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Some commenters question how much such verification pages add at this point, since they expect AI labs to run the same proof checkers themselves.&lt;/li&gt;&lt;li&gt;Others point out that very large explicit bounds, like the tower of exponents in one of the torsion results, were common in pure mathematics before AI.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;X.Org released xorg-server 26.1.0, its first major X server release in five years.&lt;/strong&gt; The &lt;a href=&quot;https://lists.x.org/archives/xorg-announce/2026-December/003775.html&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;announcement&lt;/a&gt; covers Xorg, Xephyr, Xnest, Xvfb, XWin and XQuartz. The final changes include many fixes for XQuartz and its rootless mode, accessibility support for X11 windows on macOS, and new overflow-checking helpers. Builders are advised to use libpciaccess 0.19 or later (&lt;a href=&quot;https://news.ycombinator.com/item?id=50925118&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;A commenter reports that the release appears to break binary compatibility with older proprietary NVIDIA drivers (the 470xx and 390xx series), which matters for Kepler-era and older GPUs.&lt;/li&gt;&lt;li&gt;Others note that XQuartz 2.8.7 and the 2.9.0 beta for macOS are built on the 26.1 branch.&lt;/li&gt;&lt;/ul&gt;&lt;/body&gt;&lt;/html&gt;"></iframe>
+  <footer>
+    <a href="https://news.ycombinator.com/front?day=2026-12-17">HackerNews front page for this day &#8599;</a>
+    <a href="https://gaurangtandon.com/hn-digest/feed.xml">Subscribe (RSS)</a>
+  </footer>
+  <script>
+(function () {
+  function fit(f) {
+    try { f.style.height =
+      f.contentDocument.documentElement.scrollHeight + 'px'; } catch (e) {}
+  }
+  var frames = document.querySelectorAll('iframe.digest');
+  frames.forEach(function (f) {
+    f.addEventListener('load', function () { fit(f); });
+    if (f.contentDocument) {
+      if (f.contentDocument.readyState === 'complete') fit(f);
+    }
+  });
+  window.addEventListener('resize', function () { frames.forEach(fit); });
+})();
+</script>
+</body>
+</html>

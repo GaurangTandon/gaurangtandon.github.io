@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>HN Mindful Digest — December 9, 2026</title>
+  <link rel="alternate" type="application/rss+xml" title="HN Mindful Daily Digest" href="https://gaurangtandon.com/hn-digest/feed.xml"/>
+  <style>
+      :root { color-scheme: light dark; }
+      body { max-width: 720px; margin: 0 auto; padding: 2.5rem 1.25rem 4rem;
+        font: 17px/1.7 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+        Helvetica, Arial, sans-serif; color: #1a1a1a; background: #fafafa; }
+      header { border-bottom: 1px solid #e2e2e2; padding-bottom: 1.25rem;
+        margin-bottom: 1.5rem; }
+      h1 { font-size: 1.5rem; margin: 0 0 .25rem; }
+      .date { color: #888; font-size: .9rem; margin: 0; }
+      .body p { margin: 0 0 .6rem; }
+      .body ul { margin: 0 0 1.5rem; padding-left: 1.1rem; list-style: none; }
+      .body li { position: relative; margin: .25rem 0; padding-left: 1rem;
+        font-size: .92rem; color: #555; }
+      .body li::before { content: "\2014"; position: absolute; left: 0;
+        color: #aaa; }
+      a { color: #1a5fb4; }
+      iframe.digest { width: 100%; border: 0; display: block; height: 70vh;
+        background: transparent; }
+      footer { margin-top: 2.5rem; padding-top: 1.25rem;
+        border-top: 1px solid #e2e2e2; font-size: .9rem; color: #666; }
+      footer a { margin-right: 1rem; }
+      @media (prefers-color-scheme: dark) {
+        body { color: #e6e6e6; background: #121212; }
+        header, footer { border-color: #2c2c2c; }
+        .date, footer { color: #9a9a9a; }
+        .body li { color: #a8a8a8; } .body li::before { color: #555; }
+        a { color: #6ea8fe; }
+      }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>HN Mindful Digest — December 9, 2026</h1>
+    <p class="date">Wednesday, December 9, 2026</p>
+  </header>
+  <iframe class="digest" sandbox="allow-same-origin allow-popups allow-top-navigation-by-user-activation" srcdoc="&lt;!DOCTYPE html&gt;&lt;html&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;base target=&quot;_blank&quot;&gt;&lt;style&gt;:root{color-scheme:light dark}body{margin:0;font:17px/1.7 -apple-system,BlinkMacSystemFont,&#x27;Segoe UI&#x27;,Roboto,Helvetica,Arial,sans-serif;color:#1a1a1a;background:transparent}p{margin:0 0 .6rem}ul{margin:0 0 1.5rem;padding-left:1.1rem;list-style:none}li{position:relative;margin:.25rem 0;padding-left:1rem;font-size:.92rem;color:#555}li::before{content:&#x27;\2014&#x27;;position:absolute;left:0;color:#aaa}a{color:#1a5fb4}@media(prefers-color-scheme:dark){body{color:#e6e6e6}li{color:#a8a8a8}li::before{color:#555}a{color:#6ea8fe}}&lt;/style&gt;&lt;/head&gt;&lt;body&gt;&lt;p&gt;&lt;em&gt;Today&amp;#x27;s stories cover spatial AI and Rust verification, a debate over AI access for cryptography research, and a few infrastructure and archiving updates.&lt;/em&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Niantic Spatial introduces Vega, a foundation model for 3D mapping and visual positioning.&lt;/strong&gt; &lt;a href=&quot;https://www.nianticspatial.com/blog/vega&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;Vega&lt;/a&gt; builds metric-scale 3D reconstructions from phone, 360°, LiDAR, drone, and satellite imagery, and locates devices from camera images where GPS is unavailable. The company says it reconstructs sites about 15× faster than previous methods and built a 15-billion-Gaussian splat of San Francisco in a weekend. Target uses include field inspection, defense, and real-to-sim training for robots, and access is currently by early-access request (&lt;a href=&quot;https://news.ycombinator.com/item?id=50813095&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Several commenters note that the demos are pre-rendered videos rather than interactive scenes, which makes the reconstruction quality hard to judge.&lt;/li&gt;&lt;li&gt;Some ask whether data from Niantic&amp;#x27;s game players went into the model, given the stated defense applications. Others say the city-scale reconstruction would need continuous updates and streamed level-of-detail rendering before clients could use it like a map.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;Google open-sources Anneal, a formal verifier for Rust built on Lean 4.&lt;/strong&gt; &lt;a href=&quot;https://github.com/google/anneal&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;Anneal&lt;/a&gt; checks a program against a written specification and a proof. It then produces a readable report of what is proven, what is assumed, and what fails, with the goal of extending Rust&amp;#x27;s guarantees to unsafe code and to correctness properties beyond memory safety. The README calls it alpha software that is &amp;quot;not yet a trustworthy oracle for program correctness&amp;quot; but is useful for finding bugs (&lt;a href=&quot;https://news.ycombinator.com/item?id=50818064&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Commenters point to Aeneas, an earlier Rust-to-Lean verification framework, as prior art and ask how the two compare.&lt;/li&gt;&lt;li&gt;A project developer says the public release came earlier than planned. Another user says it previously lived as a subdirectory of a zero-copy repository.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;A cryptographer argues that new limits on using LLMs for cryptanalysis could harm academic research.&lt;/strong&gt; In an &lt;a href=&quot;https://web.eecs.umich.edu/~paulgrub/essay.html&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;essay&lt;/a&gt;, Paul Grubbs traces recent events. The NSA called for an accelerated move to post-quantum cryptography after AI labs made undisclosed cryptanalytic findings, and AI labs and government agencies then discussed restricting this kind of research. Anthropic&amp;#x27;s updated usage policy now prohibits using Claude to develop new ways to break widely used cryptography, and the company acknowledges this may block some legitimate work. Grubbs accepts that the safety concerns are real but argues for narrower safeguards designed together with academic cryptographers (&lt;a href=&quot;https://news.ycombinator.com/item?id=50813672&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Some commenters support temporary limits to vetted researchers, reasoning that the easiest findings will be exhausted before open-weight models reach similar capability.&lt;/li&gt;&lt;li&gt;Others say such restrictions were already in place by around June and predict effort will shift toward running capable models locally.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;Cloudflare releases version 1.0 of its unified CLI, cf.&lt;/strong&gt; The &lt;a href=&quot;https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;cf CLI&lt;/a&gt; exposes more than 2,900 commands generated from Cloudflare&amp;#x27;s API schema. It writes structured JSON to stdout and supports --dry-run on every API command, a design aimed at both people and coding agents. It also replaces Wrangler config files with a type-checked cloudflare.config.ts, and cf migrate converts existing projects (&lt;a href=&quot;https://news.ycombinator.com/item?id=50814250&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Commenters cite the product manager&amp;#x27;s statement that the CLI should cover everything available in the dashboard.&lt;/li&gt;&lt;li&gt;Early reports say cf migrate fails when run through Bun, and the tool requires Node.js.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;Kodak is returning to microfilm manufacturing.&lt;/strong&gt; Kodak &lt;a href=&quot;https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;will produce&lt;/a&gt; camera negative, duplicating, and archiving microfilm, with UK-based Genus distributing it worldwide from 2027. Kodak says the industry&amp;#x27;s last major supplier exited in 2025 and rates the film for 500 years under archival conditions (&lt;a href=&quot;https://news.ycombinator.com/item?id=50818663&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;One commenter reports that their county recorder recently retired a Kodak microfilm writer because film was no longer available and switched to hosted digital storage.&lt;/li&gt;&lt;li&gt;Others recall that older Kalvar dry-process microfilm released acid fumes that damaged nearby materials. The release names a gelatin-silver emulsion but does not describe the processing chemistry.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;A review of the controlled detonation of unstable lead azide in Iowa.&lt;/strong&gt; A &lt;a href=&quot;https://www.science.org/content/blog-post/after-lead-detonation-iowa&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;Science blog post&lt;/a&gt; looks back at the planned detonation of a large stockpile of the explosive at an Iowa munitions plant. According to an excerpt quoted in the discussion, the author attributes the situation to long-term negligence, considers detonation the only remaining option once it arose, and credits the specialists who carried it out (&lt;a href=&quot;https://news.ycombinator.com/item?id=50814491&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Commenters cite reporting that nearly 10,000 pounds of the material had crystallized and become unstable over decades. The Army had warned that a poorly managed explosion could spread toxic fallout across the Midwest.&lt;/li&gt;&lt;li&gt;Several note that misinformation circulated widely, including AI-generated plume maps showing lead reaching the Great Lakes or the East Coast.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;GameStop has sold all of its bitcoin, below its purchase price.&lt;/strong&gt; According to an SEC filing &lt;a href=&quot;https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;reported by CoinDesk&lt;/a&gt;, GameStop sold about 3,858 bitcoin for $328.7 million at an implied average of about $85,200 each. That is nearly 20% below the roughly $106,157 per coin it paid in 2025. It delivered another roughly 864 bitcoin to settle covered call options, and the filing does not establish the overall return (&lt;a href=&quot;https://news.ycombinator.com/item?id=50816784&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Some commenters connect the sale to GameStop&amp;#x27;s recent bulk sale of rare memorabilia and see a broader pattern of selling off assets.&lt;/li&gt;&lt;/ul&gt;&lt;/body&gt;&lt;/html&gt;"></iframe>
+  <footer>
+    <a href="https://news.ycombinator.com/front?day=2026-12-09">HackerNews front page for this day &#8599;</a>
+    <a href="https://gaurangtandon.com/hn-digest/feed.xml">Subscribe (RSS)</a>
+  </footer>
+  <script>
+(function () {
+  function fit(f) {
+    try { f.style.height =
+      f.contentDocument.documentElement.scrollHeight + 'px'; } catch (e) {}
+  }
+  var frames = document.querySelectorAll('iframe.digest');
+  frames.forEach(function (f) {
+    f.addEventListener('load', function () { fit(f); });
+    if (f.contentDocument) {
+      if (f.contentDocument.readyState === 'complete') fit(f);
+    }
+  });
+  window.addEventListener('resize', function () { frames.forEach(fit); });
+})();
+</script>
+</body>
+</html>

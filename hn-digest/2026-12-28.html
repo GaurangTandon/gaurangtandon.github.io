@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>HN Mindful Digest — December 28, 2026</title>
+  <link rel="alternate" type="application/rss+xml" title="HN Mindful Daily Digest" href="https://gaurangtandon.com/hn-digest/feed.xml"/>
+  <style>
+      :root { color-scheme: light dark; }
+      body { max-width: 720px; margin: 0 auto; padding: 2.5rem 1.25rem 4rem;
+        font: 17px/1.7 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+        Helvetica, Arial, sans-serif; color: #1a1a1a; background: #fafafa; }
+      header { border-bottom: 1px solid #e2e2e2; padding-bottom: 1.25rem;
+        margin-bottom: 1.5rem; }
+      h1 { font-size: 1.5rem; margin: 0 0 .25rem; }
+      .date { color: #888; font-size: .9rem; margin: 0; }
+      .body p { margin: 0 0 .6rem; }
+      .body ul { margin: 0 0 1.5rem; padding-left: 1.1rem; list-style: none; }
+      .body li { position: relative; margin: .25rem 0; padding-left: 1rem;
+        font-size: .92rem; color: #555; }
+      .body li::before { content: "\2014"; position: absolute; left: 0;
+        color: #aaa; }
+      a { color: #1a5fb4; }
+      iframe.digest { width: 100%; border: 0; display: block; height: 70vh;
+        background: transparent; }
+      footer { margin-top: 2.5rem; padding-top: 1.25rem;
+        border-top: 1px solid #e2e2e2; font-size: .9rem; color: #666; }
+      footer a { margin-right: 1rem; }
+      @media (prefers-color-scheme: dark) {
+        body { color: #e6e6e6; background: #121212; }
+        header, footer { border-color: #2c2c2c; }
+        .date, footer { color: #9a9a9a; }
+        .body li { color: #a8a8a8; } .body li::before { color: #555; }
+        a { color: #6ea8fe; }
+      }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>HN Mindful Digest — December 28, 2026</h1>
+    <p class="date">Monday, December 28, 2026</p>
+  </header>
+  <iframe class="digest" sandbox="allow-same-origin allow-popups allow-top-navigation-by-user-activation" srcdoc="&lt;!DOCTYPE html&gt;&lt;html&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;base target=&quot;_blank&quot;&gt;&lt;style&gt;:root{color-scheme:light dark}body{margin:0;font:17px/1.7 -apple-system,BlinkMacSystemFont,&#x27;Segoe UI&#x27;,Roboto,Helvetica,Arial,sans-serif;color:#1a1a1a;background:transparent}p{margin:0 0 .6rem}ul{margin:0 0 1.5rem;padding-left:1.1rem;list-style:none}li{position:relative;margin:.25rem 0;padding-left:1rem;font-size:.92rem;color:#555}li::before{content:&#x27;\2014&#x27;;position:absolute;left:0;color:#aaa}a{color:#1a5fb4}@media(prefers-color-scheme:dark){body{color:#e6e6e6}li{color:#a8a8a8}li::before{color:#555}a{color:#6ea8fe}}&lt;/style&gt;&lt;/head&gt;&lt;body&gt;&lt;p&gt;&lt;em&gt;Today&amp;#x27;s briefing covers power savings for Linux on Apple hardware, a new use for a very large formal proof, and two service outages over the holiday period.&lt;/em&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;A developer reports large power savings for Linux on an M4 Max MacBook Pro.&lt;/strong&gt; The &lt;a href=&quot;https://axxzywastaken.github.io/aurora-feed/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;Aurora Feed write-up&lt;/a&gt; describes 18 battery fixes, plus graphics driver and desktop work, that cut power draw by 32% to 64% on one 16-inch machine compared with the earlier Linux setup. Much of the gain comes from letting the display hardware handle static images and video so the GPU can stay asleep, and from switching off idle parts of the chip &lt;a href=&quot;https://news.ycombinator.com/item?id=51080048&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;(HN discussion)&lt;/a&gt;.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Commenters note that the figures come from 12-second samples at very low screen brightness, with battery hours extrapolated rather than measured in a full rundown.&lt;/li&gt;
+&lt;li&gt;One questions the claim of lower idle power than macOS, citing independent M4 Max testing that measured lower macOS consumption during video playback than the write-up reports for macOS at idle.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;Researchers turned a formal proof of the Riemann hypothesis into training data for smaller models.&lt;/strong&gt; The &lt;a href=&quot;https://arxiv.org/abs/2612.32252&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;Riemann-8K paper&lt;/a&gt; draws on a Lean library of more than 17 million lines, which its authors say accompanied a proof released in November, to build 8,058 verified demonstrations. After fine-tuning, Qwen3.8-27B&amp;#x27;s success rate within four attempts rose from 39.34% to 70.49% on the miniF2F benchmark and from 8.60% to 22.04% on ProofNet &lt;a href=&quot;https://news.ycombinator.com/item?id=51080492&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;(HN discussion)&lt;/a&gt;.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;One commenter asks whether the gains depend on this particular proof or would follow from fine-tuning on research-level proofs in general.&lt;/li&gt;
+&lt;li&gt;Another suggests that results like this could make frontier labs less willing to publish the formal proofs their models generate.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;A stool-based method detected 90% of colorectal cancer cases in a University of Geneva study.&lt;/strong&gt; The researchers used machine learning to catalog gut bacteria at the subspecies level, then trained a model to recognize signatures of the disease, &lt;a href=&quot;https://www.sciencedaily.com/releases/2026/12/261220230524.htm&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;according to ScienceDaily&lt;/a&gt;. They see it as a possible routine screening step ahead of colonoscopy, and a clinical trial is being organized to establish which cancer stages and lesions it can detect &lt;a href=&quot;https://news.ycombinator.com/item?id=51076855&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;(HN discussion)&lt;/a&gt;.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Several point out that a detection rate means little without a false positive rate; one commenter who recalculated from the project&amp;#x27;s public code estimated specificity of about 33% at the reported sensitivity.&lt;/li&gt;
+&lt;li&gt;Commenters also note that the existing Cologuard home test has a sensitivity of about 94%, and that colonoscopy allows polyps to be removed before they become cancerous.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;A post on X says an Anthropic engineer confirmed that Claude Desktop contained code the submission describes as a trojan.&lt;/strong&gt; The text of the &lt;a href=&quot;https://twitter.com/addyosmani/status/2137276318526148657&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;linked post&lt;/a&gt; was not available for this briefing, so neither the claim nor what the code did could be verified here. The characterization comes from the submission&amp;#x27;s title &lt;a href=&quot;https://news.ycombinator.com/item?id=51080837&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;(HN discussion)&lt;/a&gt;.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Commenters differ on terminology, with one asking where telemetry ends and a trojan begins, and another likening the code to game anti-cheat software used to enforce terms of service.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;The University of Arizona has taken many systems offline after a cybersecurity incident.&lt;/strong&gt; The incident occurred on December 24, and services requiring a university login, including email, Wi-Fi, Zoom and course platforms, remained unavailable as of the evening of December 27, according to the &lt;a href=&quot;https://it.arizona.edu/incident&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;university&amp;#x27;s updates&lt;/a&gt;. Winter session classes will be briefly delayed, the investigation is in its early stages, and there is no definitive timeline for restoration &lt;a href=&quot;https://news.ycombinator.com/item?id=51081476&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;(HN discussion)&lt;/a&gt;.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Commenters note that universities are frequently targeted around the holidays, when few staff are at work.&lt;/li&gt;
+&lt;li&gt;One points to a separate report of Springer Nature websites, including nature.com, being down since the same date.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;Ansible Galaxy has been unavailable for more than 24 hours.&lt;/strong&gt; The submission reports no estimated recovery time for the service, which is used to share Ansible automation content. The linked &lt;a href=&quot;https://status.ansible.community&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;status page&lt;/a&gt; is community-maintained and is not an official Red Hat page &lt;a href=&quot;https://news.ycombinator.com/item?id=51079983&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;(HN discussion)&lt;/a&gt;.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Some commenters doubt that this is planned maintenance, since that would normally be announced with an outage window, though no cause is confirmed in the thread.&lt;/li&gt;
+&lt;li&gt;One argues that if a security problem is suspected, taking down a platform that distributes widely used automation code is a reasonable precaution, even if communication could be better.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;The cost of insuring AI-related debt has reached a record level.&lt;/strong&gt; The &lt;a href=&quot;https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;Financial Times reports&lt;/a&gt; the increase in its headline; the full article text was not available for this briefing. The discussion centers on credit default swaps, which pay out if a borrower defaults &lt;a href=&quot;https://news.ycombinator.com/item?id=51077249&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;(HN discussion)&lt;/a&gt;.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;For context, one commenter cites a chart suggesting that bank credit default swaps peaked at a little over 400 basis points during the global financial crisis.&lt;/li&gt;
+&lt;li&gt;Another compares the situation to the telecom buildout, where the underlying bet on adoption proved right but took longer than investors expected.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;An explainer describes how the Anubis tool deters web scrapers without CAPTCHAs.&lt;/strong&gt; Anubis asks a visitor&amp;#x27;s browser to solve a small SHA-256 proof-of-work puzzle, which usually takes a few seconds and needs no user input, &lt;a href=&quot;https://www.keyspace.blog/p/the-anime-girl-protecting-websites&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;Keyspace writes&lt;/a&gt;. The open-source, self-hostable tool aims to make large-scale crawling more expensive rather than to block every bot &lt;a href=&quot;https://news.ycombinator.com/item?id=51077295&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;(HN discussion)&lt;/a&gt;.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Commenters question how strong the deterrent is, since an automated browser could wait for the puzzle to finish and then continue.&lt;/li&gt;
+&lt;li&gt;One reports that sites using Anubis often hang until the page is refreshed.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;A blogger argues that RSS readers struggle because they make reading feel like a chore.&lt;/strong&gt; The &lt;a href=&quot;https://dynomight.net/feed-readers/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;Dynomight essay&lt;/a&gt; says unread counts turn a menu of options into a list of obligations, and that combined chronological feeds reward the most frequent publishers. The author considers these design problems mostly solvable and suggests replacing unread counts with the date each blog last published &lt;a href=&quot;https://news.ycombinator.com/item?id=51080118&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;(HN discussion)&lt;/a&gt;.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;One long-time user says the greater hurdle is finding and curating sources at the outset, and that some existing readers already keep unread counts largely out of view.&lt;/li&gt;
+&lt;/ul&gt;&lt;/body&gt;&lt;/html&gt;"></iframe>
+  <footer>
+    <a href="https://news.ycombinator.com/front?day=2026-12-28">HackerNews front page for this day &#8599;</a>
+    <a href="https://gaurangtandon.com/hn-digest/feed.xml">Subscribe (RSS)</a>
+  </footer>
+  <script>
+(function () {
+  function fit(f) {
+    try { f.style.height =
+      f.contentDocument.documentElement.scrollHeight + 'px'; } catch (e) {}
+  }
+  var frames = document.querySelectorAll('iframe.digest');
+  frames.forEach(function (f) {
+    f.addEventListener('load', function () { fit(f); });
+    if (f.contentDocument) {
+      if (f.contentDocument.readyState === 'complete') fit(f);
+    }
+  });
+  window.addEventListener('resize', function () { frames.forEach(fit); });
+})();
+</script>
+</body>
+</html>

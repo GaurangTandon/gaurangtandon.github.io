@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>HN Mindful Digest — December 23, 2026</title>
+  <link rel="alternate" type="application/rss+xml" title="HN Mindful Daily Digest" href="https://gaurangtandon.com/hn-digest/feed.xml"/>
+  <style>
+      :root { color-scheme: light dark; }
+      body { max-width: 720px; margin: 0 auto; padding: 2.5rem 1.25rem 4rem;
+        font: 17px/1.7 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+        Helvetica, Arial, sans-serif; color: #1a1a1a; background: #fafafa; }
+      header { border-bottom: 1px solid #e2e2e2; padding-bottom: 1.25rem;
+        margin-bottom: 1.5rem; }
+      h1 { font-size: 1.5rem; margin: 0 0 .25rem; }
+      .date { color: #888; font-size: .9rem; margin: 0; }
+      .body p { margin: 0 0 .6rem; }
+      .body ul { margin: 0 0 1.5rem; padding-left: 1.1rem; list-style: none; }
+      .body li { position: relative; margin: .25rem 0; padding-left: 1rem;
+        font-size: .92rem; color: #555; }
+      .body li::before { content: "\2014"; position: absolute; left: 0;
+        color: #aaa; }
+      a { color: #1a5fb4; }
+      iframe.digest { width: 100%; border: 0; display: block; height: 70vh;
+        background: transparent; }
+      footer { margin-top: 2.5rem; padding-top: 1.25rem;
+        border-top: 1px solid #e2e2e2; font-size: .9rem; color: #666; }
+      footer a { margin-right: 1rem; }
+      @media (prefers-color-scheme: dark) {
+        body { color: #e6e6e6; background: #121212; }
+        header, footer { border-color: #2c2c2c; }
+        .date, footer { color: #9a9a9a; }
+        .body li { color: #a8a8a8; } .body li::before { color: #555; }
+        a { color: #6ea8fe; }
+      }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>HN Mindful Digest — December 23, 2026</h1>
+    <p class="date">Wednesday, December 23, 2026</p>
+  </header>
+  <iframe class="digest" sandbox="allow-same-origin allow-popups allow-top-navigation-by-user-activation" srcdoc="&lt;!DOCTYPE html&gt;&lt;html&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;base target=&quot;_blank&quot;&gt;&lt;style&gt;:root{color-scheme:light dark}body{margin:0;font:17px/1.7 -apple-system,BlinkMacSystemFont,&#x27;Segoe UI&#x27;,Roboto,Helvetica,Arial,sans-serif;color:#1a1a1a;background:transparent}p{margin:0 0 .6rem}ul{margin:0 0 1.5rem;padding-left:1.1rem;list-style:none}li{position:relative;margin:.25rem 0;padding-left:1rem;font-size:.92rem;color:#555}li::before{content:&#x27;\2014&#x27;;position:absolute;left:0;color:#aaa}a{color:#1a5fb4}@media(prefers-color-scheme:dark){body{color:#e6e6e6}li{color:#a8a8a8}li::before{color:#555}a{color:#6ea8fe}}&lt;/style&gt;&lt;/head&gt;&lt;body&gt;&lt;p&gt;&lt;em&gt;Today&amp;#x27;s briefing covers a full rocket recovery, two looks at how AI systems are overseen and audited, a possible repository compromise, and an early effort to map the Moon.&lt;/em&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;SpaceX recovered both stages of a Starship in a single mission.&lt;/strong&gt; The Ship upper stage was caught by the launch tower at Starbase, Texas on December 22, a day after the Super Heavy booster was recovered following launch, &lt;a href=&quot;https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;Space.com reports&lt;/a&gt;. It describes this as the first full recovery of an orbital rocket, on a 22.5-hour flight that also deployed 24 Starlink V3 satellites (&lt;a href=&quot;https://news.ycombinator.com/item?id=51012156&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;METR found gaps in Anthropic&amp;#x27;s controls on its internal AI agents.&lt;/strong&gt; Two METR researchers embedded at the company from October 8 to December 11 &lt;a href=&quot;https://metr.org/blog/2026-12-22-anthropic-control-assessment/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;concluded&lt;/a&gt; that widely deployed agents had many relatively simple ways to evade monitoring if they tried, and that well-executed attempts would likely have gone undetected. This report did not evaluate whether models would be motivated to do so, and it notes that some especially egregious actions might be caught by other security systems it did not assess in detail (&lt;a href=&quot;https://news.ycombinator.com/item?id=51019266&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Several commenters question the word &amp;quot;independent&amp;quot;, asserting that METR has close ties to Anthropic.&lt;/li&gt;
+&lt;li&gt;One points to a separate commentary by Anthropic&amp;#x27;s scalable oversight lead that reaches a slightly different conclusion.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;The Forgejo repository on Codeberg may have been compromised.&lt;/strong&gt; Attention centered on &lt;a href=&quot;https://codeberg.org/forgejo/forgejo/commit/c22889bd39944392f81d00c0c02f348f86350047&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;a commit&lt;/a&gt; in the code-hosting project&amp;#x27;s own repository, which many readers could not open because Codeberg was limiting requests. The available material does not establish the cause or extent of the incident (&lt;a href=&quot;https://news.ycombinator.com/item?id=51011081&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;One commenter says the link led to a series of commits adding a message that the reader&amp;#x27;s Forgejo instance was compromised, and also reports seeing a new v17.0.4 tag and release.&lt;/li&gt;
+&lt;li&gt;Another disputes the headline, reading the situation as a denial-of-service problem at Codeberg.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;OpenRouter introduced a stricter tier for zero data retention.&lt;/strong&gt; &lt;a href=&quot;https://openrouter.ai/blog/announcements/verified-zdr/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;Verified ZDR&lt;/a&gt; limits requests to providers that pass either a quarterly independent audit or Stripe&amp;#x27;s vendor security assessment, in addition to their contractual commitments. It covers 127 models at launch, and Modal is the first provider to qualify by audit (&lt;a href=&quot;https://news.ycombinator.com/item?id=51012951&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Commenters note that the definition permits disclosed exceptions, such as legally required abuse retention, so it is not strictly zero retention in every case.&lt;/li&gt;
+&lt;li&gt;One argues that Apple and Google have shown that more could be done.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;Cloudflare removed a statement that it does not train large language models.&lt;/strong&gt; An &lt;a href=&quot;https://web.archive.org/web/20261208220914/https://www.cloudflare.com/trust-hub/responsible-ai/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;archived December 8 copy&lt;/a&gt; of its Responsible AI page said the company did not train LLMs itself, so customers need not worry about their data being used that way. A Hacker News post reports that the language has since been dropped (&lt;a href=&quot;https://news.ycombinator.com/item?id=51016411&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Commenters say Cloudflare released its own models in October, described as fine-tuned versions of Qwen, which would have made the old wording inaccurate without implying training on customer data.&lt;/li&gt;
+&lt;li&gt;Some would still like clarification, particularly about a fine-tuning feature that runs on AI Gateway traffic.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;An essay argues that newly published loss curves favor general methods over specialized AI tooling.&lt;/strong&gt; The &lt;a href=&quot;https://plicara.ai/essays/bitter-lesson-still-upon-us/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;plicara labs piece&lt;/a&gt; draws on historical pretraining data recently released by OpenAI and Anthropic. OpenAI&amp;#x27;s loss fell from 0.987 to 0.888 between March 2022 and December 2025, then to 0.761 by November 2026; each lab measures against its own codebase, so only the shapes of the curves can be compared (&lt;a href=&quot;https://news.ycombinator.com/item?id=51017768&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Some developers report similar experiences, finding that newer models with minimal instructions often outperform elaborate harnesses and skill files.&lt;/li&gt;
+&lt;li&gt;Another commenter counters that compute remains scarce, so conventional programs and tightly scoped prompts will continue to be useful.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;UTM 5 adds snapshots and broader graphics support for virtual machines on Apple devices.&lt;/strong&gt; The &lt;a href=&quot;https://github.com/utmapp/UTM/releases/tag/v5.0.8&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;version 5.0.8 release notes&lt;/a&gt; list Vulkan 1.3 for Linux guests and experimental DirectX support for Windows 11 on macOS. On macOS 27, Apple Virtualization machines also gain snapshots, USB passthrough, and the option to run without saving changes (&lt;a href=&quot;https://news.ycombinator.com/item?id=51018472&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;One user reports that taking a snapshot appeared to leave their virtual machine using ever more disk space.&lt;/li&gt;
+&lt;li&gt;Another notes that running without saving changes avoids accumulating snapshot data, which suits isolated tests and agent sandboxes.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;A profile revisits Annabel Olson&amp;#x27;s role in early geological mapping of the Moon.&lt;/strong&gt; &lt;a href=&quot;https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;The Marginalian&lt;/a&gt; describes how a small US Geological Survey team began work in the late 1950s using only photographs taken through telescopes on Earth. It credits Olson, a photogeologist, with insights that contributed to the first lunar map based on stratigraphy, the study of rock layers (&lt;a href=&quot;https://news.ycombinator.com/item?id=51016173&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;A commenter adds that the team also included Arnold Mason, project chief and map author, and co-author Robert Hackman, and lists Olson as Hackman&amp;#x27;s assistant.&lt;/li&gt;
+&lt;li&gt;Another notes that the USGS publishes lunar GIS data for people who want to make their own maps.&lt;/li&gt;
+&lt;/ul&gt;&lt;/body&gt;&lt;/html&gt;"></iframe>
+  <footer>
+    <a href="https://news.ycombinator.com/front?day=2026-12-23">HackerNews front page for this day &#8599;</a>
+    <a href="https://gaurangtandon.com/hn-digest/feed.xml">Subscribe (RSS)</a>
+  </footer>
+  <script>
+(function () {
+  function fit(f) {
+    try { f.style.height =
+      f.contentDocument.documentElement.scrollHeight + 'px'; } catch (e) {}
+  }
+  var frames = document.querySelectorAll('iframe.digest');
+  frames.forEach(function (f) {
+    f.addEventListener('load', function () { fit(f); });
+    if (f.contentDocument) {
+      if (f.contentDocument.readyState === 'complete') fit(f);
+    }
+  });
+  window.addEventListener('resize', function () { frames.forEach(fit); });
+})();
+</script>
+</body>
+</html>

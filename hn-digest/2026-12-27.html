@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>HN Mindful Digest — December 27, 2026</title>
+  <link rel="alternate" type="application/rss+xml" title="HN Mindful Daily Digest" href="https://gaurangtandon.com/hn-digest/feed.xml"/>
+  <style>
+      :root { color-scheme: light dark; }
+      body { max-width: 720px; margin: 0 auto; padding: 2.5rem 1.25rem 4rem;
+        font: 17px/1.7 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+        Helvetica, Arial, sans-serif; color: #1a1a1a; background: #fafafa; }
+      header { border-bottom: 1px solid #e2e2e2; padding-bottom: 1.25rem;
+        margin-bottom: 1.5rem; }
+      h1 { font-size: 1.5rem; margin: 0 0 .25rem; }
+      .date { color: #888; font-size: .9rem; margin: 0; }
+      .body p { margin: 0 0 .6rem; }
+      .body ul { margin: 0 0 1.5rem; padding-left: 1.1rem; list-style: none; }
+      .body li { position: relative; margin: .25rem 0; padding-left: 1rem;
+        font-size: .92rem; color: #555; }
+      .body li::before { content: "\2014"; position: absolute; left: 0;
+        color: #aaa; }
+      a { color: #1a5fb4; }
+      iframe.digest { width: 100%; border: 0; display: block; height: 70vh;
+        background: transparent; }
+      footer { margin-top: 2.5rem; padding-top: 1.25rem;
+        border-top: 1px solid #e2e2e2; font-size: .9rem; color: #666; }
+      footer a { margin-right: 1rem; }
+      @media (prefers-color-scheme: dark) {
+        body { color: #e6e6e6; background: #121212; }
+        header, footer { border-color: #2c2c2c; }
+        .date, footer { color: #9a9a9a; }
+        .body li { color: #a8a8a8; } .body li::before { color: #555; }
+        a { color: #6ea8fe; }
+      }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>HN Mindful Digest — December 27, 2026</h1>
+    <p class="date">Sunday, December 27, 2026</p>
+  </header>
+  <iframe class="digest" sandbox="allow-same-origin allow-popups allow-top-navigation-by-user-activation" srcdoc="&lt;!DOCTYPE html&gt;&lt;html&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;base target=&quot;_blank&quot;&gt;&lt;style&gt;:root{color-scheme:light dark}body{margin:0;font:17px/1.7 -apple-system,BlinkMacSystemFont,&#x27;Segoe UI&#x27;,Roboto,Helvetica,Arial,sans-serif;color:#1a1a1a;background:transparent}p{margin:0 0 .6rem}ul{margin:0 0 1.5rem;padding-left:1.1rem;list-style:none}li{position:relative;margin:.25rem 0;padding-left:1rem;font-size:.92rem;color:#555}li::before{content:&#x27;\2014&#x27;;position:absolute;left:0;color:#aaa}a{color:#1a5fb4}@media(prefers-color-scheme:dark){body{color:#e6e6e6}li{color:#a8a8a8}li::before{color:#555}a{color:#6ea8fe}}&lt;/style&gt;&lt;/head&gt;&lt;body&gt;&lt;p&gt;&lt;em&gt;Today&amp;#x27;s briefing covers a video decoder release, a new C and C++ compiler, a look inside a language model, and several updates from software, policy and hardware.&lt;/em&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;The AV1 video decoder dav1d has reached version 1.6.0, with a reworked threading system.&lt;/strong&gt; The &lt;a href=&quot;https://jbkempf.com/blog/2026/dav1d-1.6.0/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;release notes&lt;/a&gt; describe a mostly lock-free scheduler that decodes a 1080p clip about 12% faster with 32 threads and about 40% faster with 64, with gains of 2 to 3% at 4 or 8 threads. Peak memory use at 1080p with frame threading also falls by 6 to 17%, and the release fixes several rare stalls and deadlocks &lt;a href=&quot;https://news.ycombinator.com/item?id=51071146&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;(HN discussion)&lt;/a&gt;.&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;One commenter notes that PostgreSQL&amp;#x27;s LISTEN/NOTIFY had a similar problem before version 19, with processes being woken only to find they had nothing to do.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;Rysana has released FTLC, a C and C++ compiler designed to shorten production build times.&lt;/strong&gt; The &lt;a href=&quot;https://rysana.com/ftlc&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;project page&lt;/a&gt; says it builds RocksDB at -O3 in 1.98 seconds, against about 19 minutes for GCC 16 on one thread, by using a single process with no object files, separate assembler or linker. The company also claims that the resulting programs run 1.21 times faster and are 1.74 times smaller than GCC&amp;#x27;s on average &lt;a href=&quot;https://news.ycombinator.com/item?id=51066178&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;(HN discussion)&lt;/a&gt;.&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Commenters point to a separate assessment by Daniel Lemire, which found it about 40 times faster than GCC with output about 8% slower on average, and which advised against shipping software built with it today.&lt;/li&gt;&lt;li&gt;Others say it is hard to find details on standards compliance, the standard library used and support for linking other libraries.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;A researcher has identified 56 neurons in Qwen3-32B that carry much of its buffer overflow detection on short C programs.&lt;/strong&gt; According to the &lt;a href=&quot;https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;write-up&lt;/a&gt;, switching them off removed around two-thirds of the model&amp;#x27;s verdict in sampled programs, while switching off the same number of random neurons did not change its answer. The author cautions that the work covers one model and short synthetic samples, and that no signal appeared on real-world code &lt;a href=&quot;https://news.ycombinator.com/item?id=51066798&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;(HN discussion)&lt;/a&gt;.&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;One commenter argues that the missing real-world signal suggests the result is specific to the test cases, leaving open what the neurons actually detect.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;A US House bill would require user registration to download or upload certain AI models of foreign origin.&lt;/strong&gt; The bipartisan TRACE Act, &lt;a href=&quot;https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;introduced on December 9&lt;/a&gt;, would apply to platforms such as Hugging Face and GitHub when they distribute covered models linked to foreign entities of concern. Downloaders would provide names, contact details and affiliations, while individual uploaders would need government-issued identification &lt;a href=&quot;https://news.ycombinator.com/item?id=51068225&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;(HN discussion)&lt;/a&gt;.&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Commenters note that the Commerce Department would set the model-size threshold after enactment, so the number of people affected is hard to predict.&lt;/li&gt;&lt;li&gt;Several question whether it could be enforced, since models could be shared through torrents or other channels.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;Toyota says it is preparing production of all-solid-state EV batteries for a 2027–2028 launch.&lt;/strong&gt; The company &lt;a href=&quot;https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;reports progress on durability&lt;/a&gt;, a central difficulty because battery materials can crack as they expand and contract during charging. It shared no new specifications and expects limited output at first, with mass production closer to 2030 &lt;a href=&quot;https://news.ycombinator.com/item?id=51068653&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;(HN discussion)&lt;/a&gt;.&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Commenters point to reports from as early as 2017 of Toyota working towards production of solid-state batteries, and advise treating the new dates with caution.&lt;/li&gt;&lt;li&gt;One suggests that existing LFP and sodium-ion batteries already offer a middle ground between energy density and longevity.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;Obsidian has published the results of its 2026 user survey.&lt;/strong&gt; The &lt;a href=&quot;https://obsidian.md/2026/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;report&lt;/a&gt; draws on 3,785 people, of whom 97% are satisfied or very satisfied and 94% use community plugins, with local files and offline use the most-liked quality. Two in five use AI with their notes, and the company plans to introduce collaboration in 2027 &lt;a href=&quot;https://news.ycombinator.com/item?id=51067212&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;(HN discussion)&lt;/a&gt;.&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;One commenter would like an official, paid self-hosted sync server, describing the third-party plugin they use as fiddly and weak at resolving conflicts.&lt;/li&gt;&lt;li&gt;Others would prefer a native macOS app to the current Electron one, though one suspects the plugin system makes that impractical.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;An MIT Media Lab project fills arbitrary shapes with non-overlapping, procedurally generated floral patterns.&lt;/strong&gt; Lingdong Huang&amp;#x27;s &lt;a href=&quot;https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;algorithm&lt;/a&gt; places leaves and flowers in the cells of a Voronoi diagram, then routes vines around the cell edges and smooths them with splines. Typography is one intended application, and Huang believes the core ideas can extend to most kinds of ornamental pattern &lt;a href=&quot;https://news.ycombinator.com/item?id=51065904&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;(HN discussion)&lt;/a&gt;.&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;One commenter observes that in the animated example, flowers jitter when they are near moving parts.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;Dither is a programming language for creative coding, also by Lingdong Huang.&lt;/strong&gt; It can be &lt;a href=&quot;https://dither-lang.netlify.app/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;interpreted for quick iteration or compiled for speed&lt;/a&gt;, and it runs on Windows, macOS, Linux and the web. Vector math is built into the syntax, and Dither code can be compiled directly to shaders &lt;a href=&quot;https://news.ycombinator.com/item?id=51070142&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;(HN discussion)&lt;/a&gt;.&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Commenters compare it with Processing and p5.js, with one noting that custom shaders there require switching to GLSL, while Dither keeps them in the same language.&lt;/li&gt;&lt;li&gt;Another points out that the floral pattern project above was written in Dither.&lt;/li&gt;&lt;/ul&gt;&lt;/body&gt;&lt;/html&gt;"></iframe>
+  <footer>
+    <a href="https://news.ycombinator.com/front?day=2026-12-27">HackerNews front page for this day &#8599;</a>
+    <a href="https://gaurangtandon.com/hn-digest/feed.xml">Subscribe (RSS)</a>
+  </footer>
+  <script>
+(function () {
+  function fit(f) {
+    try { f.style.height =
+      f.contentDocument.documentElement.scrollHeight + 'px'; } catch (e) {}
+  }
+  var frames = document.querySelectorAll('iframe.digest');
+  frames.forEach(function (f) {
+    f.addEventListener('load', function () { fit(f); });
+    if (f.contentDocument) {
+      if (f.contentDocument.readyState === 'complete') fit(f);
+    }
+  });
+  window.addEventListener('resize', function () { frames.forEach(fit); });
+})();
+</script>
+</body>
+</html>

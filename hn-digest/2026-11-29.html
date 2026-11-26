@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>HN Mindful Digest — November 29, 2026</title>
+  <link rel="alternate" type="application/rss+xml" title="HN Mindful Daily Digest" href="https://gaurangtandon.com/hn-digest/feed.xml"/>
+  <style>
+      :root { color-scheme: light dark; }
+      body { max-width: 720px; margin: 0 auto; padding: 2.5rem 1.25rem 4rem;
+        font: 17px/1.7 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+        Helvetica, Arial, sans-serif; color: #1a1a1a; background: #fafafa; }
+      header { border-bottom: 1px solid #e2e2e2; padding-bottom: 1.25rem;
+        margin-bottom: 1.5rem; }
+      h1 { font-size: 1.5rem; margin: 0 0 .25rem; }
+      .date { color: #888; font-size: .9rem; margin: 0; }
+      .body p { margin: 0 0 .6rem; }
+      .body ul { margin: 0 0 1.5rem; padding-left: 1.1rem; list-style: none; }
+      .body li { position: relative; margin: .25rem 0; padding-left: 1rem;
+        font-size: .92rem; color: #555; }
+      .body li::before { content: "\2014"; position: absolute; left: 0;
+        color: #aaa; }
+      a { color: #1a5fb4; }
+      iframe.digest { width: 100%; border: 0; display: block; height: 70vh;
+        background: transparent; }
+      footer { margin-top: 2.5rem; padding-top: 1.25rem;
+        border-top: 1px solid #e2e2e2; font-size: .9rem; color: #666; }
+      footer a { margin-right: 1rem; }
+      @media (prefers-color-scheme: dark) {
+        body { color: #e6e6e6; background: #121212; }
+        header, footer { border-color: #2c2c2c; }
+        .date, footer { color: #9a9a9a; }
+        .body li { color: #a8a8a8; } .body li::before { color: #555; }
+        a { color: #6ea8fe; }
+      }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>HN Mindful Digest — November 29, 2026</h1>
+    <p class="date">Sunday, November 29, 2026</p>
+  </header>
+  <iframe class="digest" sandbox="allow-same-origin allow-popups allow-top-navigation-by-user-activation" srcdoc="&lt;!DOCTYPE html&gt;&lt;html&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;base target=&quot;_blank&quot;&gt;&lt;style&gt;:root{color-scheme:light dark}body{margin:0;font:17px/1.7 -apple-system,BlinkMacSystemFont,&#x27;Segoe UI&#x27;,Roboto,Helvetica,Arial,sans-serif;color:#1a1a1a;background:transparent}p{margin:0 0 .6rem}ul{margin:0 0 1.5rem;padding-left:1.1rem;list-style:none}li{position:relative;margin:.25rem 0;padding-left:1rem;font-size:.92rem;color:#555}li::before{content:&#x27;\2014&#x27;;position:absolute;left:0;color:#aaa}a{color:#1a5fb4}@media(prefers-color-scheme:dark){body{color:#e6e6e6}li{color:#a8a8a8}li::before{color:#555}a{color:#6ea8fe}}&lt;/style&gt;&lt;/head&gt;&lt;body&gt;&lt;p&gt;&lt;em&gt;Today&amp;#x27;s selection covers low-precision GPU arithmetic, AI model security and data-sourcing litigation, export enforcement, and several practical changes for developers and email users.&lt;/em&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Researchers emulate FP64 matrix math on low-precision GPU units, up to 83x faster than native FP64.&lt;/strong&gt; A &lt;a href=&quot;https://arxiv.org/abs/2609.37693&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;preliminary paper&lt;/a&gt; by Mazumder, Calotoiu and Hoefler treats the Ozaki scheme II family as one combinatorial problem. The method picks moduli and computation strategies that minimize the number of INT8, FP8, FP6 or FP4 matrix multiplications needed to reproduce an FP64 product. It yields the first FP6 schemes and an FP8 scheme with fewer GEMMs than earlier work, and on three Blackwell GPUs the schemes ran faster than native FP64, by up to 83x on the B300 (&lt;a href=&quot;https://news.ycombinator.com/item?id=50685643&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Commenters explain the motivation: AI-oriented GPUs are much faster at low-precision formats than at the FP64 arithmetic that scientific computing still relies on.&lt;/li&gt;&lt;li&gt;One commenter asks whether minimizing GEMM count is the right objective, compared with optimizing for whichever low-precision operations actually run fastest.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;A paper shows AI agents can implant backdoors in vision-language models by editing weights directly.&lt;/strong&gt; The &lt;a href=&quot;https://arxiv.org/abs/2611.27425&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;TrojanMaxxing paper&lt;/a&gt; treats backdooring as a &amp;quot;weight-space programming&amp;quot; task. Claude Opus 5.5 and Mythos 5.2 agents inspected model weights, made targeted edits without any training or gradient optimization, and co-designed an imperceptible visual trigger. The authors report attack success rates of 93–100% on content moderation and 78–100% on OCR while clean accuracy was maintained (&lt;a href=&quot;https://news.ycombinator.com/item?id=50689903&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Several commenters ask whether the same frontier models could be used to detect these kinds of weight edits.&lt;/li&gt;&lt;li&gt;Others argue the result points toward audited, certified supply chains for model weights rather than reliance on guardrails.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;An amended authors&amp;#x27; complaint alleges Nvidia uploaded pirated books while torrenting and shared them with partners.&lt;/strong&gt; According to &lt;a href=&quot;https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;TorrentFreak&lt;/a&gt;, the authors say Nvidia&amp;#x27;s own torrenting code shows it did not fully disable uploading when it downloaded books from Anna&amp;#x27;s Archive and LibGen. The complaint also alleges that Nvidia shared the material with Adobe through a 250-million-page PDF extraction project, and with Cohere and Imbue. Some of the seeding claims are made &amp;quot;on information and belief,&amp;quot; and Nvidia&amp;#x27;s response is due in December (&lt;a href=&quot;https://news.ycombinator.com/item?id=50689389&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Commenters note that legal exposure in these AI cases increasingly depends on whether companies redistributed data while torrenting, not only on whether they downloaded it.&lt;/li&gt;&lt;li&gt;Some raise the question of where downstream partners such as Adobe would stand if the original data gatherers are found liable.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;Four federal cases describe about $974 million in Nvidia hardware diverted to China.&lt;/strong&gt; An &lt;a href=&quot;https://ailately.com/articles/chip-smuggling-route-to-china&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;analysis of Justice Department filings&lt;/a&gt; finds that eleven people have been charged since November 2025. The cases describe a common pattern: shell companies, falsified end-user paperwork and transshipment through Southeast Asia. The largest is the Supermicro-related case, which cites $510 million in servers, and the article notes that each case&amp;#x27;s figure measures something slightly different (&lt;a href=&quot;https://news.ycombinator.com/item?id=50690625&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;One commenter compares the total with Nvidia&amp;#x27;s quarterly revenue and points out that the diverted amount is spread over multiple years.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;Gmail will remove &amp;quot;Send as&amp;quot; for addresses it does not host in January 2027.&lt;/strong&gt; A &lt;a href=&quot;https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;guide from an email product vendor&lt;/a&gt; explains that Google is also ending Gmailify and POP fetching from other accounts. Forwarding into Gmail, IMAP access, and Send as for Google-hosted or Workspace addresses will keep working. Users who forward a custom domain into Gmail, for example through Cloudflare Email Routing, will need another way to send replies from that domain (&lt;a href=&quot;https://news.ycombinator.com/item?id=50681509&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Commenters point to Google&amp;#x27;s own support announcement as the primary source for the change.&lt;/li&gt;&lt;li&gt;One user notes that similar setups built on other providers, such as Fastmail, are also affected.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;Google&amp;#x27;s Antigravity CLI charges 4x quota per token for named custom agents as of version 1.5.17.&lt;/strong&gt; A &lt;a href=&quot;https://github.com/google-antigravity/antigravity-cli/issues/1890&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;GitHub issue&lt;/a&gt; documents a minimal reproduction. Running agy acp with a custom agent used exactly four times the Gemini weekly and 5-hour quota per token compared with 1.5.16, while the default agent was unchanged. The release notes did not mention the change (&lt;a href=&quot;https://news.ycombinator.com/item?id=50686688&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Commenters link a related issue in which Google indicates the multiplier is intentional rather than a bug.&lt;/li&gt;&lt;li&gt;Others note that it applies to any named custom agent, including ones using Google&amp;#x27;s own models, which left the rationale unclear to them.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;Borland C++ 2.0&amp;#x27;s DOS tools have been reconstructed as source that rebuilds the original binaries byte for byte.&lt;/strong&gt; The &lt;a href=&quot;https://github.com/abedegno/borland-reborn&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;borland-reborn project&lt;/a&gt; covers 22 executables, including BCC, TLINK and TASM. The recovered source has been given readable names and comments, and users must supply the original Borland binaries themselves. A separate &amp;quot;modding&amp;quot; build allows changes to the code and is checked against the original across 1,836 test compiles (&lt;a href=&quot;https://news.ycombinator.com/item?id=50687448&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;One commenter states that the reverse engineering and reconstruction were done largely with AI.&lt;/li&gt;&lt;li&gt;Another notes that the work could help decompilation projects targeting software built with these compilers, and describes related work on MSVC.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;An engineer argues that failover is only reliable if it is used routinely.&lt;/strong&gt; In a &lt;a href=&quot;https://bencane.com/posts/2026-11-25-failover-often/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;post on reliability&lt;/a&gt;, Benjamin Cane describes how idle warm standbys can quietly break through stale connections, changed firewall rules or expired credentials. He also notes that active-active setups may lack the capacity to absorb a full failover. He suggests shifting traffic during every deployment so that failover becomes a well-practiced operation, while cautioning that planned shifts do not test automated detection of unexpected failures (&lt;a href=&quot;https://news.ycombinator.com/item?id=50689816&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Commenters say the main obstacle is usually organizational: drills risk customer disruption, and teams rarely get budget or management support to run them.&lt;/li&gt;&lt;li&gt;Others point to Netflix&amp;#x27;s Chaos Monkey as established prior art for deliberately exercising failure paths.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;A researcher found an unprotected database containing about 2 billion credentials.&lt;/strong&gt; Jeremiah Fowler&amp;#x27;s &lt;a href=&quot;https://www.expressvpn.com/research/2billion-credentials-exposed&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;report, published by ExpressVPN&lt;/a&gt;, describes plaintext logins along with cookies, session tokens and device data that appear to come from infostealer malware. It also lists thousands of Tor .onion accounts. Fowler reported the database to its hosting provider, and public access was restricted several days later; its owner remains unknown (&lt;a href=&quot;https://news.ycombinator.com/item?id=50690043&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Some commenters note that large leaks like this often repackage older credential dumps, and that this one is being publicized by a VPN vendor.&lt;/li&gt;&lt;/ul&gt;&lt;/body&gt;&lt;/html&gt;"></iframe>
+  <footer>
+    <a href="https://news.ycombinator.com/front?day=2026-11-29">HackerNews front page for this day &#8599;</a>
+    <a href="https://gaurangtandon.com/hn-digest/feed.xml">Subscribe (RSS)</a>
+  </footer>
+  <script>
+(function () {
+  function fit(f) {
+    try { f.style.height =
+      f.contentDocument.documentElement.scrollHeight + 'px'; } catch (e) {}
+  }
+  var frames = document.querySelectorAll('iframe.digest');
+  frames.forEach(function (f) {
+    f.addEventListener('load', function () { fit(f); });
+    if (f.contentDocument) {
+      if (f.contentDocument.readyState === 'complete') fit(f);
+    }
+  });
+  window.addEventListener('resize', function () { frames.forEach(fit); });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>HN Mindful Digest — December 18, 2026</title>
+  <link rel="alternate" type="application/rss+xml" title="HN Mindful Daily Digest" href="https://gaurangtandon.com/hn-digest/feed.xml"/>
+  <style>
+      :root { color-scheme: light dark; }
+      body { max-width: 720px; margin: 0 auto; padding: 2.5rem 1.25rem 4rem;
+        font: 17px/1.7 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+        Helvetica, Arial, sans-serif; color: #1a1a1a; background: #fafafa; }
+      header { border-bottom: 1px solid #e2e2e2; padding-bottom: 1.25rem;
+        margin-bottom: 1.5rem; }
+      h1 { font-size: 1.5rem; margin: 0 0 .25rem; }
+      .date { color: #888; font-size: .9rem; margin: 0; }
+      .body p { margin: 0 0 .6rem; }
+      .body ul { margin: 0 0 1.5rem; padding-left: 1.1rem; list-style: none; }
+      .body li { position: relative; margin: .25rem 0; padding-left: 1rem;
+        font-size: .92rem; color: #555; }
+      .body li::before { content: "\2014"; position: absolute; left: 0;
+        color: #aaa; }
+      a { color: #1a5fb4; }
+      iframe.digest { width: 100%; border: 0; display: block; height: 70vh;
+        background: transparent; }
+      footer { margin-top: 2.5rem; padding-top: 1.25rem;
+        border-top: 1px solid #e2e2e2; font-size: .9rem; color: #666; }
+      footer a { margin-right: 1rem; }
+      @media (prefers-color-scheme: dark) {
+        body { color: #e6e6e6; background: #121212; }
+        header, footer { border-color: #2c2c2c; }
+        .date, footer { color: #9a9a9a; }
+        .body li { color: #a8a8a8; } .body li::before { color: #555; }
+        a { color: #6ea8fe; }
+      }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>HN Mindful Digest — December 18, 2026</h1>
+    <p class="date">Friday, December 18, 2026</p>
+  </header>
+  <iframe class="digest" sandbox="allow-same-origin allow-popups allow-top-navigation-by-user-activation" srcdoc="&lt;!DOCTYPE html&gt;&lt;html&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;base target=&quot;_blank&quot;&gt;&lt;style&gt;:root{color-scheme:light dark}body{margin:0;font:17px/1.7 -apple-system,BlinkMacSystemFont,&#x27;Segoe UI&#x27;,Roboto,Helvetica,Arial,sans-serif;color:#1a1a1a;background:transparent}p{margin:0 0 .6rem}ul{margin:0 0 1.5rem;padding-left:1.1rem;list-style:none}li{position:relative;margin:.25rem 0;padding-left:1rem;font-size:.92rem;color:#555}li::before{content:&#x27;\2014&#x27;;position:absolute;left:0;color:#aaa}a{color:#1a5fb4}@media(prefers-color-scheme:dark){body{color:#e6e6e6}li{color:#a8a8a8}li::before{color:#555}a{color:#6ea8fe}}&lt;/style&gt;&lt;/head&gt;&lt;body&gt;&lt;p&gt;&lt;em&gt;Today&amp;#x27;s notable items include new open-weight models, progress on post-quantum certificates and formally verified cryptography, a patch-now authentication flaw, and a close look at how much AI benchmarks can be trusted.&lt;/em&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Mistral released preview versions of two open-weight models, Mistral 5 Nano and Flash.&lt;/strong&gt; According to &lt;a href=&quot;https://mistral.ai/news/mistral-5/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;Mistral&amp;#x27;s announcement&lt;/a&gt;, Nano has 95B parameters (7B active) and can run on a single NVIDIA Hopper GPU, and Flash has 422B parameters (24B active) and scores 40.4 on the Artificial Analysis Intelligence Index. The models were pre-trained jointly with NVIDIA&amp;#x27;s Nemotron team, and they are released under a modified MIT license that is free to use except for high-revenue hosters and large companies (&lt;a href=&quot;https://news.ycombinator.com/item?id=50940325&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Commenters list the architectural choices in the release, including Gated DeltaNet attention, DeepSeek Sparse Attention, hyper connections and multi-token prediction, and suggest Nano could run reasonably well on consumer hardware.&lt;/li&gt;&lt;li&gt;Some note that claims such as the 1M-token context window still need independent evaluation.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;Geomys is building Magnolia, a free post-quantum certificate authority run from Europe.&lt;/strong&gt; &lt;a href=&quot;https://blog.magnolia-ca.eu/hello/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;The announcement&lt;/a&gt; says Magnolia will issue Merkle Tree Certificates through ACME without a separate sign-up. These certificates are designed to make post-quantum signatures practical on the web: the post says an ML-DSA-44 chain with Certificate Transparency is about 13.3 kB, while an equivalent MTC can be as small as 2,300 bytes. Experimental services are already available for ACME client and TLS developers, and the certificates can be tested in Chrome Canary (&lt;a href=&quot;https://news.ycombinator.com/item?id=50942178&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;A commenter describes the issuance flow. A standalone fallback certificate is issued immediately, and the compact Merkle proof arrives later, so existing ACME tooling does not have to wait for the next tree batch.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;A critical Keycloak vulnerability allows authentication bypass and account takeover.&lt;/strong&gt; The flaw is listed in the &lt;a href=&quot;https://nvd.nist.gov/vuln/detail/cve-2026-127227&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;NVD entry&lt;/a&gt;, and CERT-EU has published an &lt;a href=&quot;https://cert.europa.eu/publications/security-advisories/2026-029&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;advisory&lt;/a&gt; on it. Keycloak is a widely used open-source identity and access management server (&lt;a href=&quot;https://news.ycombinator.com/item?id=50942394&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Commenters say the issue only affects realms that use identity brokering, such as login through Google or Entra ID, and that Keycloak 26.8.3, released December 15, contains the fix, with no known workaround.&lt;/li&gt;&lt;li&gt;Several found the NVD page&amp;#x27;s affected-versions list confusing and point to the CERT-EU advisory as the clearer source.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;An open-source project uses a $5 ESP32-S3 as an LTE device without a modem chip or physical SIM.&lt;/strong&gt; &lt;a href=&quot;https://github.com/jonathanmuller/NoModem&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;NoModem&lt;/a&gt; uses the chip&amp;#x27;s Wi-Fi radio as a software-defined radio, runs LTE processing derived from srsRAN, and uses a SoftSIM profile file to get a real IP connection with UDP and TCP sockets. It also includes a receive-only cell scanner. The README says transmitting on licensed frequencies is for test labs only (&lt;a href=&quot;https://news.ycombinator.com/item?id=50947421&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Commenters point out that the lab requirement is costly, since even a basic 4G test setup starts around $2,000, and that sending a small packet takes roughly two seconds.&lt;/li&gt;&lt;li&gt;Some note that the modulation still happens, just in software, so &amp;quot;no modem&amp;quot; is a matter of framing; others compare the project to the earlier RTL-SDR repurposing of TV tuners.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;Researchers used AI agents to formally verify security properties of Signal&amp;#x27;s compiled machine code.&lt;/strong&gt; &lt;a href=&quot;https://arxiv.org/abs/2612.26424&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;The paper&lt;/a&gt; introduces AlphaProof Code, a framework in which humans and AI agents write specifications in the Lean proof assistant and agents produce machine-checked proofs. It was applied to libsignal&amp;#x27;s unmodified compiled Arm code. The result is about 4.0 million lines of Lean proofs built on roughly 15,000 lines of human-vetted specifications and a 15,000-line formalization of Arm machine-code semantics (&lt;a href=&quot;https://news.ycombinator.com/item?id=50946331&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Commenters ask how faithful the Arm model is, noting that 15,000 lines seems small for the full instruction set and that side channels fall outside proofs at this level.&lt;/li&gt;&lt;li&gt;Others observe that verifying compiled output rather than source code could, in principle, expose a compromised compiler.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;Physical Intelligence introduced π1, a robot foundation model trained with actions as a core input type.&lt;/strong&gt; &lt;a href=&quot;https://www.pi.website/blog/pi1&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;The post&lt;/a&gt; describes pre-training that treats robot actions as a first-class modality alongside images, video and text, aimed at long, multi-step household and assembly tasks. The company evaluated it on more than 300 procedurally generated instructions in environments not seen during training, across over ten thousand episodes and 600 hours of testing (&lt;a href=&quot;https://news.ycombinator.com/item?id=50945268&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;One commenter noticed the oven appears to have been preheated in the cooking demo, which raises questions about how the robot would handle interfaces like touchscreens.&lt;/li&gt;&lt;li&gt;Others ask how the company will compete economically with lower-valued Chinese robotics firms.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;An audit of public AI benchmarks finds frequent grading and task-design errors.&lt;/strong&gt; In &lt;a href=&quot;https://hamel.dev/blog/posts/benchmarks/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;this post&lt;/a&gt;, Hamel Husain and Antaripa Saha read agent traces and document problems such as graders rejecting valid answers, impossible tasks, and agents finding answer keys online. They also cite Epoch AI&amp;#x27;s reviews, which mark 12 of 19 popular benchmarks as flawed. Their advice is to rely on your own product evaluations rather than third-party scores (&lt;a href=&quot;https://news.ycombinator.com/item?id=50948647&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Commenters report that open-weight models often perform worse in practice than their Artificial Analysis rankings suggest.&lt;/li&gt;&lt;li&gt;Several say current frontier models are uneven enough across tasks that hands-on testing is the only reliable guide.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;Mojo 1.3.0 adds enums, unions, guard statements and typed exception handling.&lt;/strong&gt; &lt;a href=&quot;https://mojolang.org/releases/v1.3.0/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;The release notes&lt;/a&gt; also list lambda type inference, standard library references that track when they can be invalidated by changes to their container, library performance work, and faster compilation for heavily parameterized code. The documentation was substantially reorganized, including a new Tour of Mojo (&lt;a href=&quot;https://news.ycombinator.com/item?id=50940786&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Some commenters question adding core language constructs after a 1.0 release.&lt;/li&gt;&lt;li&gt;Others ask why separate enum and union keywords are needed when a union without data could cover the enum case.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;Spot prices for 32GB DDR5 server memory modules fell about 38%.&lt;/strong&gt; &lt;a href=&quot;https://www.tomshardware.com/pc-components/ddr5/finished-32gb-ddr5-rdimm-spot-prices-fall-roughly-38-percent-signaling-possible-downstream-relief-while-contract-pricing-remains-stubbornly-high&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;Tom&amp;#x27;s Hardware reports&lt;/a&gt; that the drop may signal some relief further down the supply chain, while contract prices remain high (&lt;a href=&quot;https://news.ycombinator.com/item?id=50940265&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Commenters stress that spot and contract prices differ, so consumer relief may take longer than the headline suggests, and some cite the bullwhip effect in supply chains as context.&lt;/li&gt;&lt;/ul&gt;&lt;/body&gt;&lt;/html&gt;"></iframe>
+  <footer>
+    <a href="https://news.ycombinator.com/front?day=2026-12-18">HackerNews front page for this day &#8599;</a>
+    <a href="https://gaurangtandon.com/hn-digest/feed.xml">Subscribe (RSS)</a>
+  </footer>
+  <script>
+(function () {
+  function fit(f) {
+    try { f.style.height =
+      f.contentDocument.documentElement.scrollHeight + 'px'; } catch (e) {}
+  }
+  var frames = document.querySelectorAll('iframe.digest');
+  frames.forEach(function (f) {
+    f.addEventListener('load', function () { fit(f); });
+    if (f.contentDocument) {
+      if (f.contentDocument.readyState === 'complete') fit(f);
+    }
+  });
+  window.addEventListener('resize', function () { frames.forEach(fit); });
+})();
+</script>
+</body>
+</html>

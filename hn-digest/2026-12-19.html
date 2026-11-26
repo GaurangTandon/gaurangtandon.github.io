@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>HN Mindful Digest — December 19, 2026</title>
+  <link rel="alternate" type="application/rss+xml" title="HN Mindful Daily Digest" href="https://gaurangtandon.com/hn-digest/feed.xml"/>
+  <style>
+      :root { color-scheme: light dark; }
+      body { max-width: 720px; margin: 0 auto; padding: 2.5rem 1.25rem 4rem;
+        font: 17px/1.7 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+        Helvetica, Arial, sans-serif; color: #1a1a1a; background: #fafafa; }
+      header { border-bottom: 1px solid #e2e2e2; padding-bottom: 1.25rem;
+        margin-bottom: 1.5rem; }
+      h1 { font-size: 1.5rem; margin: 0 0 .25rem; }
+      .date { color: #888; font-size: .9rem; margin: 0; }
+      .body p { margin: 0 0 .6rem; }
+      .body ul { margin: 0 0 1.5rem; padding-left: 1.1rem; list-style: none; }
+      .body li { position: relative; margin: .25rem 0; padding-left: 1rem;
+        font-size: .92rem; color: #555; }
+      .body li::before { content: "\2014"; position: absolute; left: 0;
+        color: #aaa; }
+      a { color: #1a5fb4; }
+      iframe.digest { width: 100%; border: 0; display: block; height: 70vh;
+        background: transparent; }
+      footer { margin-top: 2.5rem; padding-top: 1.25rem;
+        border-top: 1px solid #e2e2e2; font-size: .9rem; color: #666; }
+      footer a { margin-right: 1rem; }
+      @media (prefers-color-scheme: dark) {
+        body { color: #e6e6e6; background: #121212; }
+        header, footer { border-color: #2c2c2c; }
+        .date, footer { color: #9a9a9a; }
+        .body li { color: #a8a8a8; } .body li::before { color: #555; }
+        a { color: #6ea8fe; }
+      }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>HN Mindful Digest — December 19, 2026</h1>
+    <p class="date">Saturday, December 19, 2026</p>
+  </header>
+  <iframe class="digest" sandbox="allow-same-origin allow-popups allow-top-navigation-by-user-activation" srcdoc="&lt;!DOCTYPE html&gt;&lt;html&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;base target=&quot;_blank&quot;&gt;&lt;style&gt;:root{color-scheme:light dark}body{margin:0;font:17px/1.7 -apple-system,BlinkMacSystemFont,&#x27;Segoe UI&#x27;,Roboto,Helvetica,Arial,sans-serif;color:#1a1a1a;background:transparent}p{margin:0 0 .6rem}ul{margin:0 0 1.5rem;padding-left:1.1rem;list-style:none}li{position:relative;margin:.25rem 0;padding-left:1rem;font-size:.92rem;color:#555}li::before{content:&#x27;\2014&#x27;;position:absolute;left:0;color:#aaa}a{color:#1a5fb4}@media(prefers-color-scheme:dark){body{color:#e6e6e6}li{color:#a8a8a8}li::before{color:#555}a{color:#6ea8fe}}&lt;/style&gt;&lt;/head&gt;&lt;body&gt;&lt;p&gt;&lt;em&gt;Today&amp;#x27;s briefing covers new local AI models and inference tricks, the limits of formal verification, a CI supply-chain breach, and several shifts in how software is licensed, secured, and run.&lt;/em&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Meta released Muse Glimmer 1.5, a 30B open-weights model for local use.&lt;/strong&gt; Meta describes &lt;a href=&quot;https://dev.meta.ai/models/muse-glimmer&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;Muse Glimmer 1.5&lt;/a&gt; as a dense, multimodal 30-billion-parameter model aimed at agentic and coding tasks, sized to run on a single consumer GPU or a compatible Mac. The &lt;a href=&quot;https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;weights&lt;/a&gt; are released under Apache 2.0. Meta&amp;#x27;s published benchmarks show large gains over version 1.0 and favorable comparisons with similarly sized Qwen models (&lt;a href=&quot;https://news.ycombinator.com/item?id=50957517&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Commenters note that the model comes in at about 17 GB, just over what fits on a common 16 GB GPU.&lt;/li&gt;&lt;li&gt;Several compare its benchmarks to the recently released Mistral 5 Nano and Qwen4-35B-A3B, and note a trade-off: a dense 30B model may decode more slowly than mixture-of-experts models that activate fewer parameters per token, although those models need more total memory.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;A Show HN project runs a 95B mixture-of-experts model at about 108 tokens per second on one RTX 3090.&lt;/strong&gt; &lt;a href=&quot;https://github.com/V3sr/chonk.cpp&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;chonk.cpp&lt;/a&gt; is a set of CUDA extensions for llama.cpp. It keeps frequently used experts cached in VRAM, overlaps PCIe expert transfers with computation, and uses speculative decoding. That lets a 49.7 GiB model run on a 24 GB card, with 64 GB or more of host RAM recommended. The repository publishes benchmarks across GPUs from a 12 GB RTX 3060 (about 18 tokens/s) up to a 96 GB workstation card (&lt;a href=&quot;https://news.ycombinator.com/item?id=50956530&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;The author explains that starting expert transfers earlier, while the GPU was still busy, raised throughput from about 63 to 70 tokens/s with the same number of cache misses and the same amount of data moved.&lt;/li&gt;&lt;li&gt;Others caution that headline tokens-per-second figures can be raised by trading away other qualities, and one early tester reports about 70 tokens/s on an RTX 4090 before tuning.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;Anthropic will restrict use of its upcoming Claude models for LLM pretraining research.&lt;/strong&gt; In a &lt;a href=&quot;https://www.anthropic.com/news/expanding-safeguards-ai-research&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;policy post&lt;/a&gt;, the company says its next Opus model will block requests related to pretraining large language models. It has also changed how it trains public models so they improve more slowly at LLM research. Blocks will be visible to users, who can fall back to an earlier model, and Anthropic&amp;#x27;s internal research models are exempt. The stated reasons are limiting the spread of compute-efficiency techniques, keeping development under human control, and slowing competitors (&lt;a href=&quot;https://news.ycombinator.com/item?id=50960304&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Commenters highlight details from the post: most reinforcement-learning and kernel work will not be blocked on the next model, but more blocks, possibly including RL, are expected later.&lt;/li&gt;&lt;li&gt;Many commenters read the policy mainly as a way to keep customers from using the models to compete with Anthropic.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;A researcher found three syntax bugs in the formally verified parser of Anthropic&amp;#x27;s Rattle language.&lt;/strong&gt; Rattle is a Rust-like language released as a research preview. Its parser is proved to match a grammar written as an executable specification. The &lt;a href=&quot;https://modulovalue.com/blog/bugs-in-a-verified-parser/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;write-up&lt;/a&gt; shows reasonable programs that are rejected anyway, such as an attribute placed before a character literal in a match arm. The author&amp;#x27;s point is that the proof holds, but the specification does not say what its authors intended (&lt;a href=&quot;https://news.ycombinator.com/item?id=50958822&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Commenters note that writing a correct specification is much harder for software than for mathematics: a program&amp;#x27;s spec can run to thousands of lines of edge cases, so errors in the spec itself are more likely.&lt;/li&gt;&lt;li&gt;One commenter, citing the project&amp;#x27;s own threat model, notes that Rattle is not verified end to end and has trusted gaps between source code and its intermediate representation, and in the toolchain.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;Redis confirmed that hijacked engineer GitHub accounts were used to reach its package-signing environment.&lt;/strong&gt; According to a &lt;a href=&quot;https://knoxcall.com/blog/article/redis-github-breach-package-signing-key&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;breach summary&lt;/a&gt;, an attacker first got into a third-party test-results service and took credentials stored there. The attacker then used two engineers&amp;#x27; GitHub tokens to push secret-dumping CI workflows to at least nine public repositories. One of the affected build environments held the APT signing key. Redis rotated its APT and RPM keys into AWS KMS, reports that backup data from 26 entry-level customer databases was copied, and says it found no tampered releases. Systems that pinned the old key now fail with NO_PUBKEY errors (&lt;a href=&quot;https://news.ycombinator.com/item?id=50957204&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Commenters point to an &lt;a href=&quot;https://news.ycombinator.com/item?id=50923985&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;earlier HN thread&lt;/a&gt; on the same incident.&lt;/li&gt;&lt;li&gt;Several suggest returning to separation of duties, where people who can change code cannot deploy it. Others suggest requiring a second factor before CI secrets can be used.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;GitLab.com now supports post-quantum SSH keys.&lt;/strong&gt; With OpenSSH 10.6 or later, &lt;a href=&quot;https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;GitLab.com&lt;/a&gt; supports hybrid post-quantum algorithms for all three parts of an SSH connection: ML-KEM key exchange, an ML-DSA host key, and ML-DSA user keys. Each is paired with a classical algorithm. GitLab notes that the OpenSSH bundled with macOS produces an older experimental key format that it rejects (&lt;a href=&quot;https://news.ycombinator.com/item?id=50961089&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Commenters note that hardware-backed keys such as YubiKeys cannot yet use the new key type.&lt;/li&gt;&lt;li&gt;One observes that GitLab chose the smaller ML-DSA-44 and ML-KEM-768 parameter sets rather than the larger -87 and -1024 variants. Another notes that GitLab&amp;#x27;s recommended configuration still allows fallback to classical algorithms rather than enforcing post-quantum ones.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;Cockroach Labs will stop publishing source code for new CockroachDB releases.&lt;/strong&gt; The company &lt;a href=&quot;https://www.cockroachlabs.com/blog/source-code-protection/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;says&lt;/a&gt; development of CockroachDB and its Pebble storage engine will move to private repositories. The license terms stay the same, and the existing public repository will remain online but will no longer be updated. The company cites AI-assisted vulnerability discovery and AI-based reproduction of code as the reasons (&lt;a href=&quot;https://news.ycombinator.com/item?id=50957123&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Commenters compare the reasoning to the long-standing argument that closed code is more secure. They note that open source rests on the opposite premise, and that released binaries can still be analyzed with decompilers.&lt;/li&gt;&lt;li&gt;Some mention YugabyteDB as an alternative for users affected by the change.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;A study of 40,215 EU-facing websites found trackers still loading after &amp;quot;Reject all&amp;quot; on 42% of sites where the click registered.&lt;/strong&gt; &lt;a href=&quot;https://opendingo.com/research/2026-11-popular-websites&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;OpenDingo&amp;#x27;s report&lt;/a&gt; found cookie banners on 13,235 sites and confirmed a working reject click on 9,260 of them. Half of all sites loaded well-known trackers before the visitor made any choice. The report also found that 28% of sites used a JavaScript library with a known flaw (&lt;a href=&quot;https://news.ycombinator.com/item?id=50961743&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;One commenter explains that consent choices are often stored under the TCF framework in localStorage and read by the tracking scripts themselves, so a script loading does not necessarily mean it ignores the refusal.&lt;/li&gt;&lt;li&gt;Another notes that rules on analytics cookies differ among EU countries, and questions including security findings in a report about consent compliance.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;Immich v4.0 adds passkeys, Apprise notifications, and a beta of FUTO Backups.&lt;/strong&gt; The self-hosted photo manager&amp;#x27;s &lt;a href=&quot;https://immich.app/blog/v4.0.0-release&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;release&lt;/a&gt; also lets any system setting be configured through environment variables, adds HDR previews, and provides a migration path to Postgres 19. FUTO Backups is free during the beta. Paid billing is planned to start from mid-to-late January at a $3/month minimum that includes 500 GB (&lt;a href=&quot;https://news.ycombinator.com/item?id=50957839&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Commenters note that FUTO Backups is the first paid feature connected to Immich, despite an earlier commitment to no paywalled features, and say they will watch where this leads.&lt;/li&gt;&lt;li&gt;Others point out that passkeys had previously been declined, and that bulk-merging duplicates in large libraries is still not supported.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;Cyberpunk 2077 runs on Linux on an M5 Max MacBook Pro at roughly 85–97% of its native macOS performance.&lt;/strong&gt; A &lt;a href=&quot;https://weirdware.io/aurora/cyberpunk-performance.html&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;benchmark report&lt;/a&gt; using Aurora Linux shows 70.65 FPS at 2560×1600 on High settings, compared with 73.13 FPS on macOS. With ray tracing enabled, the figures are 39 FPS on Linux and 42 FPS on macOS. The Linux runs use FEX x86 emulation, vkd3d-proton, and Mesa driver patches, and the report documents each compiler change with careful caveats about measurement (&lt;a href=&quot;https://news.ycombinator.com/item?id=50960211&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Commenters clarify that the game already runs natively on macOS, so the result is about Linux on Apple Silicon.&lt;/li&gt;&lt;li&gt;One reports that Hogwarts Legacy ran better under Aurora Linux on an M4 Pro than through CrossOver on macOS.&lt;/li&gt;&lt;/ul&gt;&lt;/body&gt;&lt;/html&gt;"></iframe>
+  <footer>
+    <a href="https://news.ycombinator.com/front?day=2026-12-19">HackerNews front page for this day &#8599;</a>
+    <a href="https://gaurangtandon.com/hn-digest/feed.xml">Subscribe (RSS)</a>
+  </footer>
+  <script>
+(function () {
+  function fit(f) {
+    try { f.style.height =
+      f.contentDocument.documentElement.scrollHeight + 'px'; } catch (e) {}
+  }
+  var frames = document.querySelectorAll('iframe.digest');
+  frames.forEach(function (f) {
+    f.addEventListener('load', function () { fit(f); });
+    if (f.contentDocument) {
+      if (f.contentDocument.readyState === 'complete') fit(f);
+    }
+  });
+  window.addEventListener('resize', function () { frames.forEach(fit); });
+})();
+</script>
+</body>
+</html>

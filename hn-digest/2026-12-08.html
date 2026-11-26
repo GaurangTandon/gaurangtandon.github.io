@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>HN Mindful Digest — December 8, 2026</title>
+  <link rel="alternate" type="application/rss+xml" title="HN Mindful Daily Digest" href="https://gaurangtandon.com/hn-digest/feed.xml"/>
+  <style>
+      :root { color-scheme: light dark; }
+      body { max-width: 720px; margin: 0 auto; padding: 2.5rem 1.25rem 4rem;
+        font: 17px/1.7 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+        Helvetica, Arial, sans-serif; color: #1a1a1a; background: #fafafa; }
+      header { border-bottom: 1px solid #e2e2e2; padding-bottom: 1.25rem;
+        margin-bottom: 1.5rem; }
+      h1 { font-size: 1.5rem; margin: 0 0 .25rem; }
+      .date { color: #888; font-size: .9rem; margin: 0; }
+      .body p { margin: 0 0 .6rem; }
+      .body ul { margin: 0 0 1.5rem; padding-left: 1.1rem; list-style: none; }
+      .body li { position: relative; margin: .25rem 0; padding-left: 1rem;
+        font-size: .92rem; color: #555; }
+      .body li::before { content: "\2014"; position: absolute; left: 0;
+        color: #aaa; }
+      a { color: #1a5fb4; }
+      iframe.digest { width: 100%; border: 0; display: block; height: 70vh;
+        background: transparent; }
+      footer { margin-top: 2.5rem; padding-top: 1.25rem;
+        border-top: 1px solid #e2e2e2; font-size: .9rem; color: #666; }
+      footer a { margin-right: 1rem; }
+      @media (prefers-color-scheme: dark) {
+        body { color: #e6e6e6; background: #121212; }
+        header, footer { border-color: #2c2c2c; }
+        .date, footer { color: #9a9a9a; }
+        .body li { color: #a8a8a8; } .body li::before { color: #555; }
+        a { color: #6ea8fe; }
+      }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>HN Mindful Digest — December 8, 2026</h1>
+    <p class="date">Tuesday, December 8, 2026</p>
+  </header>
+  <iframe class="digest" sandbox="allow-same-origin allow-popups allow-top-navigation-by-user-activation" srcdoc="&lt;!DOCTYPE html&gt;&lt;html&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;base target=&quot;_blank&quot;&gt;&lt;style&gt;:root{color-scheme:light dark}body{margin:0;font:17px/1.7 -apple-system,BlinkMacSystemFont,&#x27;Segoe UI&#x27;,Roboto,Helvetica,Arial,sans-serif;color:#1a1a1a;background:transparent}p{margin:0 0 .6rem}ul{margin:0 0 1.5rem;padding-left:1.1rem;list-style:none}li{position:relative;margin:.25rem 0;padding-left:1rem;font-size:.92rem;color:#555}li::before{content:&#x27;\2014&#x27;;position:absolute;left:0;color:#aaa}a{color:#1a5fb4}@media(prefers-color-scheme:dark){body{color:#e6e6e6}li{color:#a8a8a8}li::before{color:#555}a{color:#6ea8fe}}&lt;/style&gt;&lt;/head&gt;&lt;body&gt;&lt;p&gt;&lt;em&gt;Today&amp;#x27;s briefing covers two long-lived Linux networking flaws, bold AI-assisted mathematics claims, and several new tools in speech recognition and simulation.&lt;/em&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;A Linux kernel bug lets unprivileged users take over TCP ports.&lt;/strong&gt; A &lt;a href=&quot;https://www.openwall.com/lists/oss-security/2026/12/07/3&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;disclosure on oss-security&lt;/a&gt; describes CVE-2026-143532 (CVSS 7.8). A 2017 performance optimization in kernel 4.11 let some SO_REUSEPORT sockets skip conflict checks, so a local user can bind over a TCP service listening on 0.0.0.0 and receive its new connections without stopping it. The fix is in 7.4-rc4 and stable releases 6.1.194, 6.6.164, 6.12.121, 6.18.67 and 7.3.8, and updating the kernel is the recommended remedy (&lt;a href=&quot;https://news.ycombinator.com/item?id=50800677&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Commenters note that privileged ports below 1024 are not reachable this way, and that the main risk is on shared machines such as bastion hosts where an attacker already has a shell.&lt;/li&gt;&lt;li&gt;One commenter suggests auditd rules as a way to detect attempts to exploit the bug.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;A 21-year-old IPv6 connection-tracking bug can let traffic bypass stateful firewalls.&lt;/strong&gt; According to &lt;a href=&quot;https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;Orca Security&lt;/a&gt;, CVE-2026-139281 (CVSS 9.1) sits in Netfilter&amp;#x27;s IPv6 fragment reassembly code. An offset stored in a single byte can wrap around, which leads conntrack to record a different port than the one the kernel actually delivers to. The bug was introduced in kernel 2.6.15 in 2006 and was found by France&amp;#x27;s ANSSI. No public exploit was known at the time of writing, and fixed versions are available across supported branches (&lt;a href=&quot;https://news.ycombinator.com/item?id=50800830&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Commenters observe that fragmentation appears in many firewall bypasses, and that IPv6 allows fragmentation only at the sending host, not at routers.&lt;/li&gt;&lt;li&gt;Others note that many firewalls already block IPv6 extension headers by default, which limits exposure but also makes those headers largely unusable on the open internet.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;A mathematician says new AI-assisted proofs of several major number theory conjectures are coming.&lt;/strong&gt; In a &lt;a href=&quot;https://twitter.com/__alpoge__/status/2130080183470411888&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;post on X&lt;/a&gt;, Levent Alpöge says that he and an unnamed colleague, &amp;quot;heavily&amp;quot; using Claude, obtained results including the abc conjecture over number fields, effective Mordell, Vojta&amp;#x27;s conjecture, and a new proof of the extended Riemann hypothesis. He says the key step was finding &amp;quot;the right definition,&amp;quot; and that the work has not yet been released beyond a statements-only document. These are claims only, and they have not been checked by other mathematicians (&lt;a href=&quot;https://news.ycombinator.com/item?id=50802204&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Several commenters ask that the process and prompts be shared, so that others can reproduce the work and judge how much credit belongs to the human authors.&lt;/li&gt;&lt;li&gt;Others ask whether results like these depend mainly on large amounts of compute that few researchers can access.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;An essay considers what mathematics becomes when AI can produce proofs.&lt;/strong&gt; In &lt;a href=&quot;https://davidbessis.substack.com/p/beyond-the-theorem-economy&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;&amp;quot;Beyond the theorem economy,&amp;quot;&lt;/a&gt; former researcher David Bessis summarizes a talk he gave at the École normale supérieure in Paris. The talk was built around six claims: three theses about the nature of mathematics and three personal bets about its future. He writes that he now expects an AI proof of the Riemann hypothesis soon, and notes that Alpöge announced a proposed AI-assisted proof two days after the talk (&lt;a href=&quot;https://news.ycombinator.com/item?id=50802424&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Commenters extend the argument beyond mathematics and ask whether other knowledge fields will see similar disruption, with expertise concentrating in large AI labs.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;Cohere releases Transcribe 2, an open-weight speech recognition model.&lt;/strong&gt; &lt;a href=&quot;https://cohere.com/blog/transcribe-2&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;Cohere announced&lt;/a&gt; Transcribe 2 and a 450M-parameter Transcribe 2 Nano under the Apache 2.0 license, with weights on Hugging Face. The company says it has the lowest word error rate of any open model on the Open ASR Leaderboard. It adds word-level timestamps, automatic language detection, and a choice of verbatim or cleaned-up transcripts (&lt;a href=&quot;https://news.ycombinator.com/item?id=50799662&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;One commenter points out that Cohere compares against an older version of MAI-Transcribe, and suggests a current comparison would be less favorable.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;Researchers present a small learned solver for real-time cloth simulation.&lt;/strong&gt; The &lt;a href=&quot;https://zhoujingyu.com/nedo/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;Neural Deformable Optimizer (NeDO)&lt;/a&gt;, from Dalian University of Technology and NVIDIA, is a roughly 110K-parameter network that iteratively minimizes the standard implicit-Euler energy. It was trained without supervision in about 98 minutes on a single RTX 4090. The authors report that it converges faster than traditional solvers, has no cloth intersections, and generalizes to multi-layer garments and volumetric bodies, and community ports to WebGPU, Rust and Snapchat Lenses have already appeared (&lt;a href=&quot;https://news.ycombinator.com/item?id=50803387&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;A commenter clarifies that this is a hybrid: the learned model runs inside a physics-based optimization loop rather than replacing the physics.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;Allstate&amp;#x27;s CEO says the company&amp;#x27;s week-long outage was a deliberate shutdown.&lt;/strong&gt; &lt;a href=&quot;https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;TechCrunch reports&lt;/a&gt; that Tom Wilson told agency owners in an internal video that the outage starting November 23 was &amp;quot;necessary&amp;quot; and intentional. He did not say what triggered it or whether there had been a cyberattack. Some internal systems were reportedly still down as of December 7, agencies were offered average payments of about $2,000, and Allstate has not filed an SEC cybersecurity disclosure (&lt;a href=&quot;https://news.ycombinator.com/item?id=50803268&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Several commenters read the remarks as describing a precautionary shutdown in response to a serious security incident, though nothing in the reporting confirms this.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;GitHub Actions and Pages had a service disruption.&lt;/strong&gt; GitHub&amp;#x27;s &lt;a href=&quot;https://www.githubstatus.com/incidents/53t083fsgv4t&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;status page&lt;/a&gt; reported failures and delays in queueing and running Actions workflows on December 7, along with degraded performance on Pages. Mitigations were applied and the incident was marked resolved at 20:09 UTC, with a root-cause analysis promised (&lt;a href=&quot;https://news.ycombinator.com/item?id=50799396&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Several commenters describe moving CI and hosting to self-hosted Forgejo or GitLab after repeated outages, and report that the migrations took about a day.&lt;/li&gt;&lt;/ul&gt;&lt;/body&gt;&lt;/html&gt;"></iframe>
+  <footer>
+    <a href="https://news.ycombinator.com/front?day=2026-12-08">HackerNews front page for this day &#8599;</a>
+    <a href="https://gaurangtandon.com/hn-digest/feed.xml">Subscribe (RSS)</a>
+  </footer>
+  <script>
+(function () {
+  function fit(f) {
+    try { f.style.height =
+      f.contentDocument.documentElement.scrollHeight + 'px'; } catch (e) {}
+  }
+  var frames = document.querySelectorAll('iframe.digest');
+  frames.forEach(function (f) {
+    f.addEventListener('load', function () { fit(f); });
+    if (f.contentDocument) {
+      if (f.contentDocument.readyState === 'complete') fit(f);
+    }
+  });
+  window.addEventListener('resize', function () { frames.forEach(fit); });
+})();
+</script>
+</body>
+</html>

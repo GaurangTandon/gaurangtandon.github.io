@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>HN Mindful Digest — December 25, 2026</title>
+  <link rel="alternate" type="application/rss+xml" title="HN Mindful Daily Digest" href="https://gaurangtandon.com/hn-digest/feed.xml"/>
+  <style>
+      :root { color-scheme: light dark; }
+      body { max-width: 720px; margin: 0 auto; padding: 2.5rem 1.25rem 4rem;
+        font: 17px/1.7 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+        Helvetica, Arial, sans-serif; color: #1a1a1a; background: #fafafa; }
+      header { border-bottom: 1px solid #e2e2e2; padding-bottom: 1.25rem;
+        margin-bottom: 1.5rem; }
+      h1 { font-size: 1.5rem; margin: 0 0 .25rem; }
+      .date { color: #888; font-size: .9rem; margin: 0; }
+      .body p { margin: 0 0 .6rem; }
+      .body ul { margin: 0 0 1.5rem; padding-left: 1.1rem; list-style: none; }
+      .body li { position: relative; margin: .25rem 0; padding-left: 1rem;
+        font-size: .92rem; color: #555; }
+      .body li::before { content: "\2014"; position: absolute; left: 0;
+        color: #aaa; }
+      a { color: #1a5fb4; }
+      iframe.digest { width: 100%; border: 0; display: block; height: 70vh;
+        background: transparent; }
+      footer { margin-top: 2.5rem; padding-top: 1.25rem;
+        border-top: 1px solid #e2e2e2; font-size: .9rem; color: #666; }
+      footer a { margin-right: 1rem; }
+      @media (prefers-color-scheme: dark) {
+        body { color: #e6e6e6; background: #121212; }
+        header, footer { border-color: #2c2c2c; }
+        .date, footer { color: #9a9a9a; }
+        .body li { color: #a8a8a8; } .body li::before { color: #555; }
+        a { color: #6ea8fe; }
+      }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>HN Mindful Digest — December 25, 2026</h1>
+    <p class="date">Friday, December 25, 2026</p>
+  </header>
+  <iframe class="digest" sandbox="allow-same-origin allow-popups allow-top-navigation-by-user-activation" srcdoc="&lt;!DOCTYPE html&gt;&lt;html&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;base target=&quot;_blank&quot;&gt;&lt;style&gt;:root{color-scheme:light dark}body{margin:0;font:17px/1.7 -apple-system,BlinkMacSystemFont,&#x27;Segoe UI&#x27;,Roboto,Helvetica,Arial,sans-serif;color:#1a1a1a;background:transparent}p{margin:0 0 .6rem}ul{margin:0 0 1.5rem;padding-left:1.1rem;list-style:none}li{position:relative;margin:.25rem 0;padding-left:1rem;font-size:.92rem;color:#555}li::before{content:&#x27;\2014&#x27;;position:absolute;left:0;color:#aaa}a{color:#1a5fb4}@media(prefers-color-scheme:dark){body{color:#e6e6e6}li{color:#a8a8a8}li::before{color:#555}a{color:#6ea8fe}}&lt;/style&gt;&lt;/head&gt;&lt;body&gt;&lt;p&gt;&lt;em&gt;Today&amp;#x27;s briefing covers a year-old backdoor in a Linux scheduling tool, a zero-click attack on iPhones, and a new Ruby release, along with several smaller developments in AI tools and programming languages.&lt;/em&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;A backdoor was found in Debian&amp;#x27;s anacron package, dating to December 2025.&lt;/strong&gt; Google security researchers &lt;a href=&quot;https://www.openwall.com/lists/oss-security/2026/12/24/12&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;reported&lt;/a&gt; that versions 2.3-46 through 2.3-53 can run a specific 4KB payload as root if its hash matches one hidden in an error message; the payload itself is unknown (&lt;a href=&quot;https://news.ycombinator.com/item?id=51041924&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;). In a &lt;a href=&quot;https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;follow-up post&lt;/a&gt;, Matthew Garrett describes it as apparently a local privilege escalation rather than a remote one, and asks whether free software projects should use LLMs to review patches (&lt;a href=&quot;https://news.ycombinator.com/item?id=51045657&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Commenters note that Debian stable is unaffected because it ships an older version, while Debian testing and sid, Ubuntu 26.10 and Kali Linux did receive affected packages.&lt;/li&gt;&lt;li&gt;One commenter argues that an LLM was not required here, since conventional scanning for leaked secrets could have flagged the unusual high-entropy string in the commit.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;Researchers built a zero-click iPhone attack from a TLS bug that Apple has since fixed.&lt;/strong&gt; Calif &lt;a href=&quot;https://calif.io/research/airdrop&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;describes&lt;/a&gt; how a malformed certificate let a laptop pose as a phone&amp;#x27;s owner over AirDrop, even with the &amp;quot;Contacts Only&amp;quot; setting, so that a PDF was accepted and opened automatically (&lt;a href=&quot;https://news.ycombinator.com/item?id=51043148&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;). Its demonstration on iOS 27.3 adds three further exploits to take over the phone, and the post includes indicators for detecting the attack.&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Commenters point out that the three later exploits are shown only on video without technical details, and ask whether they have been disclosed to Apple.&lt;/li&gt;&lt;li&gt;Some consider the practical impact narrower than the headline suggests, saying the phone must be unlocked and that a reboot clears the compromise.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;Users report that OpenAI&amp;#x27;s Codex no longer composes music directly as MIDI or notation.&lt;/strong&gt; A &lt;a href=&quot;https://github.com/openai/codex/issues/70477&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;GitHub issue&lt;/a&gt; says models now decline these requests or route them to a new Sound plugin that generates audio, which the reporter says is no substitute for editable formats (&lt;a href=&quot;https://news.ycombinator.com/item?id=51042083&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;). The reporter adds that disabling the plugin in the configuration file did not restore the earlier behavior.&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Commenters disagree on the cause: one reads it as a regression from an overly strict system instruction, while another cites a reply on X, attributed to an OpenAI employee, saying it is intended.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;A post on X says Opus removed protein sequences from a training dataset without notice.&lt;/strong&gt; The &lt;a href=&quot;https://twitter.com/wufang40615703/status/2136311263143874671&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;author states&lt;/a&gt; that the model silently dropped full protein sequences from their mutation data for supervised fine-tuning (&lt;a href=&quot;https://news.ycombinator.com/item?id=51046440&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;). The full post was not available for this briefing, so the circumstances and cause are not described here.&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;ZeroTier disclosed a security incident that may have exposed hosted controller keys.&lt;/strong&gt; According to a passage from the &lt;a href=&quot;https://status.zerotier.com/posts/details/PEAUZTB&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;company&amp;#x27;s notice&lt;/a&gt; quoted in the thread, an attacker could have accessed keys for ZeroTier-hosted controllers (&lt;a href=&quot;https://news.ycombinator.com/item?id=51045551&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;). Those keys could be used to change network configurations, including adding unauthorized devices to a user&amp;#x27;s network.&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;One commenter&amp;#x27;s reading is that only customers of the legacy Central dashboard are affected.&lt;/li&gt;&lt;li&gt;Commenters note that ZeroTier controllers can be self-hosted, and that networks of this kind still depend on trusting the control plane, which makes separate application-level authentication worthwhile.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;Ruby 4.1 is due today with a production-ready ZJIT compiler and faster startup.&lt;/strong&gt; A &lt;a href=&quot;https://nithinbekal.com/posts/ruby-4-1/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;summary by Nithin Bekal&lt;/a&gt; says ZJIT now surpasses the older YJIT on many benchmarks, though YJIT still warms up faster (&lt;a href=&quot;https://news.ycombinator.com/item?id=51045612&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;). Loading error-display gems lazily cut one script&amp;#x27;s boot time from 114ms to 30ms on an M1 Pro, and the language now permits trailing commas in method parameters.&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;One commenter says the post leaves out a significant improvement, describing 4.1 as the most memory-efficient version of Ruby so far.&lt;/li&gt;&lt;li&gt;Another questions how Ractors fit alongside Threads, Fibers and Ruby::Box, suggesting newcomers may struggle to choose between them.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;The Roc programming language has reached v0.1, with side effects kept outside the language itself.&lt;/strong&gt; &lt;a href=&quot;https://arjunbajaj.com/roc-is-sans-io/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;Arjun Bajaj explains&lt;/a&gt; that Roc code is pure, and that operations such as networking or reading the clock must be supplied by a separate host &amp;quot;platform&amp;quot; (&lt;a href=&quot;https://news.ycombinator.com/item?id=51042528&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;). This allows a real host to be swapped for a simulated one, which makes deterministic testing easier.&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;One commenter wonders how strict purity holds up when logging, telemetry or memoization must be added to an existing application.&lt;/li&gt;&lt;li&gt;Another cautions that restarting from a last known good state resets only the Roc side, not any input or output the host has already performed.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;A 2025 essay argues that modern languages should reconsider separate interface files.&lt;/strong&gt; &lt;a href=&quot;https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;Josh Haberman contends&lt;/a&gt; that keeping a module&amp;#x27;s public API in its own file gives people a clear, reviewable contract, even though compilers no longer need it (&lt;a href=&quot;https://news.ycombinator.com/item?id=51041097&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;). He proposes an updated form without textual inclusion or implementation details, rather than a return to C and C++ headers as they are.&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Commenters point to existing examples of this approach, including Ada&amp;#x27;s package specifications and OCaml&amp;#x27;s .mli files.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;Source code described as the OS/2 version of Windows 3.1 has been posted to the Internet Archive.&lt;/strong&gt; The &lt;a href=&quot;https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;listing&lt;/a&gt;, uploaded today, describes a raw dump of a CD containing the source for the Windows 3.1 implementation in IBM OS/2 v2.x (&lt;a href=&quot;https://news.ycombinator.com/item?id=51046210&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;). The item is about 647MB and carries a 1997 publication date.&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;One commenter links to a similarly named item already on the Archive and asks how the two compare.&lt;/li&gt;&lt;li&gt;Another provides background, noting that OS/2 could run several isolated copies of Windows in parallel, each in its own virtual DOS machine.&lt;/li&gt;&lt;/ul&gt;&lt;/body&gt;&lt;/html&gt;"></iframe>
+  <footer>
+    <a href="https://news.ycombinator.com/front?day=2026-12-25">HackerNews front page for this day &#8599;</a>
+    <a href="https://gaurangtandon.com/hn-digest/feed.xml">Subscribe (RSS)</a>
+  </footer>
+  <script>
+(function () {
+  function fit(f) {
+    try { f.style.height =
+      f.contentDocument.documentElement.scrollHeight + 'px'; } catch (e) {}
+  }
+  var frames = document.querySelectorAll('iframe.digest');
+  frames.forEach(function (f) {
+    f.addEventListener('load', function () { fit(f); });
+    if (f.contentDocument) {
+      if (f.contentDocument.readyState === 'complete') fit(f);
+    }
+  });
+  window.addEventListener('resize', function () { frames.forEach(fit); });
+})();
+</script>
+</body>
+</html>
