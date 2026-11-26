@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>HN Mindful Digest — December 6, 2026</title>
+  <link rel="alternate" type="application/rss+xml" title="HN Mindful Daily Digest" href="https://gaurangtandon.com/hn-digest/feed.xml"/>
+  <style>
+      :root { color-scheme: light dark; }
+      body { max-width: 720px; margin: 0 auto; padding: 2.5rem 1.25rem 4rem;
+        font: 17px/1.7 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+        Helvetica, Arial, sans-serif; color: #1a1a1a; background: #fafafa; }
+      header { border-bottom: 1px solid #e2e2e2; padding-bottom: 1.25rem;
+        margin-bottom: 1.5rem; }
+      h1 { font-size: 1.5rem; margin: 0 0 .25rem; }
+      .date { color: #888; font-size: .9rem; margin: 0; }
+      .body p { margin: 0 0 .6rem; }
+      .body ul { margin: 0 0 1.5rem; padding-left: 1.1rem; list-style: none; }
+      .body li { position: relative; margin: .25rem 0; padding-left: 1rem;
+        font-size: .92rem; color: #555; }
+      .body li::before { content: "\2014"; position: absolute; left: 0;
+        color: #aaa; }
+      a { color: #1a5fb4; }
+      iframe.digest { width: 100%; border: 0; display: block; height: 70vh;
+        background: transparent; }
+      footer { margin-top: 2.5rem; padding-top: 1.25rem;
+        border-top: 1px solid #e2e2e2; font-size: .9rem; color: #666; }
+      footer a { margin-right: 1rem; }
+      @media (prefers-color-scheme: dark) {
+        body { color: #e6e6e6; background: #121212; }
+        header, footer { border-color: #2c2c2c; }
+        .date, footer { color: #9a9a9a; }
+        .body li { color: #a8a8a8; } .body li::before { color: #555; }
+        a { color: #6ea8fe; }
+      }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>HN Mindful Digest — December 6, 2026</h1>
+    <p class="date">Sunday, December 6, 2026</p>
+  </header>
+  <iframe class="digest" sandbox="allow-same-origin allow-popups allow-top-navigation-by-user-activation" srcdoc="&lt;!DOCTYPE html&gt;&lt;html&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;base target=&quot;_blank&quot;&gt;&lt;style&gt;:root{color-scheme:light dark}body{margin:0;font:17px/1.7 -apple-system,BlinkMacSystemFont,&#x27;Segoe UI&#x27;,Roboto,Helvetica,Arial,sans-serif;color:#1a1a1a;background:transparent}p{margin:0 0 .6rem}ul{margin:0 0 1.5rem;padding-left:1.1rem;list-style:none}li{position:relative;margin:.25rem 0;padding-left:1rem;font-size:.92rem;color:#555}li::before{content:&#x27;\2014&#x27;;position:absolute;left:0;color:#aaa}a{color:#1a5fb4}@media(prefers-color-scheme:dark){body{color:#e6e6e6}li{color:#a8a8a8}li::before{color:#555}a{color:#6ea8fe}}&lt;/style&gt;&lt;/head&gt;&lt;body&gt;&lt;p&gt;&lt;em&gt;Today&amp;#x27;s briefing covers agent memory and speech recognition, several cryptography updates, a new Intel CPU erratum, and a large data release from the Gaia space telescope.&lt;/em&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Searching raw event logs matched or beat dedicated memory systems for AI agents.&lt;/strong&gt; A &lt;a href=&quot;https://hatchery.build/blog/the-bitter-lesson-for-agent-memory&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;Hatchery blog post&lt;/a&gt; reports that letting an agent run SQL queries and searches over its own event log matched or outperformed specialised memory systems on the major memory benchmarks, and that results improved with stronger models. The authors argue that memory systems lose useful information when they compress it ahead of time. They propose keeping an unchanged event log with derived views layered on top, so that compression happens only when a question is asked (&lt;a href=&quot;https://news.ycombinator.com/item?id=50779419&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Commenters note that the study compared against plain full-text search but did not test adding vector embeddings of the raw events, which some suspect would score higher still.&lt;/li&gt;
+&lt;li&gt;Several practitioners say built-in memory features in coding agents can pile up large amounts of injected context on big projects, and that they turn memory off and keep sessions small instead.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;Microsoft released MAI Transcribe 2.5, a speech recognition model.&lt;/strong&gt; Microsoft &lt;a href=&quot;https://microsoft.ai/news/mai-transcribe-2-5/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;says&lt;/a&gt; the model is faster than version 2 and more accurate at both transcription and speaker separation (diarization). It supports up to 10,000 custom keywords, covers 65 languages, and costs $0.10 per hour of audio. The company says it processes an hour of audio in under six seconds (&lt;a href=&quot;https://news.ycombinator.com/item?id=50780836&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;One commenter tried it in Microsoft&amp;#x27;s web playground, which requires a Microsoft login, and transcribed a 24-minute file in about 20 seconds.&lt;/li&gt;
+&lt;li&gt;Others point out that Deepgram&amp;#x27;s models are missing from the published comparisons, and ask whether the speed advantage holds for short clips.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;OpenSSH added an optional signature type that combines a post-quantum algorithm with a classical one.&lt;/strong&gt; A &lt;a href=&quot;https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;commit to OpenSSH&lt;/a&gt; adds signatures that pair ML-DSA 87, a post-quantum scheme, with ECDSA P-384, along with a matching certificate type. The design follows an IETF draft, and the feature is not yet enabled by default (&lt;a href=&quot;https://news.ycombinator.com/item?id=50781297&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Commenters point to a related OpenSSH change that makes ECDSA P-384 the default key type, and to a Yubico beta program adding ML-DSA support to YubiKeys.&lt;/li&gt;
+&lt;li&gt;Some caution that many projects changing their cryptography at the same time raises the chance of mistakes, and cite past distrust of algorithms such as Dual_EC_DRBG.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;Unconfirmed reports suggest a faster attack on elliptic-curve keys, with no change for RSA.&lt;/strong&gt; John D. Cook &lt;a href=&quot;https://www.johndcook.com/blog/2026/12/05/dlp-attack/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;writes&lt;/a&gt; that current speculation describes an algorithm cutting the security of an N-bit elliptic-curve key from N/2 bits to N/3 bits. By his estimate, a 256-bit key would then offer about 85 bits of security, and breaking one would cost roughly $10 million to $1 billion. He notes that a 384-bit key would keep the 128-bit security level that 256-bit keys were assumed to provide (&lt;a href=&quot;https://news.ycombinator.com/item?id=50777765&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Commenters note that the post gives no source for the rumors.&lt;/li&gt;
+&lt;li&gt;Others ask a practical question: is the expensive work done once per curve and then reused for every key, or must it be repeated for each key? The answer changes how serious the threat is.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;Dozens of major domains still sign email with keys from a 2008 Debian bug.&lt;/strong&gt; From 2006 to 2008, a flaw in Debian&amp;#x27;s packaged OpenSSL meant it could generate only 32,768 possible keys per architecture and key type. That window overlapped with the arrival of DKIM, the standard for cryptographically signing outgoing email, which does not require keys to be replaced over time. &lt;a href=&quot;https://dreamstation.systems/personal/dkimdebian.html&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;A scan of the top million domains&lt;/a&gt; found 96 still publishing these keys, down from 101 after the author notified owners, plus thousands of keys under 1024 bits (&lt;a href=&quot;https://news.ycombinator.com/item?id=50776787&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;The developer of the badkeys tool, which the scan used, says they pointed out the same timing link in 2024 and still see many affected hosts.&lt;/li&gt;
+&lt;li&gt;An email hosting operator explains that some DNS providers once rejected TXT records longer than 255 characters, which pushed operators toward 1024-bit DKIM keys.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;Intel listed a Hyper-Threading erratum across several Core generations as &amp;quot;No Fix&amp;quot; in hardware.&lt;/strong&gt; According to &lt;a href=&quot;https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;this summary&lt;/a&gt;, Intel&amp;#x27;s November specification updates describe a condition where one logical thread can delay instruction execution on the other thread sharing its core. The affected chips are Alder Lake, Raptor Lake, Meteor Lake, and some Core Ultra 200U parts. Intel says firmware may be able to mitigate the issue but has not described which instructions trigger it or how much it affects performance (&lt;a href=&quot;https://news.ycombinator.com/item?id=50781892&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Commenters note that the linked page appears to be an AI-assisted rewrite of TechPowerUp&amp;#x27;s original report.&lt;/li&gt;
+&lt;li&gt;Several note that nothing published so far shows this is more than a minor performance quirk for some workloads.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;Gaia&amp;#x27;s fourth data release covers 2.8 billion stars and other objects.&lt;/strong&gt; The European Space Agency &lt;a href=&quot;https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;published&lt;/a&gt; Gaia Data Release 4, the mission&amp;#x27;s first principal release. It draws on 66 months of observations: more than 400 TB containing 1.5 trillion measurements. The release adds thousands of possible exoplanets and 23 new &amp;quot;dormant&amp;quot; black holes, which are not pulling in surrounding material and so are hard to detect. They include the most massive one found so far, at about 37 solar masses, and the closest, at about 650 light-years (&lt;a href=&quot;https://news.ycombinator.com/item?id=50780204&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;A hobbyist used Claude to fly a $100 drone to a target indoors.&lt;/strong&gt; In &lt;a href=&quot;https://oleksgorpynich.com/blog/claude-drone&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;this write-up&lt;/a&gt;, Claude controls a Ryze Tello drone through a harness that turns camera frames into distance estimates with a depth model. A collision guard rejects any move that would bring the drone within 0.35 m of an obstacle. The task was to find a picture on a wall and center it in the camera view. Each step took about nine seconds, most of it model response time, which the author names as the main thing to improve (&lt;a href=&quot;https://news.ycombinator.com/item?id=50778976&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Commenters point to earlier work on autonomous navigation in rubble and tunnels, such as DARPA&amp;#x27;s 2020 Subterranean Challenge.&lt;/li&gt;
+&lt;li&gt;Others contrast the setup with heavily funded drone-autonomy startups, while acknowledging the hardware engineering those companies do.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;OpenBridge is an open-source design system for ship and industrial control interfaces.&lt;/strong&gt; &lt;a href=&quot;https://www.openbridge.no&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;OpenBridge&lt;/a&gt; comes from the Ocean Industries Concept Lab at the Oslo School of Architecture and Design, with research funding from Norway and the EU since 2017. It offers a Figma library, web components, and an icon set, and its guidelines are designed to align with existing maritime standards (&lt;a href=&quot;https://news.ycombinator.com/item?id=50778049&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Commenters single out its four brightness modes (night, dark, light, bright) as more thoughtful than the usual light and dark themes.&lt;/li&gt;
+&lt;li&gt;Others note that it is mainly aimed at maritime use, and that the project&amp;#x27;s own website works poorly on phones and lacks a complete demo page.&lt;/li&gt;
+&lt;/ul&gt;&lt;/body&gt;&lt;/html&gt;"></iframe>
+  <footer>
+    <a href="https://news.ycombinator.com/front?day=2026-12-06">HackerNews front page for this day &#8599;</a>
+    <a href="https://gaurangtandon.com/hn-digest/feed.xml">Subscribe (RSS)</a>
+  </footer>
+  <script>
+(function () {
+  function fit(f) {
+    try { f.style.height =
+      f.contentDocument.documentElement.scrollHeight + 'px'; } catch (e) {}
+  }
+  var frames = document.querySelectorAll('iframe.digest');
+  frames.forEach(function (f) {
+    f.addEventListener('load', function () { fit(f); });
+    if (f.contentDocument) {
+      if (f.contentDocument.readyState === 'complete') fit(f);
+    }
+  });
+  window.addEventListener('resize', function () { frames.forEach(fit); });
+})();
+</script>
+</body>
+</html>
