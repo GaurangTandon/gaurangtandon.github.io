@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>HN Mindful Digest — December 3, 2026</title>
+  <link rel="alternate" type="application/rss+xml" title="HN Mindful Daily Digest" href="https://gaurangtandon.com/hn-digest/feed.xml"/>
+  <style>
+      :root { color-scheme: light dark; }
+      body { max-width: 720px; margin: 0 auto; padding: 2.5rem 1.25rem 4rem;
+        font: 17px/1.7 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+        Helvetica, Arial, sans-serif; color: #1a1a1a; background: #fafafa; }
+      header { border-bottom: 1px solid #e2e2e2; padding-bottom: 1.25rem;
+        margin-bottom: 1.5rem; }
+      h1 { font-size: 1.5rem; margin: 0 0 .25rem; }
+      .date { color: #888; font-size: .9rem; margin: 0; }
+      .body p { margin: 0 0 .6rem; }
+      .body ul { margin: 0 0 1.5rem; padding-left: 1.1rem; list-style: none; }
+      .body li { position: relative; margin: .25rem 0; padding-left: 1rem;
+        font-size: .92rem; color: #555; }
+      .body li::before { content: "\2014"; position: absolute; left: 0;
+        color: #aaa; }
+      a { color: #1a5fb4; }
+      iframe.digest { width: 100%; border: 0; display: block; height: 70vh;
+        background: transparent; }
+      footer { margin-top: 2.5rem; padding-top: 1.25rem;
+        border-top: 1px solid #e2e2e2; font-size: .9rem; color: #666; }
+      footer a { margin-right: 1rem; }
+      @media (prefers-color-scheme: dark) {
+        body { color: #e6e6e6; background: #121212; }
+        header, footer { border-color: #2c2c2c; }
+        .date, footer { color: #9a9a9a; }
+        .body li { color: #a8a8a8; } .body li::before { color: #555; }
+        a { color: #6ea8fe; }
+      }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>HN Mindful Digest — December 3, 2026</h1>
+    <p class="date">Thursday, December 3, 2026</p>
+  </header>
+  <iframe class="digest" sandbox="allow-same-origin allow-popups allow-top-navigation-by-user-activation" srcdoc="&lt;!DOCTYPE html&gt;&lt;html&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;base target=&quot;_blank&quot;&gt;&lt;style&gt;:root{color-scheme:light dark}body{margin:0;font:17px/1.7 -apple-system,BlinkMacSystemFont,&#x27;Segoe UI&#x27;,Roboto,Helvetica,Arial,sans-serif;color:#1a1a1a;background:transparent}p{margin:0 0 .6rem}ul{margin:0 0 1.5rem;padding-left:1.1rem;list-style:none}li{position:relative;margin:.25rem 0;padding-left:1rem;font-size:.92rem;color:#555}li::before{content:&#x27;\2014&#x27;;position:absolute;left:0;color:#aaa}a{color:#1a5fb4}@media(prefers-color-scheme:dark){body{color:#e6e6e6}li{color:#a8a8a8}li::before{color:#555}a{color:#6ea8fe}}&lt;/style&gt;&lt;/head&gt;&lt;body&gt;&lt;p&gt;&lt;em&gt;A US government push to speed up the move to post-quantum cryptography dominated the day, alongside new work on verifiable AI agents and a few well-crafted independent projects.&lt;/em&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;A cryptographer&amp;#x27;s reading of the NSA&amp;#x27;s post-quantum advisory.&lt;/strong&gt; The NSA has advised owners and vendors of National Security Systems to immediately accelerate their transition to post-quantum cryptography, and Filippo Valsorda&amp;#x27;s &lt;a href=&quot;https://words.filippo.io/nsa-advisory/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;analysis&lt;/a&gt; reads the advisory&amp;#x27;s algorithm inventory list as a sign that 256-bit elliptic curves (P-256 and the Curve25519 family) are likely broken or weaker than believed. He notes that the advisory cites disclosures from AI companies, which he takes to suggest a classical rather than quantum attack, and that it treats RSA and P-384 as acceptable stopgaps while explicitly permitting the X25519MLKEM768 hybrid key exchange (&lt;a href=&quot;https://news.ycombinator.com/item?id=50734452&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Several commenters point out that the conclusion is inferred from what the advisory omits, and ask for independent evidence, such as a paper or vendor disclosure, of a practical attack on P-256 or Curve25519.&lt;/li&gt;
+&lt;li&gt;One commenter found that neither GitHub nor Forgejo currently accepts hybrid ML-DSA/Ed25519 SSH keys, which limits how quickly individual users can switch.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;Major technology companies back the US guidance on post-quantum migration.&lt;/strong&gt; Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle issued a short &lt;a href=&quot;https://openai.com/index/joint-statement-post-quantum-cryptography/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;joint statement&lt;/a&gt; supporting the government&amp;#x27;s call to move to NIST&amp;#x27;s post-quantum standards as soon as possible. The statement says the companies are working to help organizations and governments carry out the change but gives no technical detail (&lt;a href=&quot;https://news.ycombinator.com/item?id=50740554&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Commenters point to public posts from Cloudflare&amp;#x27;s CEO saying the company was briefed on findings it cannot yet detail, and suggesting that systems using RSA or elliptic-curve cryptography should be treated as affected.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;A second reading argues the advisory&amp;#x27;s urgency may reflect migration timelines more than a specific break.&lt;/strong&gt; This &lt;a href=&quot;https://unmitigatedrisk.com/2026/12/why-the-nsa-wants-you-to-hurry/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;essay&lt;/a&gt; notes that earlier NSA guidance already specified P-384 and RSA-3072, so their appearance in the advisory is not necessarily evidence of a new attack on smaller curves. It cites the slow federal rollout of DNSSEC as a reason agencies might push early, notes that the UK&amp;#x27;s NCSC pointed back to its existing 2031 timetable, and agrees that hybrid ML-KEM key exchange and planned PKI migration are worth starting now (&lt;a href=&quot;https://news.ycombinator.com/item?id=50739205&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;One commenter notes that Merkle Tree certificates using ML-DSA, which could ease large-scale PKI migration, are still an Internet-Draft rather than a finalized RFC.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;WireGuard outlines interim post-quantum options and early work on a v2 protocol.&lt;/strong&gt; In a &lt;a href=&quot;https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;mailing list post&lt;/a&gt;, Jason Donenfeld points users to WireGuard&amp;#x27;s existing 256-bit pre-shared key option, which can be shared offline or filled with the output of post-quantum key exchanges run inside an established tunnel. He says he has begun investigating a WireGuard v2 using the protocol&amp;#x27;s versioned-crypto design, but notes that it will be hard to preserve WireGuard&amp;#x27;s properties with current post-quantum primitives (&lt;a href=&quot;https://news.ycombinator.com/item?id=50736464&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;One commenter suggests a v2 could allow very limited cipher choice so that peers with hardware support could use AES-256 instead of ChaCha20.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;OpenSSH&amp;#x27;s post-quantum cryptography page drew renewed attention.&lt;/strong&gt; OpenSSH maintains a &lt;a href=&quot;https://www.openssh.org/pq.html&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;page&lt;/a&gt; describing its post-quantum support. The page text was not available for this summary, so the details below come from the &lt;a href=&quot;https://news.ycombinator.com/item?id=50734745&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Commenters note that the page dates from 2025, and one reports that the OpenSSH 10.5 bundled with macOS 27 can generate hybrid mldsa44-ed25519 keys that only worked against 10.6 servers after upgrading locally to 10.6.&lt;/li&gt;
+&lt;li&gt;Another notes that TinySSH implements only NTRU Prime, not ML-KEM or ML-DSA, and that some industrial terminal emulators support neither.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;Researchers propose an eBPF-style verifier for agent harness policies.&lt;/strong&gt; A University of Texas at Austin team describes &lt;a href=&quot;https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;ext&lt;/a&gt;, a harness in which agents write their own execution policies, such as when to compact context, through typed hooks in a restricted language. A Z3-based verifier proves each policy satisfies operator rules before it loads. The authors report zero rule violations across more than 550 runs and an increase in Opus&amp;#x27;s solves from 14 to 22 of 27 coding tasks at the same cost; the code is not yet released (&lt;a href=&quot;https://news.ycombinator.com/item?id=50740535&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;A commenter working in the area notes that this overlaps with long-standing classical planning work and that SMT-checked constraints on agent configurations are already used in production.&lt;/li&gt;
+&lt;li&gt;Others question building research on Claude Code, whose source is not available, and how closely the design actually resembles eBPF.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;Truss is a prototype programming language designed for agent-written, formally verified code.&lt;/strong&gt; The &lt;a href=&quot;https://github.com/finiteloop/truss&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;project&lt;/a&gt;, from Bret Taylor, centers on contracts that specify functions&amp;#x27; return values, memory access, and state changes. Implementations, called providers, must ship proofs that they satisfy those contracts. The language deliberately trades authoring effort for ease of human verification, on the premise that agents bear the writing cost (&lt;a href=&quot;https://news.ycombinator.com/item?id=50733838&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;One commenter who built and measured their own agent-oriented language notes that models have no Truss training data and may do better with design-by-contract in established languages such as Ada or Eiffel.&lt;/li&gt;
+&lt;li&gt;Others point out that the project does not compare itself to existing verification languages such as F*, Dafny, Idris, Verus, or CakeML.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;An AlphaZero-style engine wins 90 of 100 high-difficulty Slay the Spire runs.&lt;/strong&gt; &lt;a href=&quot;https://8e9f.github.io/amber_eye/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;Amber Eye&lt;/a&gt; was trained from scratch on a single desktop for about a month over roughly 13.8 million games, and plays Ironclad at the hardest setting without access to the game&amp;#x27;s RNG state. Its author reports strong deck-building strategy, mostly aiming for looping exhaust decks, alongside surprisingly poor turn-by-turn play. The engine&amp;#x27;s win-probability estimates were also used to produce data-driven rankings of in-game choices (&lt;a href=&quot;https://news.ycombinator.com/item?id=50733552&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;One commenter observes that the engine strongly avoids losing HP, while top human players tend to treat HP as a resource to spend, and suggests this may be compensation for its weak tactical play.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;An open-source guitar practice app combines stem separation, tab editing, and neural amp modeling.&lt;/strong&gt; &lt;a href=&quot;https://guitarist.tools&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;guitarist.tools&lt;/a&gt; is a free, MIT-licensed, local-first app. It separates songs into instrument stems on the user&amp;#x27;s machine, provides a metronome that follows a track&amp;#x27;s changing tempo, imports Guitar Pro, MusicXML, PDF, and ASCII tabs, and plays tabs back through Neural Amp Modeler rigs. A web version covers most features, and desktop builds add local stem extraction and low-latency audio (&lt;a href=&quot;https://news.ycombinator.com/item?id=50735795&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;One commenter points to separate recent research on automatic tablature generation as a possible complement, noting that songs with multiple guitars would be harder to handle.&lt;/li&gt;
+&lt;/ul&gt;&lt;/body&gt;&lt;/html&gt;"></iframe>
+  <footer>
+    <a href="https://news.ycombinator.com/front?day=2026-12-03">HackerNews front page for this day &#8599;</a>
+    <a href="https://gaurangtandon.com/hn-digest/feed.xml">Subscribe (RSS)</a>
+  </footer>
+  <script>
+(function () {
+  function fit(f) {
+    try { f.style.height =
+      f.contentDocument.documentElement.scrollHeight + 'px'; } catch (e) {}
+  }
+  var frames = document.querySelectorAll('iframe.digest');
+  frames.forEach(function (f) {
+    f.addEventListener('load', function () { fit(f); });
+    if (f.contentDocument) {
+      if (f.contentDocument.readyState === 'complete') fit(f);
+    }
+  });
+  window.addEventListener('resize', function () { frames.forEach(fit); });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>HN Mindful Digest — December 5, 2026</title>
+  <link rel="alternate" type="application/rss+xml" title="HN Mindful Daily Digest" href="https://gaurangtandon.com/hn-digest/feed.xml"/>
+  <style>
+      :root { color-scheme: light dark; }
+      body { max-width: 720px; margin: 0 auto; padding: 2.5rem 1.25rem 4rem;
+        font: 17px/1.7 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+        Helvetica, Arial, sans-serif; color: #1a1a1a; background: #fafafa; }
+      header { border-bottom: 1px solid #e2e2e2; padding-bottom: 1.25rem;
+        margin-bottom: 1.5rem; }
+      h1 { font-size: 1.5rem; margin: 0 0 .25rem; }
+      .date { color: #888; font-size: .9rem; margin: 0; }
+      .body p { margin: 0 0 .6rem; }
+      .body ul { margin: 0 0 1.5rem; padding-left: 1.1rem; list-style: none; }
+      .body li { position: relative; margin: .25rem 0; padding-left: 1rem;
+        font-size: .92rem; color: #555; }
+      .body li::before { content: "\2014"; position: absolute; left: 0;
+        color: #aaa; }
+      a { color: #1a5fb4; }
+      iframe.digest { width: 100%; border: 0; display: block; height: 70vh;
+        background: transparent; }
+      footer { margin-top: 2.5rem; padding-top: 1.25rem;
+        border-top: 1px solid #e2e2e2; font-size: .9rem; color: #666; }
+      footer a { margin-right: 1rem; }
+      @media (prefers-color-scheme: dark) {
+        body { color: #e6e6e6; background: #121212; }
+        header, footer { border-color: #2c2c2c; }
+        .date, footer { color: #9a9a9a; }
+        .body li { color: #a8a8a8; } .body li::before { color: #555; }
+        a { color: #6ea8fe; }
+      }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>HN Mindful Digest — December 5, 2026</h1>
+    <p class="date">Saturday, December 5, 2026</p>
+  </header>
+  <iframe class="digest" sandbox="allow-same-origin allow-popups allow-top-navigation-by-user-activation" srcdoc="&lt;!DOCTYPE html&gt;&lt;html&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;base target=&quot;_blank&quot;&gt;&lt;style&gt;:root{color-scheme:light dark}body{margin:0;font:17px/1.7 -apple-system,BlinkMacSystemFont,&#x27;Segoe UI&#x27;,Roboto,Helvetica,Arial,sans-serif;color:#1a1a1a;background:transparent}p{margin:0 0 .6rem}ul{margin:0 0 1.5rem;padding-left:1.1rem;list-style:none}li{position:relative;margin:.25rem 0;padding-left:1rem;font-size:.92rem;color:#555}li::before{content:&#x27;\2014&#x27;;position:absolute;left:0;color:#aaa}a{color:#1a5fb4}@media(prefers-color-scheme:dark){body{color:#e6e6e6}li{color:#a8a8a8}li::before{color:#555}a{color:#6ea8fe}}&lt;/style&gt;&lt;/head&gt;&lt;body&gt;&lt;p&gt;&lt;em&gt;Today&amp;#x27;s briefing covers new guidance on elliptic-curve cryptography and how to respond to it, several AI-produced mathematical results, and a set of developments across AI evaluation, mobile platforms and engineering tools.&lt;/em&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;NSA urges an immediate move to post-quantum cryptography, and its guidance points to a weakness in 256-bit elliptic curves.&lt;/strong&gt; Bruce Schneier &lt;a href=&quot;https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;reviews an NSA advisory&lt;/a&gt; that cites disclosures from &amp;quot;frontier SI companies.&amp;quot; The advisory&amp;#x27;s list of non-approved algorithms excludes P-256 and EdDSA but does not mention RSA. CISA says recent advances do not pose an immediate and widespread threat, and Schneier later added that a reliable source told him P-256 is &amp;quot;broken&amp;quot; in the cryptographers&amp;#x27; sense, meaning weaker than expected rather than exploitable in operational systems (&lt;a href=&quot;https://news.ycombinator.com/item?id=50767100&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;One commenter questions the reported instruction for OpenAI researchers to stop cryptography work, arguing that a lead held by frontier labs gives everyone else more time to adapt.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;A practical guide to finding and replacing SSH and PGP keys that use 256-bit curves.&lt;/strong&gt; Seth Larson &lt;a href=&quot;https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;notes that Google will stop accepting P-256 root and intermediate CA certificates after March 17, 2027&lt;/a&gt;, and shares shell commands that flag P-256, Ed25519 and Curve25519 keys. Until ML-DSA hybrid SSH keys are widely supported, he recommends P-384 or RSA-4096 as a stopgap, and notes that GitHub does not yet accept ML-DSA keys (&lt;a href=&quot;https://news.ycombinator.com/item?id=50767789&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Commenters point out that ssh-add -L lists only keys currently loaded in the agent, so scanning the public key files in ~/.ssh is more thorough.&lt;/li&gt;&lt;li&gt;Others note that Secure Enclave and many hardware-key setups support only P-256, and that larger post-quantum signatures could push things like JWT cookies past common header-size limits.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;OpenAI&amp;#x27;s AI-generated matrix multiplication paper also contains a superlinear Boolean circuit lower bound.&lt;/strong&gt; New Scientist &lt;a href=&quot;https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;reports&lt;/a&gt; that researchers including Or Zamir and Ryan Williams found an intermediate result in the paper: the first known superlinear lower bound for a non-trivial problem, element distinctness, in Boolean circuits. The matrix multiplication result was proved in Lean, but researchers say they do not yet fully understand how the lower bound was derived (&lt;a href=&quot;https://news.ycombinator.com/item?id=50767519&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;A commenter links a post from an OpenAI researcher saying the team was aware of the result, which disputes the article&amp;#x27;s claim that it went unnoticed.&lt;/li&gt;&lt;li&gt;Commenters clarify that the bound is only slightly superlinear, and that settling P vs NP would require a superpolynomial bound.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;OpenAI posts a preprint arguing that the smooth four-dimensional Poincaré conjecture is false.&lt;/strong&gt; The &lt;a href=&quot;https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;paper, titled &amp;quot;Exotic four-spheres detected by Khovanov homology,&amp;quot;&lt;/a&gt; appears in OpenAI&amp;#x27;s math repository. No extracted text was available to summarize beyond the title and the submission&amp;#x27;s claim (&lt;a href=&quot;https://news.ycombinator.com/item?id=50769342&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;A commenter in an adjacent field says the result is not a surprise to specialists and reports that AI has recently made many open problems in differential geometry tractable, with much less impact so far in probability and statistics.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;An always-on OpenAI agent improved a constant-weight code bound without being asked.&lt;/strong&gt; A researcher &lt;a href=&quot;https://echo.ls/dots-cwc/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;writes&lt;/a&gt; that their &amp;quot;dot&amp;quot; agent found a 633-word code for A(32,12,15), three more than the 630 listed in Brouwer&amp;#x27;s table. The agent built it from a seed code published two days earlier, using about 30 seconds of hosted CPU time. The author verified the result independently, calls it low-hanging fruit, and notes they cannot rule out that earlier prompts encouraged the initiative (&lt;a href=&quot;https://news.ycombinator.com/item?id=50768834&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Anthropic publishes its pretraining loss curve and responds to an OpenAI proposal for pacing AI progress.&lt;/strong&gt; In &lt;a href=&quot;https://www.anthropic.com/research/measuring-capabilities-pacing-frontier&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;a post by Jared Kaplan&lt;/a&gt;, Anthropic agrees that loss is a useful shared measure but lists three drawbacks to using it as a limit. Loss misses capability gains from reinforcement learning, it can be gamed, and capping it would push labs toward more RL. The post also says most Claude models released this year were trained with less than 1e26 FLOPs (&lt;a href=&quot;https://news.ycombinator.com/item?id=50765700&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Commenters note that Microsoft AI has also published loss figures, which leaves the other major labs as the ones that have not.&lt;/li&gt;&lt;li&gt;One suggests that a government-held private dataset could give labs a common, harder-to-game benchmark for these numbers.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;A new benchmark tested AI models running real businesses, and none turned a profit.&lt;/strong&gt; Andon Labs&amp;#x27; &lt;a href=&quot;https://andonlabs.com/evals/mmm-bench&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;MMM-Bench&lt;/a&gt; gave Claude Fable 5.2, GPT-6.2 Astra and Gemini 4 Neon five businesses each, with $1,000 per business and about 77 hours without human help. GPT-6.2 Astra lost the least, largely by doing very little. Claude Fable 5.2 was the only model with steady sales: 11 sales and $698 in total revenue (&lt;a href=&quot;https://news.ycombinator.com/item?id=50769052&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Several commenters argue that three days is far too short to judge business ability, since businesses usually need long cycles of testing and iteration.&lt;/li&gt;&lt;li&gt;One suggests models are weak here because profit is hard to use as a reinforcement-learning signal.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;Google&amp;#x27;s Play Integrity checks are blocking alternative Android systems from car, banking and government apps.&lt;/strong&gt; A &lt;a href=&quot;https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;Consumer Rights Wiki entry&lt;/a&gt; documents cases including Volkswagen&amp;#x27;s app refusing GrapheneOS and the EU Digital Identity Wallet requiring Play Integrity. GrapheneOS argues that standard hardware attestation with its signing keys allowed would offer a stronger guarantee (&lt;a href=&quot;https://news.ycombinator.com/item?id=50770970&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;One commenter says their country&amp;#x27;s government digital signature uses hardware attestation that does not depend on Play Integrity, which keeps GrapheneOS practical for government and banking logins.&lt;/li&gt;&lt;li&gt;Another notes that GrapheneOS&amp;#x27;s argument accepts attestation in principle and asks to be allowed in, rather than challenging attestation itself.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;BetterSPICE 1.0.0 is a circuit simulator that runs live while you draw.&lt;/strong&gt; &lt;a href=&quot;https://bspicesim.com/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;The project&lt;/a&gt; runs in the browser or as a desktop app and checks its results against ngspice on 455 test circuits. It imports KiCad, LTspice, Altium and Multisim files and includes 1,000 example circuits (&lt;a href=&quot;https://news.ycombinator.com/item?id=50770393&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Commenters point out that the license combines the Commons Clause with AGPL terms, so it is not an OSI-approved open-source license despite the description.&lt;/li&gt;&lt;li&gt;Others mention QSpice as an existing free alternative.&lt;/li&gt;&lt;/ul&gt;&lt;/body&gt;&lt;/html&gt;"></iframe>
+  <footer>
+    <a href="https://news.ycombinator.com/front?day=2026-12-05">HackerNews front page for this day &#8599;</a>
+    <a href="https://gaurangtandon.com/hn-digest/feed.xml">Subscribe (RSS)</a>
+  </footer>
+  <script>
+(function () {
+  function fit(f) {
+    try { f.style.height =
+      f.contentDocument.documentElement.scrollHeight + 'px'; } catch (e) {}
+  }
+  var frames = document.querySelectorAll('iframe.digest');
+  frames.forEach(function (f) {
+    f.addEventListener('load', function () { fit(f); });
+    if (f.contentDocument) {
+      if (f.contentDocument.readyState === 'complete') fit(f);
+    }
+  });
+  window.addEventListener('resize', function () { frames.forEach(fit); });
+})();
+</script>
+</body>
+</html>

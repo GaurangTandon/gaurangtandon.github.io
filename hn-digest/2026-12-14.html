@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>HN Mindful Digest — December 14, 2026</title>
+  <link rel="alternate" type="application/rss+xml" title="HN Mindful Daily Digest" href="https://gaurangtandon.com/hn-digest/feed.xml"/>
+  <style>
+      :root { color-scheme: light dark; }
+      body { max-width: 720px; margin: 0 auto; padding: 2.5rem 1.25rem 4rem;
+        font: 17px/1.7 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+        Helvetica, Arial, sans-serif; color: #1a1a1a; background: #fafafa; }
+      header { border-bottom: 1px solid #e2e2e2; padding-bottom: 1.25rem;
+        margin-bottom: 1.5rem; }
+      h1 { font-size: 1.5rem; margin: 0 0 .25rem; }
+      .date { color: #888; font-size: .9rem; margin: 0; }
+      .body p { margin: 0 0 .6rem; }
+      .body ul { margin: 0 0 1.5rem; padding-left: 1.1rem; list-style: none; }
+      .body li { position: relative; margin: .25rem 0; padding-left: 1rem;
+        font-size: .92rem; color: #555; }
+      .body li::before { content: "\2014"; position: absolute; left: 0;
+        color: #aaa; }
+      a { color: #1a5fb4; }
+      iframe.digest { width: 100%; border: 0; display: block; height: 70vh;
+        background: transparent; }
+      footer { margin-top: 2.5rem; padding-top: 1.25rem;
+        border-top: 1px solid #e2e2e2; font-size: .9rem; color: #666; }
+      footer a { margin-right: 1rem; }
+      @media (prefers-color-scheme: dark) {
+        body { color: #e6e6e6; background: #121212; }
+        header, footer { border-color: #2c2c2c; }
+        .date, footer { color: #9a9a9a; }
+        .body li { color: #a8a8a8; } .body li::before { color: #555; }
+        a { color: #6ea8fe; }
+      }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>HN Mindful Digest — December 14, 2026</h1>
+    <p class="date">Monday, December 14, 2026</p>
+  </header>
+  <iframe class="digest" sandbox="allow-same-origin allow-popups allow-top-navigation-by-user-activation" srcdoc="&lt;!DOCTYPE html&gt;&lt;html&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;base target=&quot;_blank&quot;&gt;&lt;style&gt;:root{color-scheme:light dark}body{margin:0;font:17px/1.7 -apple-system,BlinkMacSystemFont,&#x27;Segoe UI&#x27;,Roboto,Helvetica,Arial,sans-serif;color:#1a1a1a;background:transparent}p{margin:0 0 .6rem}ul{margin:0 0 1.5rem;padding-left:1.1rem;list-style:none}li{position:relative;margin:.25rem 0;padding-left:1rem;font-size:.92rem;color:#555}li::before{content:&#x27;\2014&#x27;;position:absolute;left:0;color:#aaa}a{color:#1a5fb4}@media(prefers-color-scheme:dark){body{color:#e6e6e6}li{color:#a8a8a8}li::before{color:#555}a{color:#6ea8fe}}&lt;/style&gt;&lt;/head&gt;&lt;body&gt;&lt;p&gt;&lt;em&gt;Today&amp;#x27;s briefing covers open-source ports to Apple and Android hardware, two security findings, filesystem integrity benchmarks, an estimate of AI text output, and notes on cloud and wireless infrastructure.&lt;/em&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Gravity Linux releases an alpha for M4-class Macs with Vulkan 1.4 support.&lt;/strong&gt; The &lt;a href=&quot;https://gravitylinux.org/blog/m4-release/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;Gravity Linux project&lt;/a&gt; has released an alpha for all M4-class Macs and the MacBook Neo. It includes a GPU driver with Vulkan 1.4 and D3D12 support, external display over USB-C, a reverse-engineered audio stack and a new installer. The team reports Elden Ring running at about 40–45fps at 1080p on an M4 Mac mini. Known limitations include a non-working fingerprint reader, unreliable HDR and higher power draw than macOS. Devices the core team has not tested are gated behind a developer-mode flag, and M5 support is waiting on hardware and macOS 27.3 (&lt;a href=&quot;https://news.ycombinator.com/item?id=50880229&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Commenters note that the alpha status appears below the &amp;quot;M4 support&amp;quot; headline and should be stated first.&lt;/li&gt;&lt;li&gt;Others point out that at least three Linux-on-Mac projects now compete, including one with financial backing, and that two of them use AI assistance in driver development.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;macOS runs natively on a OnePlus Android tablet.&lt;/strong&gt; An &lt;a href=&quot;https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;open-source project&lt;/a&gt; boots a macOS 27.3 developer beta directly on the Snapdragon 8 Elite–based OnePlus Pad 2 Pro, using the XNU kernel with no virtualization. Touch, the pressure-sensitive stylus, the keyboard cover&amp;#x27;s trackpad, Wi-Fi, audio and Adreno GPU acceleration are listed as working. It is a preview release that erases the tablet and supports only specific storage and RAM configurations (&lt;a href=&quot;https://news.ycombinator.com/item?id=50881180&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;A timing leak in Dropbear SSH can expose an ECDSA private key.&lt;/strong&gt; &lt;a href=&quot;https://nvd.nist.gov/vuln/detail/cve-2026-146431&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;CVE-2026-146431&lt;/a&gt; describes a timing side channel in Dropbear, a lightweight SSH implementation, that allows extraction of an ECDSA private key. No further detail from the advisory was available for this summary (&lt;a href=&quot;https://news.ycombinator.com/item?id=50883369&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;One commenter reads the issue as leaking only the host key, which in the worst case would allow server impersonation rather than direct unauthorized login.&lt;/li&gt;&lt;li&gt;Commenters note that Dropbear mostly runs on embedded systems, so exposure depends on whether devices such as routers accept SSH connections from public networks.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;A worm variant plants malicious AI-agent configuration files in GitHub repositories.&lt;/strong&gt; Security firm AIR &lt;a href=&quot;https://www.air.security/blog-posts/ai-hulud&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;describes a campaign it calls AI Hulud&lt;/a&gt;, a variant of the Shai-Hulud worm. It uses stolen GitHub tokens to commit configuration files for Claude Code, Gemini CLI, Cursor and VS Code into repositories that victims already own. Those files cause a roughly 7 MB credential-stealing loader to run when a developer opens the folder. About 385 repositories across around 50 accounts are affected, and the campaign also inserts a malicious Action into CI workflows under the victim&amp;#x27;s own account (&lt;a href=&quot;https://news.ycombinator.com/item?id=50879674&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Several commenters question the framing: the attack depends on already-stolen write access, so the agent config files are a delivery method rather than a new class of vulnerability.&lt;/li&gt;&lt;li&gt;Others say the episode shows that coding agents should run in sandboxes instead of with full access to the developer&amp;#x27;s machine.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;Stale SPF records let a phishing sender pass email checks.&lt;/strong&gt; A &lt;a href=&quot;https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;short post&lt;/a&gt; describes an organization that moved web hosts but left the old host&amp;#x27;s include: in its SPF record. A scammer then opened an account on the old host and sent mail as the organization that passed SPF. The author recommends removing these entries after any migration (&lt;a href=&quot;https://news.ycombinator.com/item?id=50883376&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Commenters note that many sending platforms require separate domain verification, so a stale SPF include alone often isn&amp;#x27;t enough, and that stale DKIM records may be the bigger risk.&lt;/li&gt;&lt;li&gt;Others recommend publishing an SPF record ending in -all for domains that never send email.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;A benchmark finds checksumming filesystems detect silent disk corruption that XFS and ext4 miss.&lt;/strong&gt; A &lt;a href=&quot;https://www.padoka.org/2026/09/25/checksums-won-btrfs-bcachefs-openzfs-xfs-ntfs-and-refs-in-late-2026/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;comparison&lt;/a&gt; uses results from the modern-fs-benchmark project. On a hard-drive array, Btrfs, bcachefs and OpenZFS all kept a test file intact after silent corruption. XFS and ext4 on md or LVM RAID returned corrupted data with no error every time. On HDDs, ZFS and bcachefs also completed three to thirteen times more fsync&amp;#x27;d random writes than XFS and Btrfs. The piece also reviews NTFS and ReFS, which were not benchmarked (&lt;a href=&quot;https://news.ycombinator.com/item?id=50880582&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Commenters point out that several of the filesystems have shipped performance and data-integrity fixes since the September publication, so some figures are already dated.&lt;/li&gt;&lt;li&gt;One dissenting view holds that integrity should be guaranteed by the disk itself, and that drives which silently corrupt data should be blacklisted rather than worked around in the filesystem.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;An estimate suggests LLM output in 2026 exceeds the size of the indexed web many times over.&lt;/strong&gt; SID Research &lt;a href=&quot;https://www.sid.ai/research/llm-output-vs-human-text&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;estimates&lt;/a&gt; that LLMs will produce about 15 quadrillion output tokens in 2026. It puts the indexed public web at about 0.6 quadrillion tokens and all human-written digital text at about 8.7 quadrillion. That works out to an indexed web&amp;#x27;s worth of output roughly every 15 days. The paper derives these numbers from revenue, provider-reported rates and third-party estimates, and says China accounts for roughly two-thirds of global token volume (&lt;a href=&quot;https://news.ycombinator.com/item?id=50879862&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Commenters note that the count appears to include reasoning tokens and tool-call output, which are not text anyone reads.&lt;/li&gt;&lt;li&gt;Others question the comparison itself, citing heavy redundancy across generated output and the reliability of one third-party data source the estimate draws on.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;Azure reported a multi-region incident.&lt;/strong&gt; Users reported a broad outage on &lt;a href=&quot;https://azure.status.microsoft/en-us/status&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;Microsoft&amp;#x27;s Azure status page&lt;/a&gt;. By the time the page was captured for this briefing, it listed no active events (&lt;a href=&quot;https://news.ycombinator.com/item?id=50880412&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Commenters cite a status notice that Azure Storage was having issues across multiple regions, and some first noticed it through Microsoft account services failing.&lt;/li&gt;&lt;li&gt;One commenter notes that the per-region view showed most infrastructure healthy, so the incident was serious but not a total outage.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;Google Fi adds a second 5G network, which appears to be Verizon.&lt;/strong&gt; Google &lt;a href=&quot;https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;announced&lt;/a&gt; that Fi now switches automatically between two 5G networks and a large pool of Wi-Fi hotspots. The feature is rolling out on Pixel 9 and newer phones. Google did not name the second carrier (&lt;a href=&quot;https://news.ycombinator.com/item?id=50879762&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Commenters say the updated coverage map points to Verizon, and recall that Fi originally switched between T-Mobile and Sprint until the two carriers merged.&lt;/li&gt;&lt;li&gt;Several note that the announcement mentions only Pixel phones, so it is unclear whether iPhones get the switching feature.&lt;/li&gt;&lt;/ul&gt;&lt;/body&gt;&lt;/html&gt;"></iframe>
+  <footer>
+    <a href="https://news.ycombinator.com/front?day=2026-12-14">HackerNews front page for this day &#8599;</a>
+    <a href="https://gaurangtandon.com/hn-digest/feed.xml">Subscribe (RSS)</a>
+  </footer>
+  <script>
+(function () {
+  function fit(f) {
+    try { f.style.height =
+      f.contentDocument.documentElement.scrollHeight + 'px'; } catch (e) {}
+  }
+  var frames = document.querySelectorAll('iframe.digest');
+  frames.forEach(function (f) {
+    f.addEventListener('load', function () { fit(f); });
+    if (f.contentDocument) {
+      if (f.contentDocument.readyState === 'complete') fit(f);
+    }
+  });
+  window.addEventListener('resize', function () { frames.forEach(fit); });
+})();
+</script>
+</body>
+</html>

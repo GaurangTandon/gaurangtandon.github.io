@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>HN Mindful Digest — December 20, 2026</title>
+  <link rel="alternate" type="application/rss+xml" title="HN Mindful Daily Digest" href="https://gaurangtandon.com/hn-digest/feed.xml"/>
+  <style>
+      :root { color-scheme: light dark; }
+      body { max-width: 720px; margin: 0 auto; padding: 2.5rem 1.25rem 4rem;
+        font: 17px/1.7 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+        Helvetica, Arial, sans-serif; color: #1a1a1a; background: #fafafa; }
+      header { border-bottom: 1px solid #e2e2e2; padding-bottom: 1.25rem;
+        margin-bottom: 1.5rem; }
+      h1 { font-size: 1.5rem; margin: 0 0 .25rem; }
+      .date { color: #888; font-size: .9rem; margin: 0; }
+      .body p { margin: 0 0 .6rem; }
+      .body ul { margin: 0 0 1.5rem; padding-left: 1.1rem; list-style: none; }
+      .body li { position: relative; margin: .25rem 0; padding-left: 1rem;
+        font-size: .92rem; color: #555; }
+      .body li::before { content: "\2014"; position: absolute; left: 0;
+        color: #aaa; }
+      a { color: #1a5fb4; }
+      iframe.digest { width: 100%; border: 0; display: block; height: 70vh;
+        background: transparent; }
+      footer { margin-top: 2.5rem; padding-top: 1.25rem;
+        border-top: 1px solid #e2e2e2; font-size: .9rem; color: #666; }
+      footer a { margin-right: 1rem; }
+      @media (prefers-color-scheme: dark) {
+        body { color: #e6e6e6; background: #121212; }
+        header, footer { border-color: #2c2c2c; }
+        .date, footer { color: #9a9a9a; }
+        .body li { color: #a8a8a8; } .body li::before { color: #555; }
+        a { color: #6ea8fe; }
+      }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>HN Mindful Digest — December 20, 2026</h1>
+    <p class="date">Sunday, December 20, 2026</p>
+  </header>
+  <iframe class="digest" sandbox="allow-same-origin allow-popups allow-top-navigation-by-user-activation" srcdoc="&lt;!DOCTYPE html&gt;&lt;html&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;base target=&quot;_blank&quot;&gt;&lt;style&gt;:root{color-scheme:light dark}body{margin:0;font:17px/1.7 -apple-system,BlinkMacSystemFont,&#x27;Segoe UI&#x27;,Roboto,Helvetica,Arial,sans-serif;color:#1a1a1a;background:transparent}p{margin:0 0 .6rem}ul{margin:0 0 1.5rem;padding-left:1.1rem;list-style:none}li{position:relative;margin:.25rem 0;padding-left:1rem;font-size:.92rem;color:#555}li::before{content:&#x27;\2014&#x27;;position:absolute;left:0;color:#aaa}a{color:#1a5fb4}@media(prefers-color-scheme:dark){body{color:#e6e6e6}li{color:#a8a8a8}li::before{color:#555}a{color:#6ea8fe}}&lt;/style&gt;&lt;/head&gt;&lt;body&gt;&lt;p&gt;&lt;em&gt;Today&amp;#x27;s briefing covers a large claimed result in mathematics, a new compiler extension point in TypeScript, AI model pricing, low-cost radio hacking, and a few quieter stories about privacy law, craft, and browsing.&lt;/em&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;A preprint on the Birch and Swinnerton-Dyer rank conjecture appeared in OpenAI&amp;#x27;s math repository.&lt;/strong&gt; A preprint titled &amp;quot;The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q,&amp;quot; dated December 19, 2026, was committed to OpenAI&amp;#x27;s public math repository on GitHub and listed on &lt;a href=&quot;https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;alphaXiv&lt;/a&gt;. The conjecture concerns elliptic curves and is one of the Millennium Prize Problems. Readers treated the preprint as a claimed resolution of the rank part of the conjecture (&lt;a href=&quot;https://news.ycombinator.com/item?id=50972208&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Commenters note that the preprint is over 800 pages long, and at the time of discussion some could find no official announcement beyond the repository commit itself.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;TypeScript 7.1 adds &amp;quot;Content Mappers,&amp;quot; a first-party plugin mechanism for importing non-TypeScript files.&lt;/strong&gt; According to &lt;a href=&quot;https://colinhacks.com/essays/typescript-content-mappers&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;this essay&lt;/a&gt;, the compiler and editor can now hand files such as .sql, .toml, or .vue to an external executable over JSON-RPC and get back a virtual TypeScript module, along with diagnostics and span mappings that let hover, go-to-definition, and rename work inside the source file. The author presents this as a replacement for codegen watchers and wrapper compilers like vue-tsc, which stopped working with JavaScript monkey-patching once TypeScript 7 moved to Go (&lt;a href=&quot;https://news.ycombinator.com/item?id=50974454&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;One commenter points out that the existing TypeScript language-service plugin API has offered similar hooks for about a decade, and that the essay does not explain what the new API enables beyond a cleaner interface.&lt;/li&gt;
+&lt;li&gt;Others contrast this with the Python typing ecosystem, which has generally resisted type-checker plugins.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;A cost analysis finds Anthropic&amp;#x27;s API models expensive per task relative to competitors on one benchmark index.&lt;/strong&gt; Using Artificial Analysis&amp;#x27;s Intelligence Index plotted on a linear cost-per-task scale, &lt;a href=&quot;https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;the author&lt;/a&gt; finds that only Claude Fable 5.2 sits on the cost-intelligence frontier, scoring 0.74 points higher than GPT-6.3 Astra at about 4.3 times the cost per task. Per-token prices are the same for both models, so the author attributes the gap to Claude models using far more tokens per task, and acknowledges that competitor pricing may be subsidized (&lt;a href=&quot;https://news.ycombinator.com/item?id=50971112&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;At least one commenter distrusts the underlying cost figures, saying a model the chart shows as relatively cheap has been costly in their own use.&lt;/li&gt;
+&lt;li&gt;Several note that for personal workloads, routing work through a subscription via the claude -p CLI is far cheaper than API rates, and that local models avoid the question entirely.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;A provider offers an abliterated (uncensored) DeepSeek V4.1 Flash at low per-token prices.&lt;/strong&gt; &lt;a href=&quot;https://compute.cheap/models/deepseek-v4-1-flash&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;Compute Cheap&lt;/a&gt; lists the 1214 release with a 1M-token context at $0.0938 per million input tokens and $0.375 per million output tokens, and compares itself with several other uncensored-model providers. The listing&amp;#x27;s headline claims a throughput of 812 tokens per second (&lt;a href=&quot;https://news.ycombinator.com/item?id=50972876&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;A commenter who runs inference on B300s notes that serving around 800 tokens per second at scale is expensive, and questions how these prices are sustainable. Others doubt that a no-logging policy will survive misuse by bad actors.&lt;/li&gt;
+&lt;li&gt;For local use, one commenter shares a quantized build that they say needs about 256GB of memory and is unlikely to beat cloud prices, though it offers more control and privacy.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;ESP-DECT runs a working DECT cordless-phone base station on a $5 ESP32-S3 with no dedicated DECT chip.&lt;/strong&gt; The &lt;a href=&quot;https://github.com/gianklug/esp-dect&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;project&lt;/a&gt; drives the ESP32-S3&amp;#x27;s Wi-Fi radio as a software-defined radio retuned to the DECT band. A standard GAP handset can register, place and receive calls, and connect through a PC bridge to echo tests, internet radio, Home Assistant, or SIP. It has been tested only with a Gigaset A415 on the EU band. The README notes that the radio is not type-approved, that most of the code was written by LLM coding agents under human direction, and that SIP inbound audio and multi-handset support are incomplete (&lt;a href=&quot;https://news.ycombinator.com/item?id=50972864&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Commenters add that DECT is still used outside telephony, for example by Fritz&amp;#x27;s smart-home ecosystem, partly because its band is less crowded than 2.4 GHz.&lt;/li&gt;
+&lt;li&gt;The author acknowledges in the thread that the documentation was LLM-generated, and says the next goals are support for more handset-specific features and testing long-term stability.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;Legal experts say Pennsylvania&amp;#x27;s license plate reader networks may conflict with a 1990 state law.&lt;/strong&gt; As &lt;a href=&quot;https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;reported via PennLive&lt;/a&gt;, estimates put more than 4,000 automated plate readers in the state. The state&amp;#x27;s Criminal History Record Information Act, as amended in 1990, requires reasonable suspicion of a misdemeanor or felony before police add intelligence information to a database. A PennLive analysis estimates that Lower Paxton Township alone adds about 300,000 records a day and holds more than 27 million at any time under a 91-day retention period (&lt;a href=&quot;https://news.ycombinator.com/item?id=50969015&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Commenters question whether the statute matters in practice without penalties, suggesting removal of the cameras is the most likely outcome rather than fines or prosecutions.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;A 90-year-old retired hospital technician has spent five decades making images by scratching X-ray film.&lt;/strong&gt; Mateo Flórez, formerly an electromedicine technician at Madrid&amp;#x27;s 12 de Octubre Hospital, developed a technique he calls &amp;quot;grapel&amp;quot; in 1973. He scrapes exposed X-ray film with a scalpel over white card to produce bluish, realistic images. &lt;a href=&quot;https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;The profile&lt;/a&gt; says he has made more than 600 works, that a 30 by 40 cm piece takes 100 to 150 hours, and that no one has taken up the method while physical X-ray film is disappearing (&lt;a href=&quot;https://news.ycombinator.com/item?id=50969462&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;A commenter points to other examples of medical equipment and skills being repurposed for fine craftsmanship, such as precision model building.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;Canvas Browser places web pages on an infinite canvas instead of in tabs.&lt;/strong&gt; The solo developer of &lt;a href=&quot;https://canvasbrowser.io&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;Canvas Browser&lt;/a&gt; describes it as an early experiment. Option-clicking a link opens the new page next to its source, so a browsing session becomes a spatial map of how one page led to another (&lt;a href=&quot;https://news.ycombinator.com/item?id=50975131&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Commenters point to Obsidian&amp;#x27;s canvas and the open JSON Canvas format as related prior work, and ask whether the project builds on it.&lt;/li&gt;
+&lt;li&gt;Several ask how memory and rendering are managed when many pages are live on the canvas, for example whether idle pages are snapshotted. The provided comments do not include an answer.&lt;/li&gt;
+&lt;/ul&gt;&lt;/body&gt;&lt;/html&gt;"></iframe>
+  <footer>
+    <a href="https://news.ycombinator.com/front?day=2026-12-20">HackerNews front page for this day &#8599;</a>
+    <a href="https://gaurangtandon.com/hn-digest/feed.xml">Subscribe (RSS)</a>
+  </footer>
+  <script>
+(function () {
+  function fit(f) {
+    try { f.style.height =
+      f.contentDocument.documentElement.scrollHeight + 'px'; } catch (e) {}
+  }
+  var frames = document.querySelectorAll('iframe.digest');
+  frames.forEach(function (f) {
+    f.addEventListener('load', function () { fit(f); });
+    if (f.contentDocument) {
+      if (f.contentDocument.readyState === 'complete') fit(f);
+    }
+  });
+  window.addEventListener('resize', function () { frames.forEach(fit); });
+})();
+</script>
+</body>
+</html>

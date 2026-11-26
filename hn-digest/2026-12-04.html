@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>HN Mindful Digest — December 4, 2026</title>
+  <link rel="alternate" type="application/rss+xml" title="HN Mindful Daily Digest" href="https://gaurangtandon.com/hn-digest/feed.xml"/>
+  <style>
+      :root { color-scheme: light dark; }
+      body { max-width: 720px; margin: 0 auto; padding: 2.5rem 1.25rem 4rem;
+        font: 17px/1.7 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+        Helvetica, Arial, sans-serif; color: #1a1a1a; background: #fafafa; }
+      header { border-bottom: 1px solid #e2e2e2; padding-bottom: 1.25rem;
+        margin-bottom: 1.5rem; }
+      h1 { font-size: 1.5rem; margin: 0 0 .25rem; }
+      .date { color: #888; font-size: .9rem; margin: 0; }
+      .body p { margin: 0 0 .6rem; }
+      .body ul { margin: 0 0 1.5rem; padding-left: 1.1rem; list-style: none; }
+      .body li { position: relative; margin: .25rem 0; padding-left: 1rem;
+        font-size: .92rem; color: #555; }
+      .body li::before { content: "\2014"; position: absolute; left: 0;
+        color: #aaa; }
+      a { color: #1a5fb4; }
+      iframe.digest { width: 100%; border: 0; display: block; height: 70vh;
+        background: transparent; }
+      footer { margin-top: 2.5rem; padding-top: 1.25rem;
+        border-top: 1px solid #e2e2e2; font-size: .9rem; color: #666; }
+      footer a { margin-right: 1rem; }
+      @media (prefers-color-scheme: dark) {
+        body { color: #e6e6e6; background: #121212; }
+        header, footer { border-color: #2c2c2c; }
+        .date, footer { color: #9a9a9a; }
+        .body li { color: #a8a8a8; } .body li::before { color: #555; }
+        a { color: #6ea8fe; }
+      }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>HN Mindful Digest — December 4, 2026</h1>
+    <p class="date">Friday, December 4, 2026</p>
+  </header>
+  <iframe class="digest" sandbox="allow-same-origin allow-popups allow-top-navigation-by-user-activation" srcdoc="&lt;!DOCTYPE html&gt;&lt;html&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;base target=&quot;_blank&quot;&gt;&lt;style&gt;:root{color-scheme:light dark}body{margin:0;font:17px/1.7 -apple-system,BlinkMacSystemFont,&#x27;Segoe UI&#x27;,Roboto,Helvetica,Arial,sans-serif;color:#1a1a1a;background:transparent}p{margin:0 0 .6rem}ul{margin:0 0 1.5rem;padding-left:1.1rem;list-style:none}li{position:relative;margin:.25rem 0;padding-left:1rem;font-size:.92rem;color:#555}li::before{content:&#x27;\2014&#x27;;position:absolute;left:0;color:#aaa}a{color:#1a5fb4}@media(prefers-color-scheme:dark){body{color:#e6e6e6}li{color:#a8a8a8}li::before{color:#555}a{color:#6ea8fe}}&lt;/style&gt;&lt;/head&gt;&lt;body&gt;&lt;p&gt;&lt;em&gt;Today&amp;#x27;s briefing covers changes to web and kernel security, several new AI model releases and inference results, and updates to operating systems and system tools.&lt;/em&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Chrome will stop trusting certificate authority keys that use ECDSA P-256 starting March 15, 2027.&lt;/strong&gt; According to &lt;a href=&quot;https://blog.google/security/keeping-https-connections-safe-in-chrome/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;Chrome&amp;#x27;s security team&lt;/a&gt;, sites whose certificates chain to a P-256 CA key will need a replacement certificate, or visitors will see a full-page warning. The team also encourages operators to move their own server keys off P-256 and adopt hybrid ML-KEM key agreement (X25519MLKEM768). It says Chrome will support Merkle Tree Certificates for post-quantum authentication early next year (&lt;a href=&quot;https://news.ycombinator.com/item?id=50756729&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Commenters note that the change targets CA keys (roots and intermediates), not only leaf certificates. Setups using ACME automation are likely to switch over smoothly, but setups with manually bundled intermediates or older enterprise tooling face a short window of about three months.&lt;/li&gt;
+&lt;li&gt;One commenter points out that Let&amp;#x27;s Encrypt has separately announced it will increase key sizes and migrate off P-256. Another argues that post-quantum algorithms could be deployed in conventional X.509 certificates without requiring Merkle Tree Certificates.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;A badkeys developer explains how the tool nearly caught eMudhra&amp;#x27;s tiny private keys before they became public.&lt;/strong&gt; In a &lt;a href=&quot;https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;blog post&lt;/a&gt;, the developer of badkeys, a tool that flags insecure public keys, describes the eMudhra incident. Several of the CA&amp;#x27;s issuing keys on curve p384r1 had private values small enough to fit in a single byte, and one was simply 4. A feature request filed in November 2025 proposed checking exactly this case, but it was not implemented in time. Work on that idea did lead to finding RSA keys generated by CompleteFTP with a private exponent of 65537, and to a new Wiener&amp;#x27;s-attack check (&lt;a href=&quot;https://news.ycombinator.com/item?id=50758376&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;A Linux kernel flaw from 2006 lets crafted IPv6 fragments bypass conntrack-based firewall rules.&lt;/strong&gt; As &lt;a href=&quot;https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;BleepingComputer reports&lt;/a&gt;, CVE-2026-139281 in Netfilter connection tracking involves an offset overflow during reassembly of IPv6 fragments with long extension headers. As a result, traffic can be classified as going to one port while actually being delivered to another. Red Hat rates it 9.1 while Canonical rates it medium at 6.9. Fixes are in kernels including 6.1.193, 6.6.163, 6.12.119 and 7.4-rc1, and disabling IPv6 is the interim mitigation (&lt;a href=&quot;https://news.ycombinator.com/item?id=50751730&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Qwen released Qwen4-35B-A3B, an Apache-2.0 multimodal mixture-of-experts model with about 3B active parameters.&lt;/strong&gt; The &lt;a href=&quot;https://huggingface.co/Qwen/Qwen4-35B-A3B&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;model card&lt;/a&gt; lists self-reported scores of 86.9 on GPQA Diamond and 61.8 on DeepSWE, both marked unverified. It also lists 21.2 on Terminal-Bench 4.1 as scored independently by Artificial Analysis. The published weights total roughly 56.8B parameters in BF16 (&lt;a href=&quot;https://news.ycombinator.com/item?id=50755448&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Commenters explain the gap between the name and the parameter count: the release includes about 20B of additional embedding (&amp;quot;engram&amp;quot;) parameters, which one commenter says do not need to occupy VRAM.&lt;/li&gt;
+&lt;li&gt;Artificial Analysis places it at 25 on its Intelligence Index, close to Mistral Large 4 (26) and below Qwen3.8-Flash-Next (28). Unsloth has already published quantized GGUF versions.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;Axel Labs ran the full 748B DeepSeek-V4.1-Flash at release precision using one RTX 4090 and a server CPU.&lt;/strong&gt; In this &lt;a href=&quot;https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;writeup&lt;/a&gt;, the unmodified FP8 + MXFP4 weights were served with 468.1 GiB held in host RAM on an AMD EPYC 9534. Decode reached 78.76 tokens per second on one long SVG generation, but averaged 42.81 tokens per second across 18 shorter prompts. A separate 128K-token retrieval test took nearly 197 seconds to produce its first token (&lt;a href=&quot;https://news.ycombinator.com/item?id=50751970&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Commenters point out that the headline understates the hardware, since most of the model sits in roughly half a terabyte of server RAM. The company&amp;#x27;s founder confirms in the thread that the GPU does not do the work alone.&lt;/li&gt;
+&lt;li&gt;One commenter with a similar EPYC system and four consumer GPUs reports about 40 tokens per second using a quantized version of the model through another project.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;Black Forest Labs released FLUX 3.1 Image, a fast proprietary model for image generation and editing.&lt;/strong&gt; The &lt;a href=&quot;https://bfl.ai/blog/flux-3-1&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;announcement&lt;/a&gt; claims 1-megapixel outputs in about 3 seconds and 16-megapixel outputs in under 15 seconds. It costs $0.015 per image in fast mode and $0.030 in quality mode. New features include mask-based editing, hex-code color targeting, bounding-box placement and consistency across multiple reference images (&lt;a href=&quot;https://news.ycombinator.com/item?id=50750293&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Commenters clarify that the company&amp;#x27;s &amp;quot;open weights licensing&amp;quot; means paid commercial licensing of the weights, not a public release.&lt;/li&gt;
+&lt;li&gt;One user warns that content filtering is strict. Another notes the fast mode appears to be only about 15% faster than quality mode.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;macOS 27.3 adds a longer, warning-heavy flow for granting the permission formerly called &amp;quot;Accessibility.&amp;quot;&lt;/strong&gt; A &lt;a href=&quot;https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;developer&amp;#x27;s post&lt;/a&gt; says the permission is renamed &amp;quot;System &amp;amp; App Protection Override&amp;quot; and now takes nine clicks to grant. The dialog includes a red warning and per-item confirmations, and it appears for both sandboxed App Store apps and other apps. The author argues the dialog overstates what the permission does, for example by implying access to all files (&lt;a href=&quot;https://news.ycombinator.com/item?id=50752861&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Several commenters disagree with the author. They argue that control of input and other apps does in practice allow broad access, whatever the developer intends.&lt;/li&gt;
+&lt;li&gt;Others note the warning is aimed at less technical users, who are more likely to grant it to untrustworthy apps than to well-known tools.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;NixOS 26.11 &amp;quot;Zokor&amp;quot; is out, with support through June 30, 2027.&lt;/strong&gt; The &lt;a href=&quot;https://nixos.org/blog/announcements/2026/nixos-2611/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;release announcement&lt;/a&gt; credits 3,348 contributors and 73,910 commits. The release adds 8,486 packages, updates 23,965 and removes 3,098. It ships GNOME 51 and GCC 16, while LLVM stays at 21, and 26.05 reaches end-of-life after December 31 (&lt;a href=&quot;https://news.ycombinator.com/item?id=50751083&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Several users say built-in rollbacks make NixOS a comfortable place to let AI coding agents change system configuration. Some add that LLMs made the steep learning curve manageable.&lt;/li&gt;
+&lt;li&gt;One long-time user wonders about the quality of such a large package set and notes they rely mostly on well-worn packages.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;Memtest86+ v9.10 adds NUMA-aware parallel testing for multi-socket servers.&lt;/strong&gt; According to the &lt;a href=&quot;https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;release notes&lt;/a&gt;, testing is up to twice as fast on multi-node systems. The release also reads memory controller details on more older Intel and pre-Zen AMD CPUs, enables ECC support on more modern AMD CPUs, and disables SMT threads by default. It also fixes ARM64 and USB bugs, and the Windows installer now carries an EV Authenticode signature (&lt;a href=&quot;https://news.ycombinator.com/item?id=50756380&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;A commenter points out that Memtest86+ and Memtest86 are separate projects, which the two names make easy to confuse.&lt;/li&gt;
+&lt;/ul&gt;&lt;/body&gt;&lt;/html&gt;"></iframe>
+  <footer>
+    <a href="https://news.ycombinator.com/front?day=2026-12-04">HackerNews front page for this day &#8599;</a>
+    <a href="https://gaurangtandon.com/hn-digest/feed.xml">Subscribe (RSS)</a>
+  </footer>
+  <script>
+(function () {
+  function fit(f) {
+    try { f.style.height =
+      f.contentDocument.documentElement.scrollHeight + 'px'; } catch (e) {}
+  }
+  var frames = document.querySelectorAll('iframe.digest');
+  frames.forEach(function (f) {
+    f.addEventListener('load', function () { fit(f); });
+    if (f.contentDocument) {
+      if (f.contentDocument.readyState === 'complete') fit(f);
+    }
+  });
+  window.addEventListener('resize', function () { frames.forEach(fit); });
+})();
+</script>
+</body>
+</html>

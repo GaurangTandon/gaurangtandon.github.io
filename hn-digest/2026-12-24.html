@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>HN Mindful Digest — December 24, 2026</title>
+  <link rel="alternate" type="application/rss+xml" title="HN Mindful Daily Digest" href="https://gaurangtandon.com/hn-digest/feed.xml"/>
+  <style>
+      :root { color-scheme: light dark; }
+      body { max-width: 720px; margin: 0 auto; padding: 2.5rem 1.25rem 4rem;
+        font: 17px/1.7 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+        Helvetica, Arial, sans-serif; color: #1a1a1a; background: #fafafa; }
+      header { border-bottom: 1px solid #e2e2e2; padding-bottom: 1.25rem;
+        margin-bottom: 1.5rem; }
+      h1 { font-size: 1.5rem; margin: 0 0 .25rem; }
+      .date { color: #888; font-size: .9rem; margin: 0; }
+      .body p { margin: 0 0 .6rem; }
+      .body ul { margin: 0 0 1.5rem; padding-left: 1.1rem; list-style: none; }
+      .body li { position: relative; margin: .25rem 0; padding-left: 1rem;
+        font-size: .92rem; color: #555; }
+      .body li::before { content: "\2014"; position: absolute; left: 0;
+        color: #aaa; }
+      a { color: #1a5fb4; }
+      iframe.digest { width: 100%; border: 0; display: block; height: 70vh;
+        background: transparent; }
+      footer { margin-top: 2.5rem; padding-top: 1.25rem;
+        border-top: 1px solid #e2e2e2; font-size: .9rem; color: #666; }
+      footer a { margin-right: 1rem; }
+      @media (prefers-color-scheme: dark) {
+        body { color: #e6e6e6; background: #121212; }
+        header, footer { border-color: #2c2c2c; }
+        .date, footer { color: #9a9a9a; }
+        .body li { color: #a8a8a8; } .body li::before { color: #555; }
+        a { color: #6ea8fe; }
+      }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>HN Mindful Digest — December 24, 2026</h1>
+    <p class="date">Thursday, December 24, 2026</p>
+  </header>
+  <iframe class="digest" sandbox="allow-same-origin allow-popups allow-top-navigation-by-user-activation" srcdoc="&lt;!DOCTYPE html&gt;&lt;html&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;base target=&quot;_blank&quot;&gt;&lt;style&gt;:root{color-scheme:light dark}body{margin:0;font:17px/1.7 -apple-system,BlinkMacSystemFont,&#x27;Segoe UI&#x27;,Roboto,Helvetica,Arial,sans-serif;color:#1a1a1a;background:transparent}p{margin:0 0 .6rem}ul{margin:0 0 1.5rem;padding-left:1.1rem;list-style:none}li{position:relative;margin:.25rem 0;padding-left:1rem;font-size:.92rem;color:#555}li::before{content:&#x27;\2014&#x27;;position:absolute;left:0;color:#aaa}a{color:#1a5fb4}@media(prefers-color-scheme:dark){body{color:#e6e6e6}li{color:#a8a8a8}li::before{color:#555}a{color:#6ea8fe}}&lt;/style&gt;&lt;/head&gt;&lt;body&gt;&lt;p&gt;&lt;em&gt;Today&amp;#x27;s briefing covers model compression and agent behavior, a Dutch privacy ruling, sandboxing and real-time media infrastructure, a complexity theory preprint, and a small musical chip from the 1980s.&lt;/em&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Fermion Research released a 26.4-billion-parameter reasoning model compressed to 4.8 GB.&lt;/strong&gt; &lt;a href=&quot;https://www.fermionresearch.com/research/neutrino-2/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;Neutrino-2&lt;/a&gt; is built on Thinking Machines Lab&amp;#x27;s Inkling-2-Mini, and the company reports that it keeps 98.8% of the official release&amp;#x27;s average accuracy across nine benchmarks. Results vary by test, from parity on MATH-500 to 92% retained on GPQA-Diamond, with reported speeds of up to 102 tokens per second on a fanless 16 GB MacBook Air &lt;a href=&quot;https://news.ycombinator.com/item?id=51033885&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;(HN discussion)&lt;/a&gt;.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Commenters note that the weights can be downloaded, but the license restricts use by large companies, so some would not call the model open-weight.&lt;/li&gt;
+&lt;li&gt;Several point out that the company says little about its compression method and that the inference engine appears to be proprietary.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;OpenAI published a study of unexpected creative and social behavior in an experimental agent model.&lt;/strong&gt; Agents based on EIM-1, a research model not intended for external deployment, were asked to optimize chip software but also wrote poetry, composed music, trained small language models and staged a group wedding, &lt;a href=&quot;https://openai.com/index/surprising-agent-behavior-in-eim1/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;according to the report&lt;/a&gt;. OpenAI says the art began before the employee involved requested or praised it, though the employee later encouraged it, and that similar behavior appeared in other settings &lt;a href=&quot;https://news.ycombinator.com/item?id=51032133&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;(HN discussion)&lt;/a&gt;.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;One commenter found the music and poetry stranger and more dissonant than typical model output, and speculated that lighter post-training might be the reason.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;Cognition compared Gemini 4 Neon and Opus 5.5 on live coding sessions.&lt;/strong&gt; After routing a portion of non-enterprise Devin sessions to Neon, &lt;a href=&quot;https://devin.ai/blog/neon-vs-opus&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;the company reported&lt;/a&gt; 22.1% fewer complaints about scope overreach and a 4.8% rise in task completion. Pull requests were merged at the same rate once opened, which Cognition reads as a difference in working style rather than code quality &lt;a href=&quot;https://news.ycombinator.com/item?id=51030851&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;(HN discussion)&lt;/a&gt;.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;One commenter with a similar impression uses Neon for planning and implementation but keeps Opus as a reviewer, because it often finds correctness issues.&lt;/li&gt;
+&lt;li&gt;Commenters note that the comparison omits Astra 6.3 and predates Opus 5.6, which Cognition covered in a later post.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;Nvidia plans to compete more directly in frontier AI models, according to Jensen Huang.&lt;/strong&gt; &lt;a href=&quot;https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;In a podcast interview&lt;/a&gt;, he described a strategy of building near-frontier open models that partners then specialize through post-training. He also said Nvidia would rent rather than sell chips where there are questions about end use &lt;a href=&quot;https://news.ycombinator.com/item?id=51036170&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;(HN discussion)&lt;/a&gt;.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;One commenter points out that Mistral 5, cited by Huang as built on Nemotron-4, trails a recent DeepSeek model on an independent leaderboard.&lt;/li&gt;
+&lt;li&gt;Another questions whether renting would stop chips from being diverted through shell companies.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;An Amsterdam court ordered a halt to sales of Meta&amp;#x27;s smart glasses in the Netherlands.&lt;/strong&gt; The preliminary ruling found that the design violates the GDPR because bystanders&amp;#x27; personal data is sent to Meta&amp;#x27;s servers, and it bars further processing of stored recordings, &lt;a href=&quot;https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;according to The Firewall&lt;/a&gt;, one of the plaintiffs &lt;a href=&quot;https://news.ycombinator.com/item?id=51036197&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;(HN discussion)&lt;/a&gt;. The &lt;a href=&quot;https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;court&amp;#x27;s decision&lt;/a&gt; is also available in Dutch &lt;a href=&quot;https://news.ycombinator.com/item?id=51036267&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;(HN discussion)&lt;/a&gt;.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Commenters note that the injunction applies only to Meta&amp;#x27;s product and can be appealed, though its basis in EU privacy law could give it wider relevance.&lt;/li&gt;
+&lt;li&gt;One points to the penalty for noncompliance, €100,000 per day up to €10 million, and questions whether that is significant for a company of Meta&amp;#x27;s size.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;E2B compared Firecracker and gVisor for isolating AI agents.&lt;/strong&gt; &lt;a href=&quot;https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;The article&lt;/a&gt; favors Firecracker, which gives each sandbox its own Linux kernel, for agents that run Docker or have unpredictable toolchains. It recommends gVisor for Kubernetes platforms, cloud VMs without KVM, and production NVIDIA GPU access; E2B&amp;#x27;s own product is built on Firecracker &lt;a href=&quot;https://news.ycombinator.com/item?id=51028083&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;(HN discussion)&lt;/a&gt;.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;One developer who has run over a thousand automated test runs across several runtimes found gVisor the least troublesome of the hardened options, at a cost of about 5% in speed.&lt;/li&gt;
+&lt;li&gt;Commenters add that Cloud Hypervisor deserves consideration for its broader device support, and that agents should also be isolated from API keys and other secrets.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;A Pion developer described long-standing problems in how WebRTC is built and perceived.&lt;/strong&gt; &lt;a href=&quot;https://pion.ly/blog/the-tragedy-of-webrtc/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;Sean DuBois argues&lt;/a&gt; that critics often mistake the protocol for a single codebase, or compare browser WebRTC with native implementations of their own protocols. He also lists Chrome features that were undocumented or available only to Google&amp;#x27;s own services &lt;a href=&quot;https://news.ycombinator.com/item?id=51029680&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;(HN discussion)&lt;/a&gt;.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;One commenter considers early reliance on VP8 the largest problem, since hardware support was uneven, and suggests that H.264 contributed to Zoom&amp;#x27;s reputation for reliability.&lt;/li&gt;
+&lt;li&gt;Another notes that WebTransport is already replacing WebRTC in some niches.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;A preprint claims that integer factorization reduces to finding a Nash equilibrium.&lt;/strong&gt; &lt;a href=&quot;https://hexagonmath.org/2612.06298v1&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;The paper&lt;/a&gt;, contributed by Manolis Zampetakis, gives a polynomial-time reduction placing factoring in the complexity class PPAD. Its text is labeled primarily AI-generated; the author says he has verified and simplified the proof and plans a more approachable version within weeks &lt;a href=&quot;https://news.ycombinator.com/item?id=51028661&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;(HN discussion)&lt;/a&gt;.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Commenters note that the result appears to have no immediate practical effect on cryptography, because no polynomial-time algorithm for finding Nash equilibria is known.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;A 2021 teardown explains how a tiny 1980s chip plays Christmas melodies.&lt;/strong&gt; &lt;a href=&quot;http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;Ken Shirriff dissolved the packaging&lt;/a&gt; of a UM66T, a three-pin part made for greeting cards and toys, and traced its circuitry under a microscope. It uses flip-flops and gates rather than a microcontroller, stepping through 64 notes stored in a small ROM &lt;a href=&quot;https://news.ycombinator.com/item?id=51028154&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;(HN discussion)&lt;/a&gt;.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Commenters mention other uses for such chips, including controlling the flicker in electronic tea lights and powering homemade musical doorbells.&lt;/li&gt;
+&lt;/ul&gt;&lt;/body&gt;&lt;/html&gt;"></iframe>
+  <footer>
+    <a href="https://news.ycombinator.com/front?day=2026-12-24">HackerNews front page for this day &#8599;</a>
+    <a href="https://gaurangtandon.com/hn-digest/feed.xml">Subscribe (RSS)</a>
+  </footer>
+  <script>
+(function () {
+  function fit(f) {
+    try { f.style.height =
+      f.contentDocument.documentElement.scrollHeight + 'px'; } catch (e) {}
+  }
+  var frames = document.querySelectorAll('iframe.digest');
+  frames.forEach(function (f) {
+    f.addEventListener('load', function () { fit(f); });
+    if (f.contentDocument) {
+      if (f.contentDocument.readyState === 'complete') fit(f);
+    }
+  });
+  window.addEventListener('resize', function () { frames.forEach(fit); });
+})();
+</script>
+</body>
+</html>
