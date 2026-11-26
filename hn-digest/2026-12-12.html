@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>HN Mindful Digest — December 12, 2026</title>
+  <link rel="alternate" type="application/rss+xml" title="HN Mindful Daily Digest" href="https://gaurangtandon.com/hn-digest/feed.xml"/>
+  <style>
+      :root { color-scheme: light dark; }
+      body { max-width: 720px; margin: 0 auto; padding: 2.5rem 1.25rem 4rem;
+        font: 17px/1.7 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+        Helvetica, Arial, sans-serif; color: #1a1a1a; background: #fafafa; }
+      header { border-bottom: 1px solid #e2e2e2; padding-bottom: 1.25rem;
+        margin-bottom: 1.5rem; }
+      h1 { font-size: 1.5rem; margin: 0 0 .25rem; }
+      .date { color: #888; font-size: .9rem; margin: 0; }
+      .body p { margin: 0 0 .6rem; }
+      .body ul { margin: 0 0 1.5rem; padding-left: 1.1rem; list-style: none; }
+      .body li { position: relative; margin: .25rem 0; padding-left: 1rem;
+        font-size: .92rem; color: #555; }
+      .body li::before { content: "\2014"; position: absolute; left: 0;
+        color: #aaa; }
+      a { color: #1a5fb4; }
+      iframe.digest { width: 100%; border: 0; display: block; height: 70vh;
+        background: transparent; }
+      footer { margin-top: 2.5rem; padding-top: 1.25rem;
+        border-top: 1px solid #e2e2e2; font-size: .9rem; color: #666; }
+      footer a { margin-right: 1rem; }
+      @media (prefers-color-scheme: dark) {
+        body { color: #e6e6e6; background: #121212; }
+        header, footer { border-color: #2c2c2c; }
+        .date, footer { color: #9a9a9a; }
+        .body li { color: #a8a8a8; } .body li::before { color: #555; }
+        a { color: #6ea8fe; }
+      }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>HN Mindful Digest — December 12, 2026</h1>
+    <p class="date">Saturday, December 12, 2026</p>
+  </header>
+  <iframe class="digest" sandbox="allow-same-origin allow-popups allow-top-navigation-by-user-activation" srcdoc="&lt;!DOCTYPE html&gt;&lt;html&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;base target=&quot;_blank&quot;&gt;&lt;style&gt;:root{color-scheme:light dark}body{margin:0;font:17px/1.7 -apple-system,BlinkMacSystemFont,&#x27;Segoe UI&#x27;,Roboto,Helvetica,Arial,sans-serif;color:#1a1a1a;background:transparent}p{margin:0 0 .6rem}ul{margin:0 0 1.5rem;padding-left:1.1rem;list-style:none}li{position:relative;margin:.25rem 0;padding-left:1rem;font-size:.92rem;color:#555}li::before{content:&#x27;\2014&#x27;;position:absolute;left:0;color:#aaa}a{color:#1a5fb4}@media(prefers-color-scheme:dark){body{color:#e6e6e6}li{color:#a8a8a8}li::before{color:#555}a{color:#6ea8fe}}&lt;/style&gt;&lt;/head&gt;&lt;body&gt;&lt;p&gt;&lt;em&gt;Today&amp;#x27;s briefing covers a new OpenAI model and an independent evaluation of it, a disclosed security breach, two studies on research reliability, insurance data on autonomous driving, and several open-source releases.&lt;/em&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;OpenAI releases GPT-6.3 Astra.&lt;/strong&gt; OpenAI &lt;a href=&quot;https://openai.com/index/introducing-gpt-6-3-astra/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;announced GPT-6.3 Astra&lt;/a&gt; as its new flagship model. On its own benchmark table, it scores 67.3% on Terminal-Bench 4.1, ahead of Claude Fable 5.2 and Gemini 4 Neon at a lower cost per task, and 89.6% on the Vals Code Migration benchmark. The model processes audio directly as tokens rather than relying on transcription tools, ChatGPT Plus, Pro, and Business usage limits are three times those of GPT-6.2 Astra, and API serving speeds are up 25% (&lt;a href=&quot;https://news.ycombinator.com/item?id=50857431&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Several commenters describe the release as an incremental step over 6.2 rather than a major change.&lt;/li&gt;&lt;li&gt;Others point out that Gemini 4 Neon remains competitive on cost relative to capability in the published figures.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;Independent evaluation places GPT-6.3 Astra second, one point behind Claude Fable 5.2.&lt;/strong&gt; Artificial Analysis &lt;a href=&quot;https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;scored the model 64 on its Intelligence Index&lt;/a&gt;, against 65 for Claude Fable 5.2. At maximum effort it cost $6.13 per task against $26.54 for Fable and used about six times fewer output tokens. The evaluation also found that its hallucination rate rose 5 points to 64%, because it abstains less often when it doesn&amp;#x27;t know an answer. A new persistent reasoning mode, which can run for up to 24 hours, scored 63 at three times the cost of max effort (&lt;a href=&quot;https://news.ycombinator.com/item?id=50859326&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Commenters ask why Artificial Analysis rates Gemini 4 Neon lower than other evaluators such as vals.ai and LiveBench do, and note that Claude Opus at medium effort is not broken out the way Astra&amp;#x27;s effort levels are.&lt;/li&gt;&lt;li&gt;Some doubt that release-day benchmark charts reflect day-to-day experience, and suggest tracking models over time instead.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;PostHog discloses a breach in which 329 AI provider keys were taken.&lt;/strong&gt; According to PostHog&amp;#x27;s &lt;a href=&quot;https://posthog.com/blog/posthog-attack-dec-2026&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;incident report&lt;/a&gt;, an attacker spent December 6 to 8 chaining several bugs: a flaw in its MCP server, a SQL injection in a deprecated internal endpoint, and a validation bug that granted elevated access. The attacker collected third-party AI keys that customers or their users had sent in plain text inside LLM traces, SQL queries, and setup prompts, and viewed names and emails for 321 customers. PostHog says it has no evidence that product data was downloaded and is adding scanning to strip keys from stored text (&lt;a href=&quot;https://news.ycombinator.com/item?id=50860362&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Commenters note that every stolen key was a long-lived token, and that short-lived workload identity credentials would have made the haul largely worthless.&lt;/li&gt;&lt;li&gt;Others observe that breach notifications from vendors have become a weekly occurrence for them, and expect security work to take priority over feature work across the industry.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;Researchers screen millions of papers for data generated with default random seeds.&lt;/strong&gt; A &lt;a href=&quot;https://moreisdifferent.blog/p/detecting-random-number-generator&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;post by Dan Elton&lt;/a&gt; describes a method that began with an anonymous PubPeer comment, which showed that a figure in a 2026 Nature Biomedical Engineering paper could be reproduced with NumPy&amp;#x27;s seed 42. The research integrity company Blacklight flagged 500 Europe PMC papers. Elton separately screened tables, vector graphics, and supplementary files from about eight million papers on a single GPU and found 419 with unreported RNG use, about 5 per 100,000, and has open-sourced his code (&lt;a href=&quot;https://news.ycombinator.com/item?id=50859662&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Several commenters argue that journals should require the code and data behind figures to be published.&lt;/li&gt;&lt;li&gt;Others note that exact matches to simple random number generators are the easiest cases to catch, and that more sophisticated statistical techniques can detect fabrication that is harder to spot.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;Study finds AI research agents often search for evidence matching their initial guess.&lt;/strong&gt; Dan Shapiro &lt;a href=&quot;https://www.danshapiro.com/blog/2026/12/search-smuggling/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;ran one pricing question&lt;/a&gt; (the 95th-percentile therapist rate in Seattle) 1,075 times across 11 models, producing 13,248 web searches. More than half of the runs put a guessed price into their search queries, which he calls &amp;quot;search smuggling.&amp;quot; The share of runs doing so rose from 32% at low thinking settings to 79% at the highest, mostly because those runs searched more. The average answer was $274, against the $447 he derived from CMS Medicare data (&lt;a href=&quot;https://news.ycombinator.com/item?id=50863065&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;One commenter reports that a custom harness with a minimal system prompt produced neutral search queries, which suggests the harness matters, though their answer still came in well below the article&amp;#x27;s reference figure.&lt;/li&gt;&lt;li&gt;Another describes models giving different answers to similar prompts depending on the expectations the user implied.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;Swiss Re reports far fewer liability claims for Waymo than for human drivers.&lt;/strong&gt; The reinsurer&amp;#x27;s &lt;a href=&quot;https://www.swissre.com/reinsurance/insights/waymo-safety.html&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;third and largest study&lt;/a&gt; analyzed claims across 220.7 million autonomous miles in five U.S. metro areas. It found 93.7% fewer property damage claims and 95.2% fewer bodily injury claims than human drivers in the same zip codes. The reduction stays above 90% when compared against newer cars with driver assistance and against drivers aged 35 to 65 (&lt;a href=&quot;https://news.ycombinator.com/item?id=50857341&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Commenters point out that Swiss Re is Waymo&amp;#x27;s reinsurer and pays these claims directly, which gives it direct access to the data.&lt;/li&gt;&lt;li&gt;Several say the comparison against the lowest-risk drivers addresses an earlier criticism, since a small share of poor drivers inflates &amp;quot;average driver&amp;quot; baselines.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;Cosmopolitan Libc reaches version 5.0.&lt;/strong&gt; Cosmopolitan lets one C/C++ binary run natively on Linux, macOS, Windows, the BSDs, and BIOS. The &lt;a href=&quot;https://github.com/jart/cosmopolitan/releases/tag/5.0.0&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;5.0 release&lt;/a&gt; makes errno values constants, adds thread-scalable malloc and the C11 threads API, implements a true vfork and reliable fcntl file locking on Windows (needed by SQLite), and upgrades to GCC 16.2 and LLVM 23 (&lt;a href=&quot;https://news.ycombinator.com/item?id=50860580&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Commenters clarify that &amp;quot;TLS&amp;quot; in the release notes means thread-local storage, not the network protocol.&lt;/li&gt;&lt;li&gt;Others list what they would like next: Rust support and a portable shared-library format.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;The jank language is renamed ClojureNative.&lt;/strong&gt; Its author &lt;a href=&quot;https://jank-lang.org/blog/2026-12-11-clojurenative/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;writes&lt;/a&gt; that Rich Hickey offered the Clojure name at Clojure Conj 2026. The binary, file extension, and reader conditional will become cljn, .cljn, and :cljn, and the old names will be supported for a transition period. The migration is planned before the project&amp;#x27;s beta release (&lt;a href=&quot;https://news.ycombinator.com/item?id=50857365&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Portable Markdown proposes a text-based alternative to PDF.&lt;/strong&gt; A &lt;a href=&quot;https://portablemarkdown.com&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;.pmd file&lt;/a&gt; is Markdown with a CSS subset, fonts, and images embedded. Its layout is specified down to integer rounding so that every machine produces the same lines and pages, and it supports forms, table formulas, and comment layers. The Rust reference implementation exports tagged PDF, SVG, and JSON but has no release yet, and signatures are not yet specified (&lt;a href=&quot;https://news.ycombinator.com/item?id=50859578&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Commenters compare it to LaTeX or to a Markdown-plus-pandoc workflow, and question whether it is a true PDF replacement.&lt;/li&gt;&lt;li&gt;Others note that a format&amp;#x27;s value depends on wide adoption, which a very new project does not yet have, and that the PDF-style % header has no technical basis in Markdown.&lt;/li&gt;&lt;/ul&gt;&lt;/body&gt;&lt;/html&gt;"></iframe>
+  <footer>
+    <a href="https://news.ycombinator.com/front?day=2026-12-12">HackerNews front page for this day &#8599;</a>
+    <a href="https://gaurangtandon.com/hn-digest/feed.xml">Subscribe (RSS)</a>
+  </footer>
+  <script>
+(function () {
+  function fit(f) {
+    try { f.style.height =
+      f.contentDocument.documentElement.scrollHeight + 'px'; } catch (e) {}
+  }
+  var frames = document.querySelectorAll('iframe.digest');
+  frames.forEach(function (f) {
+    f.addEventListener('load', function () { fit(f); });
+    if (f.contentDocument) {
+      if (f.contentDocument.readyState === 'complete') fit(f);
+    }
+  });
+  window.addEventListener('resize', function () { frames.forEach(fit); });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>HN Mindful Digest — December 15, 2026</title>
+  <link rel="alternate" type="application/rss+xml" title="HN Mindful Daily Digest" href="https://gaurangtandon.com/hn-digest/feed.xml"/>
+  <style>
+      :root { color-scheme: light dark; }
+      body { max-width: 720px; margin: 0 auto; padding: 2.5rem 1.25rem 4rem;
+        font: 17px/1.7 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+        Helvetica, Arial, sans-serif; color: #1a1a1a; background: #fafafa; }
+      header { border-bottom: 1px solid #e2e2e2; padding-bottom: 1.25rem;
+        margin-bottom: 1.5rem; }
+      h1 { font-size: 1.5rem; margin: 0 0 .25rem; }
+      .date { color: #888; font-size: .9rem; margin: 0; }
+      .body p { margin: 0 0 .6rem; }
+      .body ul { margin: 0 0 1.5rem; padding-left: 1.1rem; list-style: none; }
+      .body li { position: relative; margin: .25rem 0; padding-left: 1rem;
+        font-size: .92rem; color: #555; }
+      .body li::before { content: "\2014"; position: absolute; left: 0;
+        color: #aaa; }
+      a { color: #1a5fb4; }
+      iframe.digest { width: 100%; border: 0; display: block; height: 70vh;
+        background: transparent; }
+      footer { margin-top: 2.5rem; padding-top: 1.25rem;
+        border-top: 1px solid #e2e2e2; font-size: .9rem; color: #666; }
+      footer a { margin-right: 1rem; }
+      @media (prefers-color-scheme: dark) {
+        body { color: #e6e6e6; background: #121212; }
+        header, footer { border-color: #2c2c2c; }
+        .date, footer { color: #9a9a9a; }
+        .body li { color: #a8a8a8; } .body li::before { color: #555; }
+        a { color: #6ea8fe; }
+      }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>HN Mindful Digest — December 15, 2026</h1>
+    <p class="date">Tuesday, December 15, 2026</p>
+  </header>
+  <iframe class="digest" sandbox="allow-same-origin allow-popups allow-top-navigation-by-user-activation" srcdoc="&lt;!DOCTYPE html&gt;&lt;html&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;base target=&quot;_blank&quot;&gt;&lt;style&gt;:root{color-scheme:light dark}body{margin:0;font:17px/1.7 -apple-system,BlinkMacSystemFont,&#x27;Segoe UI&#x27;,Roboto,Helvetica,Arial,sans-serif;color:#1a1a1a;background:transparent}p{margin:0 0 .6rem}ul{margin:0 0 1.5rem;padding-left:1.1rem;list-style:none}li{position:relative;margin:.25rem 0;padding-left:1rem;font-size:.92rem;color:#555}li::before{content:&#x27;\2014&#x27;;position:absolute;left:0;color:#aaa}a{color:#1a5fb4}@media(prefers-color-scheme:dark){body{color:#e6e6e6}li{color:#a8a8a8}li::before{color:#555}a{color:#6ea8fe}}&lt;/style&gt;&lt;/head&gt;&lt;body&gt;&lt;p&gt;&lt;em&gt;Today&amp;#x27;s briefing covers faster computer-use agents, an AI model that animates through code, engineering review practices, two security incidents, a keystroke side channel, a framework-level mobile simulator, and a large set of formal proofs that passed independent checks.&lt;/em&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;OpenAI introduced Skydive, a faster computer-use interface in the ChatGPT macOS app.&lt;/strong&gt; According to &lt;a href=&quot;https://openai.com/index/meet-skydive/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;OpenAI&amp;#x27;s announcement&lt;/a&gt;, Skydive takes spoken or typed instructions and clicks, types, and navigates apps on the desktop. It streams a live video feed of the screen instead of taking one screenshot at a time. OpenAI reports that tasks on the OSWorld 2.1 benchmark took about 2 minutes instead of 11, with accuracy similar to its existing computer-use feature. Usage draws on existing plan limits, ranging from 2.7 to 25 hours per week depending on tier, and the feature is rolling out first to Pro users outside the EEA, UK, and Switzerland and to Business Premium users globally (&lt;a href=&quot;https://news.ycombinator.com/item?id=50895017&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Some commenters see the clearest use in traditional companies, where operating existing software is easier than migrating to AI-native tools.&lt;/li&gt;
+&lt;li&gt;Others note that the published usage allowances make extended use expensive, and that the staged demos may not reflect how most work gets done.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;GPT-6.3 Astra produces animated video by writing code around generated images.&lt;/strong&gt; In a &lt;a href=&quot;https://simonwillison.net/2026/Dec/13/astra-is-a-beast/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;post by Simon Willison&lt;/a&gt;, the model made a 30-second video from six generated reference images. It wrote a custom C++ animation engine that included a fluid simulation for tears and procedural coins. Narration came from the Flite speech engine and music from FluidSynth, both driven by Python (&lt;a href=&quot;https://news.ycombinator.com/item?id=50899404&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;One commenter who made a 20-minute animated film with the model found its modeling the strongest they had used, but said it aims low without added structure such as critic passes, and that animating bodies remains hard.&lt;/li&gt;
+&lt;li&gt;Another reported disappointing results with 3D modeling for practical 3D-printing work.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;Oxide published its internal guidance on technical review.&lt;/strong&gt; &lt;a href=&quot;https://rfd.shared.oxide.computer/rfd/0801&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;RFD 801&lt;/a&gt;, by Bryan Cantrill, grounds review in four values: responsibility, teamwork, rigor, and empathy. It starts from thorough self-review and holds that code and other artifacts still deserve human review when LLMs are involved. It also discourages using LLMs to write code comments, because writing them is itself a form of self-review (&lt;a href=&quot;https://news.ycombinator.com/item?id=50895419&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Several commenters describe a different approach at their own companies: automated reviewers score each PR&amp;#x27;s risk, and a human review is required only for higher-risk changes or code-owned critical modules.&lt;/li&gt;
+&lt;li&gt;One reader found the document light on concrete practices for reviewing code written by agents.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;A research project reads MacBook keystrokes from the built-in motion sensor.&lt;/strong&gt; &lt;a href=&quot;https://github.com/ds-kimi/keytremor&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;keytremor&lt;/a&gt; trains a small neural network on accelerometer and gyroscope vibrations. The author says any app on macOS 26 can read these sensors 800 times a second without a permission prompt. On typing sessions it had not trained on, it recovered 87.9% of characters when keystroke timing was known; that timing can also be obtained without permission. The attack was first described, without code, in earlier work called BRUTUS, and the repository also includes an evaluation and defenses (&lt;a href=&quot;https://news.ycombinator.com/item?id=50896804&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Commenters point to acoustic keyloggers as prior art, noting that microphone-based approaches can do better, for example by clustering key sounds and solving the result as a substitution cipher.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;A developer traced a stolen OpenAI API key to an AI agent session and reworked their local security.&lt;/strong&gt; In &lt;a href=&quot;https://mrlokans.work/posts/towards-a-more-secure-local-environment/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;their write-up&lt;/a&gt;, the author&amp;#x27;s best guess is that a model accessed through an LLM router read a .env file and the key leaked somewhere along that path, though they say they cannot prove it. The fixes include hard spending limits, model allow-lists, secrets kept only in 1Password and injected at runtime, and tighter limits on what agents can access (&lt;a href=&quot;https://news.ycombinator.com/item?id=50895210&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Several commenters argue that leaks are eventually inevitable, so the priority should be making any leaked credential inconsequential.&lt;/li&gt;
+&lt;li&gt;Others note that hard spending limits are not enforced by default, and one points out that 1Password announced a breach shortly after the post was written.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;France&amp;#x27;s Treasury directorate reported unauthorized access to its information system.&lt;/strong&gt; The &lt;a href=&quot;https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;Ministry of Finance press release&lt;/a&gt; says an attacker exploited a recent critical vulnerability in a Microsoft application during the night of 9–10 December. Some services were taken offline as a precaution during the investigation, which is being run with ministerial and interministerial security teams (&lt;a href=&quot;https://news.ycombinator.com/item?id=50897197&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Peach is a clean-room iOS and Android simulator that reimplements platform frameworks.&lt;/strong&gt; Its &lt;a href=&quot;https://peachsim.com/why&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;technical paper&lt;/a&gt; explains that Peach compiles unmodified apps from source against its own implementations of UIKit, SwiftUI, and more than 130 other frameworks. A C++ engine then renders the apps natively on macOS, Linux, and iOS, or in browsers via WebAssembly. The team reports 130 third-party apps running unchanged and 305 screens matching iOS 27 within 1% of pixels. View-based Android apps do not run yet (&lt;a href=&quot;https://news.ycombinator.com/item?id=50894740&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;One commenter is skeptical that roughly 605,000 lines of code could reimplement that much of Apple&amp;#x27;s SDK, and others report a laggy browser demo and no published pricing.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;An MIT mathematician&amp;#x27;s independent checks found that 15 Lean projects prove all 41 published number-theory statements.&lt;/strong&gt; According to &lt;a href=&quot;https://math.mit.edu/~drew/alpoge-anon-claude/index.html&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;Andrew Sutherland&amp;#x27;s verification page&lt;/a&gt;, about 14.6 million lines of Lean were built in a sandbox and compared against statements Levent Alpöge published on 7 December. The statements include forms of the abc conjecture and the Extended Riemann Hypothesis. Every target passed, using only Lean&amp;#x27;s standard axioms, though some checkers hit resource limits. The page notes that whether the statements capture what is intended is a separate question it does not settle (&lt;a href=&quot;https://news.ycombinator.com/item?id=50899093&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Commenters note that the proofs are systematically obfuscated, with renamed theorems and identifiers, which makes them hard for humans to read.&lt;/li&gt;
+&lt;li&gt;Others recall that an earlier machine-generated Lean proof from the same effort was criticized for its length and padding.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;A security practitioner argues that traditional network edges and VPN portals should be retired.&lt;/strong&gt; In &lt;a href=&quot;https://taggart-tech.com/edge/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;this essay&lt;/a&gt;, written after a week of incident response tied to IIS/ASP.NET vulnerabilities, the author calls public-facing services and VPN portals &amp;quot;risk centers.&amp;quot; The essay recommends fully separating public infrastructure from internal networks and gating access by verified identity, for example through WireGuard with OIDC. It also argues that automated attacks are not advanced but are relentless enough to find every unpatched gap (&lt;a href=&quot;https://news.ycombinator.com/item?id=50899866&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Some practitioners push back on dropping firewalls and favor layered, overlapping controls instead.&lt;/li&gt;
+&lt;li&gt;Others caution that any widely adopted replacement, WireGuard included, will attract exploits once it is deployed carelessly at scale.&lt;/li&gt;
+&lt;/ul&gt;&lt;/body&gt;&lt;/html&gt;"></iframe>
+  <footer>
+    <a href="https://news.ycombinator.com/front?day=2026-12-15">HackerNews front page for this day &#8599;</a>
+    <a href="https://gaurangtandon.com/hn-digest/feed.xml">Subscribe (RSS)</a>
+  </footer>
+  <script>
+(function () {
+  function fit(f) {
+    try { f.style.height =
+      f.contentDocument.documentElement.scrollHeight + 'px'; } catch (e) {}
+  }
+  var frames = document.querySelectorAll('iframe.digest');
+  frames.forEach(function (f) {
+    f.addEventListener('load', function () { fit(f); });
+    if (f.contentDocument) {
+      if (f.contentDocument.readyState === 'complete') fit(f);
+    }
+  });
+  window.addEventListener('resize', function () { frames.forEach(fit); });
+})();
+</script>
+</body>
+</html>

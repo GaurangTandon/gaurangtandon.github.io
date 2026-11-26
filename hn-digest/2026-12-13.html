@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>HN Mindful Digest — December 13, 2026</title>
+  <link rel="alternate" type="application/rss+xml" title="HN Mindful Daily Digest" href="https://gaurangtandon.com/hn-digest/feed.xml"/>
+  <style>
+      :root { color-scheme: light dark; }
+      body { max-width: 720px; margin: 0 auto; padding: 2.5rem 1.25rem 4rem;
+        font: 17px/1.7 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+        Helvetica, Arial, sans-serif; color: #1a1a1a; background: #fafafa; }
+      header { border-bottom: 1px solid #e2e2e2; padding-bottom: 1.25rem;
+        margin-bottom: 1.5rem; }
+      h1 { font-size: 1.5rem; margin: 0 0 .25rem; }
+      .date { color: #888; font-size: .9rem; margin: 0; }
+      .body p { margin: 0 0 .6rem; }
+      .body ul { margin: 0 0 1.5rem; padding-left: 1.1rem; list-style: none; }
+      .body li { position: relative; margin: .25rem 0; padding-left: 1rem;
+        font-size: .92rem; color: #555; }
+      .body li::before { content: "\2014"; position: absolute; left: 0;
+        color: #aaa; }
+      a { color: #1a5fb4; }
+      iframe.digest { width: 100%; border: 0; display: block; height: 70vh;
+        background: transparent; }
+      footer { margin-top: 2.5rem; padding-top: 1.25rem;
+        border-top: 1px solid #e2e2e2; font-size: .9rem; color: #666; }
+      footer a { margin-right: 1rem; }
+      @media (prefers-color-scheme: dark) {
+        body { color: #e6e6e6; background: #121212; }
+        header, footer { border-color: #2c2c2c; }
+        .date, footer { color: #9a9a9a; }
+        .body li { color: #a8a8a8; } .body li::before { color: #555; }
+        a { color: #6ea8fe; }
+      }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>HN Mindful Digest — December 13, 2026</h1>
+    <p class="date">Sunday, December 13, 2026</p>
+  </header>
+  <iframe class="digest" sandbox="allow-same-origin allow-popups allow-top-navigation-by-user-activation" srcdoc="&lt;!DOCTYPE html&gt;&lt;html&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;base target=&quot;_blank&quot;&gt;&lt;style&gt;:root{color-scheme:light dark}body{margin:0;font:17px/1.7 -apple-system,BlinkMacSystemFont,&#x27;Segoe UI&#x27;,Roboto,Helvetica,Arial,sans-serif;color:#1a1a1a;background:transparent}p{margin:0 0 .6rem}ul{margin:0 0 1.5rem;padding-left:1.1rem;list-style:none}li{position:relative;margin:.25rem 0;padding-left:1rem;font-size:.92rem;color:#555}li::before{content:&#x27;\2014&#x27;;position:absolute;left:0;color:#aaa}a{color:#1a5fb4}@media(prefers-color-scheme:dark){body{color:#e6e6e6}li{color:#a8a8a8}li::before{color:#555}a{color:#6ea8fe}}&lt;/style&gt;&lt;/head&gt;&lt;body&gt;&lt;p&gt;&lt;em&gt;Today&amp;#x27;s briefing covers machine-checked mathematics, automated research auditing, storage supply, and several hands-on hardware and systems projects.&lt;/em&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;An automated audit found apparently reused images in Alzheimer&amp;#x27;s research papers.&lt;/strong&gt; In &lt;a href=&quot;https://science.caseyhandmer.com/alzheimers/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;a post by Casey Handmer&lt;/a&gt;, an automated error-discovery tool, run for under $100 in tokens and a few days on one desktop GPU, found apparent image recycling in papers from 17 of the 200 most-cited Alzheimer&amp;#x27;s research groups. The post states that it makes no claim about intent. It notes that duplicates can come from figure-assembly mistakes, mislabelled files, or undisclosed shared controls as well as misconduct, and that resolving which applies requires the authors&amp;#x27; original data (&lt;a href=&quot;https://news.ycombinator.com/item?id=50870018&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Commenters note that the AI tools that make such audits cheap could also make fabricating results easier.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;Independent checks of OpenAI&amp;#x27;s Lean proof of the Extended Riemann Hypothesis all pass.&lt;/strong&gt; MIT&amp;#x27;s Andrew Sutherland &lt;a href=&quot;https://math.mit.edu/~drew/erh/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;published the results&lt;/a&gt; of sandboxed verification runs, carried out with Claude Code, on OpenAI&amp;#x27;s formalization of ERH for Dedekind zeta functions. The proof also covers the classical Riemann Hypothesis and GRH for primitive Dirichlet characters, and spans about 200,000 lines of Lean across 1,081 modules. Two independent kernel checkers accepted every module, and the theorems rely only on Lean&amp;#x27;s three standard axioms. The page cautions that whether OpenAI&amp;#x27;s challenge statements match what the papers claim is a separate question that these checks do not settle (&lt;a href=&quot;https://news.ycombinator.com/item?id=50870672&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Commenters point to a second independent check hosted elsewhere and note that the accompanying paper was released the same day.&lt;/li&gt;&lt;li&gt;They also note that this proof is distinct from the GRH proof Alpoge published in November.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;Seagate has reportedly sold out next year&amp;#x27;s hard-drive supply and is still raising prices.&lt;/strong&gt; According to &lt;a href=&quot;https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;Tom&amp;#x27;s Hardware&lt;/a&gt;, the company is continuing to raise prices to test how much demand will bear (&lt;a href=&quot;https://news.ycombinator.com/item?id=50871734&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Commenters ask how much of the demand comes from resellers stockpiling rather than direct enterprise buyers. They note that SSD prices have eased slightly and that some data-center projects appear to be stalling.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;Chromium browsers add a Web Install API that lets sites offer their own app-install buttons.&lt;/strong&gt; Microsoft &lt;a href=&quot;https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;describes&lt;/a&gt; two options: a declarative &amp;lt;install&amp;gt; element and a scriptable navigator.install() call. Store-style sites can also use them to install other web apps. The browser keeps control of the installation flow, and the scripted API requires user permission while the built-in element does not (&lt;a href=&quot;https://news.ycombinator.com/item?id=50871407&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Commenters point to the current browser-support tables and WebKit&amp;#x27;s open standards-position thread, which suggests the feature is not yet cross-browser.&lt;/li&gt;&lt;li&gt;Some web-app authors welcome the change but worry that site-initiated install prompts could be used in scams.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;An alpha project offers compile-time memory-safety checking for a subset of C and C++.&lt;/strong&gt; &lt;a href=&quot;https://safe-c-project.github.io/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;Safe C/C++&lt;/a&gt; is built on Clang. It rejects raw new/delete, pointer arithmetic, unchecked casts, and dangling references, and it suggests a fix for each error. It can run as a CI-only static check, unchecked legacy code can sit in __unsafe blocks, and C support uses ownership annotations defined as macros. The project reports blocking 21 of 21 real CVEs and missing none of 8,330 NIST Juliet cases, and says its 46 rules are proved in Lean (&lt;a href=&quot;https://news.ycombinator.com/item?id=50873078&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Commenters see value in mixing checked and legacy code within one toolchain, which avoids maintaining bindings between a C++ core and Rust.&lt;/li&gt;&lt;li&gt;Others find the documentation hard to navigate, particularly basic usage instructions for C.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;A hobbyist built an FPGA CPU whose instruction set is OCaml bytecode.&lt;/strong&gt; Mark Elvers &lt;a href=&quot;https://www.tunbury.org/2026/12/02/zinc-fpga/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;describes ZINC&lt;/a&gt;, written in Hardcaml for a Nexys A7-100T board, which runs the unmodified OCaml 5.5.2 toplevel after twelve days of work. Development relied on lockstep comparison against the trace output of OCaml&amp;#x27;s debug runtime. The write-up also compares AMD&amp;#x27;s Vivado with the open-source openXC7 toolchain (&lt;a href=&quot;https://news.ycombinator.com/item?id=50869674&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Commenters cite prior art, including a Prolog Warren Abstract Machine implemented on an FPGA and Sun&amp;#x27;s JavaStation.&lt;/li&gt;&lt;li&gt;One commenter notes interest in using small bytecode machines like ZINC as a minimal bootstrap path toward a trusted GCC build.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;Debian Linux now runs on the 2020 iPad Pro, with a tethered boot.&lt;/strong&gt; &lt;a href=&quot;https://github.com/Pauli1Go/a12z-linux&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;The project&lt;/a&gt; runs Debian 13 with GNOME on the A12Z iPad Pro, alongside the untouched iPadOS install. The display, touch, GPU acceleration through Mesa&amp;#x27;s asahi driver, hardware video decoding, Wi-Fi, and USB-C all work. Cameras, microphones, the Pencil, and deep sleep do not. Every boot goes through a boot ROM exploit run from an RP2350 board, which succeeds about 60% of the time, and the README warns that the speakers lack protection and that the GPU driver is unsafe for running untrusted code (&lt;a href=&quot;https://news.ycombinator.com/item?id=50869295&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Commenters point to Orchard Linux as a related effort for iPads and iPhones.&lt;/li&gt;&lt;li&gt;They also note that the A12Z is the same chip Apple used in its original Apple Silicon developer kits.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;A write-up shows electromagnetic fault injection reopening a locked debug port on a Bosch smart-home device.&lt;/strong&gt; &lt;a href=&quot;https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;The post&lt;/a&gt; targets the EFM32 microcontroller in a Bosch shutter controller, reproducing a vulnerability first disclosed in 2021. The author modified a second-hand EMC test pulse generator to accept a low-jitter external trigger instead of building custom equipment (&lt;a href=&quot;https://news.ycombinator.com/item?id=50872883&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Commenters note that chips without fault-hardened boot code or fault sensors are relatively easy targets, and suggest looking for PSA Level 3 certification where this matters.&lt;/li&gt;&lt;li&gt;Others point to similar published fault-injection work on a Siemens LOGO controller.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;S-Transistors reports high pilot-line yield for graphene superconducting transistors.&lt;/strong&gt; The company &lt;a href=&quot;https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;says&lt;/a&gt; 2,175 of 2,178 graphene Josephson field-effect transistors on a 150 mm wafer passed room-temperature probing. The devices are intended for switching and signal routing inside dilution refrigerators, which could reduce cabling for qubit processors. The report notes that the results come from room-temperature tests, not millikelvin superconducting characterization (&lt;a href=&quot;https://news.ycombinator.com/item?id=50871717&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Commenters point out that per-transistor yields need many more nines to support integrated circuits, so this is an early manufacturing step.&lt;/li&gt;&lt;/ul&gt;&lt;/body&gt;&lt;/html&gt;"></iframe>
+  <footer>
+    <a href="https://news.ycombinator.com/front?day=2026-12-13">HackerNews front page for this day &#8599;</a>
+    <a href="https://gaurangtandon.com/hn-digest/feed.xml">Subscribe (RSS)</a>
+  </footer>
+  <script>
+(function () {
+  function fit(f) {
+    try { f.style.height =
+      f.contentDocument.documentElement.scrollHeight + 'px'; } catch (e) {}
+  }
+  var frames = document.querySelectorAll('iframe.digest');
+  frames.forEach(function (f) {
+    f.addEventListener('load', function () { fit(f); });
+    if (f.contentDocument) {
+      if (f.contentDocument.readyState === 'complete') fit(f);
+    }
+  });
+  window.addEventListener('resize', function () { frames.forEach(fit); });
+})();
+</script>
+</body>
+</html>

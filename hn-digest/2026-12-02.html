@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>HN Mindful Digest — December 2, 2026</title>
+  <link rel="alternate" type="application/rss+xml" title="HN Mindful Daily Digest" href="https://gaurangtandon.com/hn-digest/feed.xml"/>
+  <style>
+      :root { color-scheme: light dark; }
+      body { max-width: 720px; margin: 0 auto; padding: 2.5rem 1.25rem 4rem;
+        font: 17px/1.7 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+        Helvetica, Arial, sans-serif; color: #1a1a1a; background: #fafafa; }
+      header { border-bottom: 1px solid #e2e2e2; padding-bottom: 1.25rem;
+        margin-bottom: 1.5rem; }
+      h1 { font-size: 1.5rem; margin: 0 0 .25rem; }
+      .date { color: #888; font-size: .9rem; margin: 0; }
+      .body p { margin: 0 0 .6rem; }
+      .body ul { margin: 0 0 1.5rem; padding-left: 1.1rem; list-style: none; }
+      .body li { position: relative; margin: .25rem 0; padding-left: 1rem;
+        font-size: .92rem; color: #555; }
+      .body li::before { content: "\2014"; position: absolute; left: 0;
+        color: #aaa; }
+      a { color: #1a5fb4; }
+      iframe.digest { width: 100%; border: 0; display: block; height: 70vh;
+        background: transparent; }
+      footer { margin-top: 2.5rem; padding-top: 1.25rem;
+        border-top: 1px solid #e2e2e2; font-size: .9rem; color: #666; }
+      footer a { margin-right: 1rem; }
+      @media (prefers-color-scheme: dark) {
+        body { color: #e6e6e6; background: #121212; }
+        header, footer { border-color: #2c2c2c; }
+        .date, footer { color: #9a9a9a; }
+        .body li { color: #a8a8a8; } .body li::before { color: #555; }
+        a { color: #6ea8fe; }
+      }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>HN Mindful Digest — December 2, 2026</h1>
+    <p class="date">Wednesday, December 2, 2026</p>
+  </header>
+  <iframe class="digest" sandbox="allow-same-origin allow-popups allow-top-navigation-by-user-activation" srcdoc="&lt;!DOCTYPE html&gt;&lt;html&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;base target=&quot;_blank&quot;&gt;&lt;style&gt;:root{color-scheme:light dark}body{margin:0;font:17px/1.7 -apple-system,BlinkMacSystemFont,&#x27;Segoe UI&#x27;,Roboto,Helvetica,Arial,sans-serif;color:#1a1a1a;background:transparent}p{margin:0 0 .6rem}ul{margin:0 0 1.5rem;padding-left:1.1rem;list-style:none}li{position:relative;margin:.25rem 0;padding-left:1rem;font-size:.92rem;color:#555}li::before{content:&#x27;\2014&#x27;;position:absolute;left:0;color:#aaa}a{color:#1a5fb4}@media(prefers-color-scheme:dark){body{color:#e6e6e6}li{color:#a8a8a8}li::before{color:#555}a{color:#6ea8fe}}&lt;/style&gt;&lt;/head&gt;&lt;body&gt;&lt;p&gt;&lt;em&gt;Today&amp;#x27;s briefing covers an AI-assisted claim on a famous math problem, new models for biology and reasoning, a memory-chip startup, protocol and toolchain releases, and a newspaper&amp;#x27;s numbers after dropping its paywall.&lt;/em&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;A mathematician has posted a claimed AI-assisted proof of the Riemann Hypothesis.&lt;/strong&gt; In a &lt;a href=&quot;https://www.lrb.co.uk/blog/2026/december/unnatural-maths&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;London Review of Books blog post&lt;/a&gt;, mathematician Ben Green reports that on 20 November Levent Alpöge posted a four-page document saying that, working with Claude, he had found a proof, with a link to roughly 17 million lines of code in the Lean proof language. Green explains the problem for a general audience, notes that Lean can give experts a near-certain check of correctness, and warns that a human-readable account would likely run to hundreds of pages of deep theory assembled in an ad hoc way (&lt;a href=&quot;https://news.ycombinator.com/item?id=50720969&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Several commenters connect to the essay&amp;#x27;s suggestion that elegant proofs may simply be the kind humans find easiest, and that some true statements may rest on messy combinations of facts rather than one clean idea.&lt;/li&gt;
+&lt;li&gt;Some readers disagree with the author&amp;#x27;s closing alarm, arguing that machine-checked proofs of major open problems are valuable even before humans fully understand them.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;Google DeepMind released CellGemma, a model aimed at cancer-therapy research.&lt;/strong&gt; DeepMind &lt;a href=&quot;https://deepmind.google/models/gemma/cellgemma/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;describes the model&lt;/a&gt; as built to help speed up the discovery of new cancer therapies. The extracted text of the announcement page was unreadable, so the specifics here come from commenters who cite the accompanying report (&lt;a href=&quot;https://news.ycombinator.com/item?id=50726701&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;A commenter citing the report says that simply predicting the average cellular response scores 33% on its benchmark, that none of seven published comparison models beat that baseline on average, and that CellGemma reaches 49%.&lt;/li&gt;
+&lt;li&gt;Others caution that simulation-guided biology carries costs both ways: false positives waste lab time, and false negatives can hide real discoveries.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;Researchers link two gut bacteria to inflammatory bowel disease using data from a game.&lt;/strong&gt; Teams at UC San Diego and McGill &lt;a href=&quot;https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;trained an AI system&lt;/a&gt; on genetic-sequence alignments solved by players of Borderlands Science, a puzzle minigame inside Borderlands 3. They applied it to microbiome datasets and found associations between IBD and the bacteria Alistipes and Pseudoruminococcus, which they say warrant follow-up experiments (&lt;a href=&quot;https://news.ycombinator.com/item?id=50720734&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;One commenter, linking the published paper, says the press release&amp;#x27;s figure of about 20,000 refers to stool samples analysed, not to the number of players.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;Startup Nagare Labs proposes Z2RAM, a dense memory aimed at near-SRAM speeds.&lt;/strong&gt; &lt;a href=&quot;https://spectrum.ieee.org/sram-memory-z2ram&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;IEEE Spectrum reports&lt;/a&gt; that the Georgia Tech spinout has raised $5 million in funding led by Playground. Its design uses two transistors per cell and no capacitor, with best-case estimated reads of one to two nanoseconds, and it is pitched as an addition to SRAM rather than a replacement for DRAM (&lt;a href=&quot;https://news.ycombinator.com/item?id=50720630&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Commenters point to prior art: more than 20 years ago AMD licensed a similar-sounding &amp;quot;Z-RAM&amp;quot; capacitorless cell that ultimately failed to hold its data reliably.&lt;/li&gt;
+&lt;li&gt;Others question how a cell without a dedicated capacitor can hold enough charge, since parasitic capacitance is usually very small.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;AT Protocol&amp;#x27;s private &amp;quot;spaces&amp;quot; feature enters public beta.&lt;/strong&gt; The &lt;a href=&quot;https://atproto.com/blog/the-spaces-public-beta-is-now-live&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;atproto team announced&lt;/a&gt; that spaces let apps share data with a defined group instead of the whole public network, while the data stays in each user&amp;#x27;s own server (PDS). The team says more than 1,300 PDS hosts enabled support within 24 hours, with SDKs in TypeScript and Go and a companion &amp;quot;Atmosphere Groups&amp;quot; spec (&lt;a href=&quot;https://news.ycombinator.com/item?id=50719485&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Commenters note that access is all-or-nothing within a space, so one group may need several spaces, for example keeping a club&amp;#x27;s fixture calendar separate from its photo album.&lt;/li&gt;
+&lt;li&gt;Others ask why the design doesn&amp;#x27;t use client-side encryption with locally held keys, similar to Tahoe-LAFS, and some doubt adoption beyond Bluesky&amp;#x27;s ecosystem.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;Simon Willison argues that code-generated images are more practical than image-model output.&lt;/strong&gt; In a &lt;a href=&quot;https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;blog post&lt;/a&gt;, he shows an SVG poster made with Gemini 4 Neon and argues that images defined as code (SVG, HTML/CSS, canvas, Blender scripts) can be edited precisely, unlike flat bitmaps. He still sees dedicated image models as better for photorealism (&lt;a href=&quot;https://news.ycombinator.com/item?id=50724017&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Commenters frame the choice as editability versus polish, and one critiques the sample poster&amp;#x27;s anatomy, layout and text hierarchy in detail.&lt;/li&gt;
+&lt;li&gt;Another reports that frontier models still struggle with harder code-driven assets, such as building a rigged character in Blender.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;Caveman released Caveling-2-Mini, a version of Inkling-2-Mini tuned to reason more briefly.&lt;/strong&gt; The &lt;a href=&quot;https://caveman.so/news/introducing-caveling-2-mini&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;launch post&lt;/a&gt; says post-training cut repeated self-checks, so that at &amp;quot;xhigh&amp;quot; effort the model matches the base model&amp;#x27;s accuracy with 43.1% fewer reasoning tokens, an estimated 1.71× speedup. The weights are open under Apache-2.0 (&lt;a href=&quot;https://news.ycombinator.com/item?id=50721160&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;One user of the unquantized base model says they have not seen much overthinking from Inkling-2-Mini in practice.&lt;/li&gt;
+&lt;li&gt;Others note the headline comparison uses the highest effort setting rather than comparing against the base model at lower effort, and say results regressed on several benchmarks.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;TinyGo 0.45.0 ships as the project&amp;#x27;s largest release.&lt;/strong&gt; The &lt;a href=&quot;https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;release notes&lt;/a&gt; list more than 560 commits, a new requirement of Go 1.26, a much fuller reflect package, and process spawning on Linux via posix_spawn. On the hardware side it adds initial ESP32-P4 support, PSRAM on several boards, and a new watchdog package (&lt;a href=&quot;https://news.ycombinator.com/item?id=50724771&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Embedded users report it works well on Raspberry Pi Picos, though maps remain slow enough that they work around them.&lt;/li&gt;
+&lt;li&gt;For WebAssembly, commenters say Go&amp;#x27;s garbage collector and goroutine runtime make output heavier than Rust&amp;#x27;s, though some run TinyGo builds as Cloudflare Workers.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;The Salt Lake Tribune reports on story costs and life without a paywall.&lt;/strong&gt; The nonprofit&amp;#x27;s &lt;a href=&quot;https://www.sltrib.com/annual-report-2026/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;annual report&lt;/a&gt; estimates about $1,300 to produce a typical daily story and nearly $35,000 for a major multi-week project. It reports revenue above expenses, reserves of almost $4 million (about four months of operating costs), and a new reporting fund after it removed its paywall this year (&lt;a href=&quot;https://news.ycombinator.com/item?id=50721097&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Commenters highlight the report&amp;#x27;s finding that 90% of subscribers kept paying as voluntary donors, but note that Salt Lake City&amp;#x27;s prosperity and strong community networks may make the model hard to copy elsewhere.&lt;/li&gt;
+&lt;/ul&gt;&lt;/body&gt;&lt;/html&gt;"></iframe>
+  <footer>
+    <a href="https://news.ycombinator.com/front?day=2026-12-02">HackerNews front page for this day &#8599;</a>
+    <a href="https://gaurangtandon.com/hn-digest/feed.xml">Subscribe (RSS)</a>
+  </footer>
+  <script>
+(function () {
+  function fit(f) {
+    try { f.style.height =
+      f.contentDocument.documentElement.scrollHeight + 'px'; } catch (e) {}
+  }
+  var frames = document.querySelectorAll('iframe.digest');
+  frames.forEach(function (f) {
+    f.addEventListener('load', function () { fit(f); });
+    if (f.contentDocument) {
+      if (f.contentDocument.readyState === 'complete') fit(f);
+    }
+  });
+  window.addEventListener('resize', function () { frames.forEach(fit); });
+})();
+</script>
+</body>
+</html>

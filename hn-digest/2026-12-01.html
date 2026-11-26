@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>HN Mindful Digest — December 1, 2026</title>
+  <link rel="alternate" type="application/rss+xml" title="HN Mindful Daily Digest" href="https://gaurangtandon.com/hn-digest/feed.xml"/>
+  <style>
+      :root { color-scheme: light dark; }
+      body { max-width: 720px; margin: 0 auto; padding: 2.5rem 1.25rem 4rem;
+        font: 17px/1.7 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+        Helvetica, Arial, sans-serif; color: #1a1a1a; background: #fafafa; }
+      header { border-bottom: 1px solid #e2e2e2; padding-bottom: 1.25rem;
+        margin-bottom: 1.5rem; }
+      h1 { font-size: 1.5rem; margin: 0 0 .25rem; }
+      .date { color: #888; font-size: .9rem; margin: 0; }
+      .body p { margin: 0 0 .6rem; }
+      .body ul { margin: 0 0 1.5rem; padding-left: 1.1rem; list-style: none; }
+      .body li { position: relative; margin: .25rem 0; padding-left: 1rem;
+        font-size: .92rem; color: #555; }
+      .body li::before { content: "\2014"; position: absolute; left: 0;
+        color: #aaa; }
+      a { color: #1a5fb4; }
+      iframe.digest { width: 100%; border: 0; display: block; height: 70vh;
+        background: transparent; }
+      footer { margin-top: 2.5rem; padding-top: 1.25rem;
+        border-top: 1px solid #e2e2e2; font-size: .9rem; color: #666; }
+      footer a { margin-right: 1rem; }
+      @media (prefers-color-scheme: dark) {
+        body { color: #e6e6e6; background: #121212; }
+        header, footer { border-color: #2c2c2c; }
+        .date, footer { color: #9a9a9a; }
+        .body li { color: #a8a8a8; } .body li::before { color: #555; }
+        a { color: #6ea8fe; }
+      }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>HN Mindful Digest — December 1, 2026</h1>
+    <p class="date">Tuesday, December 1, 2026</p>
+  </header>
+  <iframe class="digest" sandbox="allow-same-origin allow-popups allow-top-navigation-by-user-activation" srcdoc="&lt;!DOCTYPE html&gt;&lt;html&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;base target=&quot;_blank&quot;&gt;&lt;style&gt;:root{color-scheme:light dark}body{margin:0;font:17px/1.7 -apple-system,BlinkMacSystemFont,&#x27;Segoe UI&#x27;,Roboto,Helvetica,Arial,sans-serif;color:#1a1a1a;background:transparent}p{margin:0 0 .6rem}ul{margin:0 0 1.5rem;padding-left:1.1rem;list-style:none}li{position:relative;margin:.25rem 0;padding-left:1rem;font-size:.92rem;color:#555}li::before{content:&#x27;\2014&#x27;;position:absolute;left:0;color:#aaa}a{color:#1a5fb4}@media(prefers-color-scheme:dark){body{color:#e6e6e6}li{color:#a8a8a8}li::before{color:#555}a{color:#6ea8fe}}&lt;/style&gt;&lt;/head&gt;&lt;body&gt;&lt;p&gt;&lt;em&gt;A new quantum attack on structured lattice cryptography leads today&amp;#x27;s briefing, alongside a Linux USB vulnerability, several AI infrastructure releases, and a debate about C++ library ecosystems.&lt;/em&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Review group says Anthropic&amp;#x27;s lattice result does not break current post-quantum standards.&lt;/strong&gt; Anthropic briefed the Cryptography Incident Review Group on November 16, and the group has now published an &lt;a href=&quot;https://cirg.org/statements/1/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;initial assessment&lt;/a&gt; of Anthropic&amp;#x27;s quantum, quasi-polynomial-time algorithm for certain module-lattice problems, including some versions of Ring- and Module-LWE. The group says the attack&amp;#x27;s significance is asymptotic: against NIST&amp;#x27;s ML-KEM and ML-DSA it needs vastly more computation than earlier known attacks, and Anthropic found no improvement in classical attacks or in quantum attacks on unstructured lattices. It recommends continuing the post-quantum transition, using the highest security levels and hybrid schemes, and standardizing more public-key systems built on diverse designs (&lt;a href=&quot;https://news.ycombinator.com/item?id=50707834&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Scott Aaronson notes the new attack scales exponentially with lattice rank.&lt;/strong&gt; In an &lt;a href=&quot;https://scottaaronson.blog/?p=10405&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;updated post&lt;/a&gt;, Aaronson writes that the attack runs in nO(log n) time in the structure degree for a fixed rank but grows exponentially in a polynomial of the rank, so its practical effect may depend on whether that rank dependence can be improved. He relays that ML-KEM-512 uses rank 2, so there the attack is impractical mainly because of very large constant factors, and he says he is uncomfortable relying on constants alone. He also argues that such results should either be disclosed fully at once or shared with a very small group under strict confidentiality (&lt;a href=&quot;https://news.ycombinator.com/item?id=50704958&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Linux kernel bug lets a malicious USB storage device run commands as root.&lt;/strong&gt; &lt;a href=&quot;https://usb2shell.com/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;CVE-2026-98232&lt;/a&gt; is a stack out-of-bounds bug in scsi_cdl_enable() that is reached during the automatic scan of USB storage devices on Linux 6.5 and later, so no login or mount is needed. Drivesec researchers turned its 64-byte stack leak and one-byte overwrite into root command execution on a stock Debian kernel with KASLR enabled. Fixes are in 6.6.158, 6.12.112, 6.18.54, 7.2.8 and 7.3, and the researchers suggest blocking the usb-storage and uas modules or using USB allow-listing where updates are not yet possible (&lt;a href=&quot;https://news.ycombinator.com/item?id=50706614&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Commenters note that Linux has generally treated physically attached hardware as trusted, so drivers are not heavily hardened against malicious devices.&lt;/li&gt;
+&lt;li&gt;One points out that 7.2.8 was released in late September, so machines on maintained distributions that update regularly likely already have the fix.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;CrowdGPT trains a shared 1B-parameter model on volunteers&amp;#x27; GPUs.&lt;/strong&gt; &lt;a href=&quot;https://www.crowdgpt.net/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;CrowdGPT&lt;/a&gt; is an open-source client in which each machine trains on a 10MB slice of a public HuggingFace dataset and uploads only its weight delta. The server rejects deltas that contain NaN values, have the wrong size, or fall outside norm bounds, then averages the remaining deltas into a dense 24-layer transformer whose weights are published openly (&lt;a href=&quot;https://news.ycombinator.com/item?id=50705136&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;One commenter disputes the project&amp;#x27;s &amp;quot;more ecological&amp;quot; claim, arguing that power draw scales with the work done and that dedicated hardware is more efficient than distributed training, even before network overhead.&lt;/li&gt;
+&lt;li&gt;The same commenter notes that norm checks protect the server but do not fully address a node deliberately training on poisoned data.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;Hetzner launches a pay-per-token inference API for open-weight models.&lt;/strong&gt; The &lt;a href=&quot;https://www.hetzner.com/ai/inference-api/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;Hetzner Inference API&lt;/a&gt; is compatible with both the OpenAI and Anthropic API formats. It runs in Hetzner&amp;#x27;s European data centers with zero data retention, cached-prompt discounts and user-set usage limits. Launch models include GLM 5.3, GLM 5.3 Flash (€0.10 per million input tokens and €0.40 per million output tokens), Kolibri 1 and the BGE M3 embedding model (&lt;a href=&quot;https://news.ycombinator.com/item?id=50712416&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Commenters note that Hetzner is one of the few providers offering Aleph Alpha&amp;#x27;s Kolibri 1 without upfront commitments, but others say its prices are not especially low compared with other European providers and some popular open models are missing.&lt;/li&gt;
+&lt;li&gt;Several commenters ask for bring-your-own-model support or general GPU access instead of a fixed model list.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;Belfort Labs demonstrates Llama 3.1 8B running under homomorphic encryption at 1.7 tokens per second.&lt;/strong&gt; The research preview, &lt;a href=&quot;https://bel.belfortlabs.com/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;Bel-0&lt;/a&gt;, encrypts questions on the user&amp;#x27;s device and is designed to answer them without the server seeing the plaintext. The site warns users not to submit real sensitive data during the preview (&lt;a href=&quot;https://news.ycombinator.com/item?id=50707490&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;A commenter cites reporting that the 18-person company aims to beat local models on efficiency by 2029, and notes that homomorphic encryption typically costs around three orders of magnitude more than plaintext computation.&lt;/li&gt;
+&lt;li&gt;Others say users cannot currently verify that encryption is actually in use or which model processes the prompt, and that no trusted third party has audited the system.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;Cloudflare releases its Clairic System One extraction models as open weights.&lt;/strong&gt; According to the &lt;a href=&quot;https://blog.cloudflare.com/open-clairic/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;Cloudflare blog post&lt;/a&gt;, the Clairic extraction models are now available as open weights, and the post is tagged under Workers AI and open source. The available text gives no further detail (&lt;a href=&quot;https://news.ycombinator.com/item?id=50710269&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;One commenter reads the model page as saying the models work with predefined templates, so they may not suit general-purpose tasks such as arbitrary invoice OCR.&lt;/li&gt;
+&lt;li&gt;Another reports that a quantized version or the smaller &amp;quot;flash&amp;quot; variant can handle low-volume use on an M-series Max with 32GB of RAM, that the full unquantized model needs about 64GB, and that Cloudflare offers limited free hosted access.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;Device is a free, open-source music production app for Mac, Windows and Linux.&lt;/strong&gt; &lt;a href=&quot;https://devicedaw.github.io/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;Device&lt;/a&gt; version 0.5 is a pre-alpha, AGPL-licensed linear studio with 44 built-in instruments and effects. It hosts AU, VST3 and CLAP plugins and checks new ones in the background so a crashing plugin is set aside, and it exports stems, MIDI or a full Ableton Live set (&lt;a href=&quot;https://news.ycombinator.com/item?id=50704595&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Several commenters describe it as largely AI-assisted and argue that new free DAWs should explain what sets them apart and how they will be maintained, since long-running community projects already exist.&lt;/li&gt;
+&lt;li&gt;One notes that the first commit refers to an excluded &amp;quot;reference app&amp;quot; that was studied through binary and screenshot analysis, and asks which application shaped the design.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;Boost.Beast author explains why he built a new AI tool in Rust rather than C++.&lt;/strong&gt; In an &lt;a href=&quot;https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;essay&lt;/a&gt;, Vinnie Falco, president of The C++ Alliance, says Runvil, an open-source AI prompt runtime, gateway and IDE, reached 210,000 lines of Rust across 45 crates in fifty days, mostly because existing libraries could be added through Cargo in a line or two. He argues that C++&amp;#x27;s main gap is the lack of composable, easily packaged libraries rather than memory safety. As evidence he points out that the official MCP, OpenAI and Anthropic SDK lists include no C++ client (&lt;a href=&quot;https://news.ycombinator.com/item?id=50712143&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer nofollow&quot;&gt;HN discussion&lt;/a&gt;).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;One commenter traces part of the gap to the deliberately minimal C++98 standard library, which replaced the richer vendor frameworks of earlier years.&lt;/li&gt;
+&lt;li&gt;Another notes that C has the same packaging problems and argues for standardizing APIs and behaviors rather than shipping libraries in the standard.&lt;/li&gt;
+&lt;/ul&gt;&lt;/body&gt;&lt;/html&gt;"></iframe>
+  <footer>
+    <a href="https://news.ycombinator.com/front?day=2026-12-01">HackerNews front page for this day &#8599;</a>
+    <a href="https://gaurangtandon.com/hn-digest/feed.xml">Subscribe (RSS)</a>
+  </footer>
+  <script>
+(function () {
+  function fit(f) {
+    try { f.style.height =
+      f.contentDocument.documentElement.scrollHeight + 'px'; } catch (e) {}
+  }
+  var frames = document.querySelectorAll('iframe.digest');
+  frames.forEach(function (f) {
+    f.addEventListener('load', function () { fit(f); });
+    if (f.contentDocument) {
+      if (f.contentDocument.readyState === 'complete') fit(f);
+    }
+  });
+  window.addEventListener('resize', function () { frames.forEach(fit); });
+})();
+</script>
+</body>
+</html>
